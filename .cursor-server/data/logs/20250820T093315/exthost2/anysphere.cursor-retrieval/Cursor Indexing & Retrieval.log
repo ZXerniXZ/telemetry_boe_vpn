@@ -1,0 +1,292 @@
+2025-08-20 09:33:48.323 [error] Error getting repo info: Failed to execute git
+2025-08-20 09:33:48.323 [error] Error: Failed to execute git
+	at t.Git._exec (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/git/dist/main.js:2:34408)
+	at async t.Git.exec (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/git/dist/main.js:2:33531)
+	at async t.GitProvider.executeGitCommandStable (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/cursor-retrieval/dist/main.js:2:1347452)
+	at async t.GitProvider.getRepoInfo (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/cursor-retrieval/dist/main.js:2:1320321)
+2025-08-20 09:33:48.323 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-20 09:33:48.323 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-20 09:33:48.341 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-20 09:33:48.342 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-20 09:33:48.376 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-20 09:33:48.383 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-20 09:33:48.566 [info] Making keys for a new index
+2025-08-20 09:33:48.617 [info] Making keys for a new index
+2025-08-20 09:33:48.622 [info] Using the default key from the server for a new index
+2025-08-20 09:33:48.622 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-20 09:33:48.751 [info] Using the default key from the server for a new index
+2025-08-20 09:33:48.751 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-20 09:33:48.767 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:33:48.770 [info] Indexing job successfully done or aborted.
+2025-08-20 09:38:51.766 [info] multiCodebaseIndexingJob dispose
+2025-08-20 09:38:51.766 [info] Aborting indexing job.
+2025-08-20 09:38:51.766 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:38:51.766 [info] Indexing job successfully done or aborted.
+2025-08-20 09:43:24.676 [error] Error getting user commits: Failed to execute git
+2025-08-20 09:43:54.765 [info] multiCodebaseIndexingJob dispose
+2025-08-20 09:43:54.772 [info] Aborting indexing job.
+2025-08-20 09:43:54.772 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:43:54.772 [info] Indexing job successfully done or aborted.
+2025-08-20 09:48:57.765 [info] multiCodebaseIndexingJob dispose
+2025-08-20 09:48:57.767 [info] Aborting indexing job.
+2025-08-20 09:48:57.767 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:48:57.767 [info] Indexing job successfully done or aborted.
+2025-08-20 09:53:24.698 [error] Error getting user commits: Failed to execute git
+2025-08-20 09:54:00.766 [info] multiCodebaseIndexingJob dispose
+2025-08-20 09:54:00.770 [info] Aborting indexing job.
+2025-08-20 09:54:00.770 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:54:00.770 [info] Indexing job successfully done or aborted.
+2025-08-20 09:59:03.768 [info] multiCodebaseIndexingJob dispose
+2025-08-20 09:59:03.768 [info] Aborting indexing job.
+2025-08-20 09:59:03.768 [error] We currently do not allow indexing the home directory.
+2025-08-20 09:59:03.768 [info] Indexing job successfully done or aborted.
+2025-08-20 10:03:24.691 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:04:06.770 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:04:06.772 [info] Aborting indexing job.
+2025-08-20 10:04:06.772 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:04:06.772 [info] Indexing job successfully done or aborted.
+2025-08-20 10:09:09.770 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:09:09.770 [info] Aborting indexing job.
+2025-08-20 10:09:09.770 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:09:09.770 [info] Indexing job successfully done or aborted.
+2025-08-20 10:13:24.707 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:14:12.770 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:14:12.770 [info] Aborting indexing job.
+2025-08-20 10:14:12.770 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:14:12.770 [info] Indexing job successfully done or aborted.
+2025-08-20 10:19:15.770 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:19:15.770 [info] Aborting indexing job.
+2025-08-20 10:19:15.770 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:19:15.770 [info] Indexing job successfully done or aborted.
+2025-08-20 10:23:24.720 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:24:18.772 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:24:18.772 [info] Aborting indexing job.
+2025-08-20 10:24:18.772 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:24:18.772 [info] Indexing job successfully done or aborted.
+2025-08-20 10:29:21.772 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:29:21.773 [info] Aborting indexing job.
+2025-08-20 10:29:21.773 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:29:21.773 [info] Indexing job successfully done or aborted.
+2025-08-20 10:33:24.734 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:34:24.773 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:34:24.776 [info] Aborting indexing job.
+2025-08-20 10:34:24.776 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:34:24.776 [info] Indexing job successfully done or aborted.
+2025-08-20 10:39:27.773 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:39:27.774 [info] Aborting indexing job.
+2025-08-20 10:39:27.774 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:39:27.774 [info] Indexing job successfully done or aborted.
+2025-08-20 10:43:24.721 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:44:30.774 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:44:30.774 [info] Aborting indexing job.
+2025-08-20 10:44:30.774 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:44:30.774 [info] Indexing job successfully done or aborted.
+2025-08-20 10:49:33.776 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:49:33.776 [info] Aborting indexing job.
+2025-08-20 10:49:33.776 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:49:33.776 [info] Indexing job successfully done or aborted.
+2025-08-20 10:53:24.750 [error] Error getting user commits: Failed to execute git
+2025-08-20 10:54:36.776 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:54:36.776 [info] Aborting indexing job.
+2025-08-20 10:54:36.776 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:54:36.776 [info] Indexing job successfully done or aborted.
+2025-08-20 10:59:39.783 [info] multiCodebaseIndexingJob dispose
+2025-08-20 10:59:39.784 [info] Aborting indexing job.
+2025-08-20 10:59:39.784 [error] We currently do not allow indexing the home directory.
+2025-08-20 10:59:39.784 [info] Indexing job successfully done or aborted.
+2025-08-20 11:03:24.742 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:04:42.777 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:04:42.778 [info] Aborting indexing job.
+2025-08-20 11:04:42.778 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:04:42.778 [info] Indexing job successfully done or aborted.
+2025-08-20 11:09:45.778 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:09:45.778 [info] Aborting indexing job.
+2025-08-20 11:09:45.778 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:09:45.778 [info] Indexing job successfully done or aborted.
+2025-08-20 11:13:24.742 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:14:48.778 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:14:48.778 [info] Aborting indexing job.
+2025-08-20 11:14:48.778 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:14:48.778 [info] Indexing job successfully done or aborted.
+2025-08-20 11:19:51.779 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:19:51.780 [info] Aborting indexing job.
+2025-08-20 11:19:51.780 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:19:51.780 [info] Indexing job successfully done or aborted.
+2025-08-20 11:23:24.739 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:24:54.780 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:24:54.780 [info] Aborting indexing job.
+2025-08-20 11:24:54.780 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:24:54.780 [info] Indexing job successfully done or aborted.
+2025-08-20 11:29:57.782 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:29:57.783 [info] Aborting indexing job.
+2025-08-20 11:29:57.783 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:29:57.783 [info] Indexing job successfully done or aborted.
+2025-08-20 11:33:24.749 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:35:00.783 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:35:00.786 [info] Aborting indexing job.
+2025-08-20 11:35:00.786 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:35:00.786 [info] Indexing job successfully done or aborted.
+2025-08-20 11:40:03.783 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:40:03.783 [info] Aborting indexing job.
+2025-08-20 11:40:03.783 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:40:03.783 [info] Indexing job successfully done or aborted.
+2025-08-20 11:43:24.746 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:45:06.783 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:45:06.783 [info] Aborting indexing job.
+2025-08-20 11:45:06.783 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:45:06.783 [info] Indexing job successfully done or aborted.
+2025-08-20 11:50:09.784 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:50:09.784 [info] Aborting indexing job.
+2025-08-20 11:50:09.784 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:50:09.785 [info] Indexing job successfully done or aborted.
+2025-08-20 11:53:24.776 [error] Error getting user commits: Failed to execute git
+2025-08-20 11:55:12.784 [info] multiCodebaseIndexingJob dispose
+2025-08-20 11:55:12.784 [info] Aborting indexing job.
+2025-08-20 11:55:12.784 [error] We currently do not allow indexing the home directory.
+2025-08-20 11:55:12.784 [info] Indexing job successfully done or aborted.
+2025-08-20 12:00:15.784 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:00:15.787 [info] Aborting indexing job.
+2025-08-20 12:00:15.787 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:00:15.787 [info] Indexing job successfully done or aborted.
+2025-08-20 12:03:24.771 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:05:18.788 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:05:18.789 [info] Aborting indexing job.
+2025-08-20 12:05:18.789 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:05:18.789 [info] Indexing job successfully done or aborted.
+2025-08-20 12:10:21.788 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:10:21.788 [info] Aborting indexing job.
+2025-08-20 12:10:21.788 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:10:21.789 [info] Indexing job successfully done or aborted.
+2025-08-20 12:13:24.775 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:15:24.788 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:15:24.791 [info] Aborting indexing job.
+2025-08-20 12:15:24.791 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:15:24.791 [info] Indexing job successfully done or aborted.
+2025-08-20 12:20:27.789 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:20:27.790 [info] Aborting indexing job.
+2025-08-20 12:20:27.790 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:20:27.790 [info] Indexing job successfully done or aborted.
+2025-08-20 12:23:24.790 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:25:30.790 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:25:30.793 [info] Aborting indexing job.
+2025-08-20 12:25:30.793 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:25:30.793 [info] Indexing job successfully done or aborted.
+2025-08-20 12:30:33.791 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:30:33.791 [info] Aborting indexing job.
+2025-08-20 12:30:33.791 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:30:33.791 [info] Indexing job successfully done or aborted.
+2025-08-20 12:33:24.769 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:35:36.791 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:35:36.791 [info] Aborting indexing job.
+2025-08-20 12:35:36.791 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:35:36.792 [info] Indexing job successfully done or aborted.
+2025-08-20 12:40:39.792 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:40:39.792 [info] Aborting indexing job.
+2025-08-20 12:40:39.793 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:40:39.793 [info] Indexing job successfully done or aborted.
+2025-08-20 12:43:24.793 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:45:42.792 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:45:42.792 [info] Aborting indexing job.
+2025-08-20 12:45:42.792 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:45:42.792 [info] Indexing job successfully done or aborted.
+2025-08-20 12:50:45.795 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:50:45.795 [info] Aborting indexing job.
+2025-08-20 12:50:45.795 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:50:45.795 [info] Indexing job successfully done or aborted.
+2025-08-20 12:53:24.796 [error] Error getting user commits: Failed to execute git
+2025-08-20 12:55:48.795 [info] multiCodebaseIndexingJob dispose
+2025-08-20 12:55:48.798 [info] Aborting indexing job.
+2025-08-20 12:55:48.798 [error] We currently do not allow indexing the home directory.
+2025-08-20 12:55:48.798 [info] Indexing job successfully done or aborted.
+2025-08-20 13:00:51.795 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:00:51.795 [info] Aborting indexing job.
+2025-08-20 13:00:51.795 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:00:51.795 [info] Indexing job successfully done or aborted.
+2025-08-20 13:03:24.780 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:05:54.797 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:05:54.797 [info] Aborting indexing job.
+2025-08-20 13:05:54.797 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:05:54.797 [info] Indexing job successfully done or aborted.
+2025-08-20 13:10:57.799 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:10:57.799 [info] Aborting indexing job.
+2025-08-20 13:10:57.799 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:10:57.799 [info] Indexing job successfully done or aborted.
+2025-08-20 13:13:24.793 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:16:00.800 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:16:00.802 [info] Aborting indexing job.
+2025-08-20 13:16:00.802 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:16:00.802 [info] Indexing job successfully done or aborted.
+2025-08-20 13:21:03.803 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:21:03.804 [info] Aborting indexing job.
+2025-08-20 13:21:03.804 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:21:03.804 [info] Indexing job successfully done or aborted.
+2025-08-20 13:23:24.783 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:26:06.804 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:26:06.805 [info] Aborting indexing job.
+2025-08-20 13:26:06.805 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:26:06.805 [info] Indexing job successfully done or aborted.
+2025-08-20 13:31:09.806 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:31:09.806 [info] Aborting indexing job.
+2025-08-20 13:31:09.806 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:31:09.806 [info] Indexing job successfully done or aborted.
+2025-08-20 13:33:24.796 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:36:12.810 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:36:12.810 [info] Aborting indexing job.
+2025-08-20 13:36:12.810 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:36:12.810 [info] Indexing job successfully done or aborted.
+2025-08-20 13:41:15.812 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:41:15.813 [info] Aborting indexing job.
+2025-08-20 13:41:15.813 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:41:15.813 [info] Indexing job successfully done or aborted.
+2025-08-20 13:43:24.935 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:46:18.813 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:46:18.813 [info] Aborting indexing job.
+2025-08-20 13:46:18.813 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:46:18.813 [info] Indexing job successfully done or aborted.
+2025-08-20 13:51:21.815 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:51:21.817 [info] Aborting indexing job.
+2025-08-20 13:51:21.817 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:51:21.817 [info] Indexing job successfully done or aborted.
+2025-08-20 13:53:24.787 [error] Error getting user commits: Failed to execute git
+2025-08-20 13:56:24.814 [info] multiCodebaseIndexingJob dispose
+2025-08-20 13:56:24.814 [info] Aborting indexing job.
+2025-08-20 13:56:24.814 [error] We currently do not allow indexing the home directory.
+2025-08-20 13:56:24.814 [info] Indexing job successfully done or aborted.
+2025-08-20 14:01:27.817 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:01:27.817 [info] Aborting indexing job.
+2025-08-20 14:01:27.817 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:01:27.817 [info] Indexing job successfully done or aborted.
+2025-08-20 14:03:24.786 [error] Error getting user commits: Failed to execute git
+2025-08-20 14:06:30.820 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:06:30.820 [info] Aborting indexing job.
+2025-08-20 14:06:30.820 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:06:30.820 [info] Indexing job successfully done or aborted.
+2025-08-20 14:11:33.820 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:11:33.820 [info] Aborting indexing job.
+2025-08-20 14:11:33.820 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:11:33.820 [info] Indexing job successfully done or aborted.
+2025-08-20 14:13:24.805 [error] Error getting user commits: Failed to execute git
+2025-08-20 14:16:36.821 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:16:36.821 [info] Aborting indexing job.
+2025-08-20 14:16:36.821 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:16:36.821 [info] Indexing job successfully done or aborted.
+2025-08-20 14:21:39.822 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:21:39.822 [info] Aborting indexing job.
+2025-08-20 14:21:39.822 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:21:39.822 [info] Indexing job successfully done or aborted.
+2025-08-20 14:23:24.792 [error] Error getting user commits: Failed to execute git
+2025-08-20 14:26:42.822 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:26:42.822 [info] Aborting indexing job.
+2025-08-20 14:26:42.822 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:26:42.822 [info] Indexing job successfully done or aborted.
+2025-08-20 14:31:45.824 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:31:45.827 [info] Aborting indexing job.
+2025-08-20 14:31:45.827 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:31:45.827 [info] Indexing job successfully done or aborted.
+2025-08-20 14:33:24.803 [error] Error getting user commits: Failed to execute git
+2025-08-20 14:36:48.822 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:36:48.823 [info] Aborting indexing job.
+2025-08-20 14:36:48.823 [error] We currently do not allow indexing the home directory.
+2025-08-20 14:36:48.826 [info] Indexing job successfully done or aborted.
+2025-08-20 14:38:27.856 [info] multiCodebaseIndexingJob dispose
+2025-08-20 14:38:27.856 [info] Aborting indexing job.

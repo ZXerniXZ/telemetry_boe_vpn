@@ -1,0 +1,65 @@
+2025-08-21 09:37:12.094 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-21 09:37:12.094 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-21 09:37:13.177 [warning] No repository found: /root (candidates: /root/telemetry_boe_frontend, /root/telemetry_boe_backend)
+2025-08-21 09:37:14.771 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 09:42:13.177 [info] doUpdate: Disposing completed index job...
+2025-08-21 09:42:13.177 [info] MultiBranchIndexJob dispose
+2025-08-21 09:42:13.177 [info] Aborting multi-branch indexing job.
+2025-08-21 09:42:13.272 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 09:47:13.177 [info] doUpdate: Disposing completed index job...
+2025-08-21 09:47:13.177 [info] MultiBranchIndexJob dispose
+2025-08-21 09:47:13.177 [info] Aborting multi-branch indexing job.
+2025-08-21 09:47:13.265 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 09:52:13.178 [info] doUpdate: Disposing completed index job...
+2025-08-21 09:52:13.179 [info] MultiBranchIndexJob dispose
+2025-08-21 09:52:13.179 [info] Aborting multi-branch indexing job.
+2025-08-21 09:52:13.266 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 09:57:13.179 [info] doUpdate: Disposing completed index job...
+2025-08-21 09:57:13.180 [info] MultiBranchIndexJob dispose
+2025-08-21 09:57:13.180 [info] Aborting multi-branch indexing job.
+2025-08-21 09:57:13.258 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 10:02:13.179 [info] doUpdate: Disposing completed index job...
+2025-08-21 10:02:13.179 [info] MultiBranchIndexJob dispose
+2025-08-21 10:02:13.179 [info] Aborting multi-branch indexing job.
+2025-08-21 10:02:13.269 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-21 10:07:13.180 [info] doUpdate: Disposing completed index job...
+2025-08-21 10:07:13.180 [info] MultiBranchIndexJob dispose
+2025-08-21 10:07:13.180 [info] Aborting multi-branch indexing job.
+2025-08-21 10:12:13.179 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:17:13.179 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:22:13.180 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:27:13.182 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:32:13.182 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:37:13.183 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:42:13.183 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:47:13.183 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:52:13.183 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 10:57:13.182 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 11:02:13.183 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-21 11:05:34.237 [info] MultiBranchIndexJob dispose
+2025-08-21 11:05:34.237 [info] Aborting multi-branch indexing job.
+2025-08-21 11:05:34.241 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.241 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.241 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.246 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.246 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.247 [error] Error getting server config, using proto default config Canceled
+2025-08-21 11:05:34.252 [error] Git indexing job failed: Canceled: Canceled

@@ -1,0 +1,6 @@
+2025-08-23 10:38:24.230 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-23 10:38:26.161 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-23 10:43:26.263 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-23 10:48:26.267 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-23 10:53:26.268 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-23 10:57:04.957 [error] Error getting server config, using proto default config Canceled

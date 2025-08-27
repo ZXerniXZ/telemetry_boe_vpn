@@ -1,0 +1,349 @@
+2025-07-30 10:22:35.003 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-07-30 10:22:35.003 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-07-30 10:22:35.003 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-07-30 10:22:35.004 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-07-30 10:22:35.004 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-07-30 10:22:35.004 [info] Using existing keys for an index
+2025-07-30 10:22:35.004 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-07-30 10:22:35.122 [warning] Failed to get symbolic ref: Failed to execute git
+2025-07-30 10:22:35.126 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:35.174 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-07-30 10:22:35.277 [warning] Failed to get branches from remote: Failed to execute git
+2025-07-30 10:22:35.298 [warning] Failed to get default branch from git config: Failed to execute git
+2025-07-30 10:22:35.359 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:22:35.364 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:35.364 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:35.390 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:22:35.391 [info] Indexing job successfully done or aborted.
+2025-07-30 10:22:36.230 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:38.514 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:22:38.516 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:38.516 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:38.972 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:22:41.532 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:26:55.284 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:27:20.388 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:27:20.389 [info] Aborting indexing job.
+2025-07-30 10:27:20.389 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:27:20.389 [info] Indexing job successfully done or aborted.
+2025-07-30 10:28:32.736 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:28:32.737 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:28:32.738 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:28:33.219 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:29:45.356 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:29:45.359 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:29:45.360 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:29:45.847 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:25.826 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:30:25.854 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:25.856 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:26.285 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:53.780 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:30:53.782 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:53.783 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:30:54.276 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:17.078 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:31:17.079 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:17.079 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:17.564 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:49.825 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:31:49.835 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:49.835 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:50.245 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:54.600 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:54.600 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:31:55.324 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:32:05.389 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:32:05.389 [info] Aborting indexing job.
+2025-07-30 10:32:05.389 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:32:05.389 [info] Indexing job successfully done or aborted.
+2025-07-30 10:32:38.490 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:32:38.492 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:32:38.492 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:32:38.998 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:18.849 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:33:18.854 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:18.854 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:19.282 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:35.124 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:33:35.129 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:35.129 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:33:35.617 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:35:01.327 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-07-30 10:35:01.329 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:35:01.329 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:35:01.932 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:36:50.390 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:36:50.390 [info] Aborting indexing job.
+2025-07-30 10:36:50.390 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:36:50.390 [info] Indexing job successfully done or aborted.
+2025-07-30 10:36:55.290 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-07-30 10:41:35.389 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:41:35.389 [info] Aborting indexing job.
+2025-07-30 10:41:35.389 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:41:35.389 [info] Indexing job successfully done or aborted.
+2025-07-30 10:46:20.388 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:46:20.388 [info] Aborting indexing job.
+2025-07-30 10:46:20.388 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:46:20.388 [info] Indexing job successfully done or aborted.
+2025-07-30 10:51:05.389 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:51:05.389 [info] Aborting indexing job.
+2025-07-30 10:51:05.389 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:51:05.389 [info] Indexing job successfully done or aborted.
+2025-07-30 10:55:50.390 [info] multiCodebaseIndexingJob dispose
+2025-07-30 10:55:50.390 [info] Aborting indexing job.
+2025-07-30 10:55:50.390 [error] We currently do not allow indexing the home directory.
+2025-07-30 10:55:50.390 [info] Indexing job successfully done or aborted.
+2025-07-30 11:00:35.391 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:00:35.391 [info] Aborting indexing job.
+2025-07-30 11:00:35.391 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:00:35.391 [info] Indexing job successfully done or aborted.
+2025-07-30 11:05:20.391 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:05:20.391 [info] Aborting indexing job.
+2025-07-30 11:05:20.391 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:05:20.391 [info] Indexing job successfully done or aborted.
+2025-07-30 11:10:05.392 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:10:05.393 [info] Aborting indexing job.
+2025-07-30 11:10:05.393 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:10:05.393 [info] Indexing job successfully done or aborted.
+2025-07-30 11:14:50.392 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:14:50.392 [info] Aborting indexing job.
+2025-07-30 11:14:50.392 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:14:50.392 [info] Indexing job successfully done or aborted.
+2025-07-30 11:19:35.394 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:19:35.394 [info] Aborting indexing job.
+2025-07-30 11:19:35.394 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:19:35.394 [info] Indexing job successfully done or aborted.
+2025-07-30 11:24:20.394 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:24:20.394 [info] Aborting indexing job.
+2025-07-30 11:24:20.394 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:24:20.394 [info] Indexing job successfully done or aborted.
+2025-07-30 11:29:05.395 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:29:05.395 [info] Aborting indexing job.
+2025-07-30 11:29:05.395 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:29:05.395 [info] Indexing job successfully done or aborted.
+2025-07-30 11:33:50.396 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:33:50.396 [info] Aborting indexing job.
+2025-07-30 11:33:50.396 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:33:50.396 [info] Indexing job successfully done or aborted.
+2025-07-30 11:38:35.397 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:38:35.397 [info] Aborting indexing job.
+2025-07-30 11:38:35.397 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:38:35.397 [info] Indexing job successfully done or aborted.
+2025-07-30 11:43:20.398 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:43:20.398 [info] Aborting indexing job.
+2025-07-30 11:43:20.398 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:43:20.398 [info] Indexing job successfully done or aborted.
+2025-07-30 11:48:05.399 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:48:05.400 [info] Aborting indexing job.
+2025-07-30 11:48:05.400 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:48:05.400 [info] Indexing job successfully done or aborted.
+2025-07-30 11:52:50.399 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:52:50.399 [info] Aborting indexing job.
+2025-07-30 11:52:50.400 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:52:50.400 [info] Indexing job successfully done or aborted.
+2025-07-30 11:57:35.399 [info] multiCodebaseIndexingJob dispose
+2025-07-30 11:57:35.399 [info] Aborting indexing job.
+2025-07-30 11:57:35.399 [error] We currently do not allow indexing the home directory.
+2025-07-30 11:57:35.399 [info] Indexing job successfully done or aborted.
+2025-07-30 12:02:20.400 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:02:20.400 [info] Aborting indexing job.
+2025-07-30 12:02:20.400 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:02:20.400 [info] Indexing job successfully done or aborted.
+2025-07-30 12:07:05.400 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:07:05.400 [info] Aborting indexing job.
+2025-07-30 12:07:05.400 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:07:05.400 [info] Indexing job successfully done or aborted.
+2025-07-30 12:11:50.401 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:11:50.401 [info] Aborting indexing job.
+2025-07-30 12:11:50.401 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:11:50.401 [info] Indexing job successfully done or aborted.
+2025-07-30 12:16:35.401 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:16:35.402 [info] Aborting indexing job.
+2025-07-30 12:16:35.402 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:16:35.402 [info] Indexing job successfully done or aborted.
+2025-07-30 12:21:20.403 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:21:20.403 [info] Aborting indexing job.
+2025-07-30 12:21:20.403 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:21:20.403 [info] Indexing job successfully done or aborted.
+2025-07-30 12:26:05.404 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:26:05.404 [info] Aborting indexing job.
+2025-07-30 12:26:05.404 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:26:05.404 [info] Indexing job successfully done or aborted.
+2025-07-30 12:30:50.406 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:30:50.406 [info] Aborting indexing job.
+2025-07-30 12:30:50.406 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:30:50.406 [info] Indexing job successfully done or aborted.
+2025-07-30 12:35:35.405 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:35:35.406 [info] Aborting indexing job.
+2025-07-30 12:35:35.406 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:35:35.406 [info] Indexing job successfully done or aborted.
+2025-07-30 12:40:20.406 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:40:20.406 [info] Aborting indexing job.
+2025-07-30 12:40:20.406 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:40:20.406 [info] Indexing job successfully done or aborted.
+2025-07-30 12:45:05.407 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:45:05.408 [info] Aborting indexing job.
+2025-07-30 12:45:05.408 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:45:05.408 [info] Indexing job successfully done or aborted.
+2025-07-30 12:49:50.407 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:49:50.407 [info] Aborting indexing job.
+2025-07-30 12:49:50.408 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:49:50.408 [info] Indexing job successfully done or aborted.
+2025-07-30 12:54:35.407 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:54:35.407 [info] Aborting indexing job.
+2025-07-30 12:54:35.407 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:54:35.407 [info] Indexing job successfully done or aborted.
+2025-07-30 12:59:20.408 [info] multiCodebaseIndexingJob dispose
+2025-07-30 12:59:20.408 [info] Aborting indexing job.
+2025-07-30 12:59:20.408 [error] We currently do not allow indexing the home directory.
+2025-07-30 12:59:20.408 [info] Indexing job successfully done or aborted.
+2025-07-30 13:04:05.408 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:04:05.408 [info] Aborting indexing job.
+2025-07-30 13:04:05.408 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:04:05.408 [info] Indexing job successfully done or aborted.
+2025-07-30 13:08:50.410 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:08:50.411 [info] Aborting indexing job.
+2025-07-30 13:08:50.411 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:08:50.411 [info] Indexing job successfully done or aborted.
+2025-07-30 13:13:35.410 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:13:35.410 [info] Aborting indexing job.
+2025-07-30 13:13:35.410 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:13:35.410 [info] Indexing job successfully done or aborted.
+2025-07-30 13:18:20.412 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:18:20.412 [info] Aborting indexing job.
+2025-07-30 13:18:20.412 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:18:20.412 [info] Indexing job successfully done or aborted.
+2025-07-30 13:23:05.412 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:23:05.413 [info] Aborting indexing job.
+2025-07-30 13:23:05.413 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:23:05.413 [info] Indexing job successfully done or aborted.
+2025-07-30 13:27:50.414 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:27:50.414 [info] Aborting indexing job.
+2025-07-30 13:27:50.414 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:27:50.414 [info] Indexing job successfully done or aborted.
+2025-07-30 13:32:35.414 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:32:35.414 [info] Aborting indexing job.
+2025-07-30 13:32:35.414 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:32:35.414 [info] Indexing job successfully done or aborted.
+2025-07-30 13:37:20.414 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:37:20.415 [info] Aborting indexing job.
+2025-07-30 13:37:20.415 [error] We currently do not allow indexing the home directory.
+2025-07-30 13:37:20.415 [info] Indexing job successfully done or aborted.
+2025-07-30 13:39:48.092 [info] multiCodebaseIndexingJob dispose
+2025-07-30 13:39:48.094 [info] Aborting indexing job.
+2025-07-30 13:39:48.098 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.100 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.101 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.101 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.101 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.101 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.101 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.102 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.102 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.105 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.106 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.106 [error] Error getting server config, using proto default config Canceled
+2025-07-30 13:39:48.106 [error] Error getting server config, using proto default config Canceled

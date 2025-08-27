@@ -1,0 +1,16 @@
+2025-07-31 13:16:16.696 [info] [main] Log level: Info
+2025-07-31 13:16:16.696 [info] [main] Validating found git in: "git"
+2025-07-31 13:16:16.696 [info] [main] Using git "2.48.1" from "git"
+2025-07-31 13:16:16.696 [info] [Model][doInitialScan] Initial repository scan started
+2025-07-31 13:16:16.696 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-07-31 13:16:17.144 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [7ms]
+2025-07-31 13:16:17.144 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-31 13:16:17.159 [info] > git rev-parse --verify origin/main [3ms]
+2025-07-31 13:16:17.159 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-31 13:16:17.171 [info] > git rev-parse --verify origin/master [3ms]
+2025-07-31 13:16:17.171 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-31 13:16:17.183 [info] > git rev-parse --verify origin/develop [2ms]
+2025-07-31 13:16:17.183 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-31 13:16:17.199 [info] > git branch -r [5ms]
+2025-07-31 13:16:17.199 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-07-31 13:16:17.212 [info] > git config --get init.defaultBranch [2ms]

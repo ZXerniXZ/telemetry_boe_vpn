@@ -1,0 +1,66 @@
+2025-08-23 11:32:53.742 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-23 11:32:53.742 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-23 11:32:53.742 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-23 11:32:53.742 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 11:32:53.742 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 11:32:53.742 [info] Using existing keys for an index
+2025-08-23 11:32:53.742 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-23 11:32:54.049 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 11:32:54.126 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:32:54.128 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:32:54.869 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:32:54.877 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 11:32:54.881 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 11:32:54.946 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 11:32:54.956 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 11:32:54.970 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:32:54.971 [info] Indexing job successfully done or aborted.
+2025-08-23 11:33:05.645 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:37:39.969 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:37:39.970 [info] Aborting indexing job.
+2025-08-23 11:37:39.970 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:37:39.970 [info] Indexing job successfully done or aborted.
+2025-08-23 11:38:41.441 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:38:47.995 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 11:38:48.013 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:38:48.021 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:38:48.418 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:42:24.969 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:42:24.970 [info] Aborting indexing job.
+2025-08-23 11:42:24.970 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:42:24.970 [info] Indexing job successfully done or aborted.
+2025-08-23 11:59:32.988 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:59:33.004 [info] Aborting indexing job.
+2025-08-23 11:59:33.004 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:59:33.004 [info] Indexing job successfully done or aborted.
+2025-08-23 12:01:23.420 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:01:23.422 [info] Aborting indexing job.
+2025-08-23 12:01:23.447 [error] Error getting server config, using proto default config Canceled
+2025-08-23 12:01:23.452 [error] Error getting server config, using proto default config Canceled

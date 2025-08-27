@@ -1,0 +1,19 @@
+FROM node:18-alpine
+
+# Imposta la directory di lavoro
+WORKDIR /app
+
+# Copia i file di package
+COPY package*.json ./
+
+# Installa le dipendenze
+RUN npm ci
+
+# Copia il codice dell'applicazione
+COPY . .
+
+# Espone la porta
+EXPOSE 5173
+
+# Comando per avviare l'applicazione in modalità sviluppo
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"] 

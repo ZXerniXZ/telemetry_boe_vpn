@@ -1,0 +1,20 @@
+# Dockerfile per Frontend React con Vite
+FROM node:18-alpine
+
+# Imposta la directory di lavoro
+WORKDIR /app
+
+# Copia package.json e package-lock.json
+COPY package*.json ./
+
+# Installa le dipendenze
+RUN npm ci --only=production
+
+# Copia il codice sorgente
+COPY . .
+
+# Espone la porta 5173 (default di Vite)
+EXPOSE 5173
+
+# Comando per avviare l'applicazione in modalità dev
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "5173"] 

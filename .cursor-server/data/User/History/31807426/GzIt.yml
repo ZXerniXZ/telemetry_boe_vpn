@@ -1,0 +1,69 @@
+version: '3.8'
+
+services:
+  # MQTT Server
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: telemetry_mqtt
+    ports:
+      - "1883:1883"      # MQTT
+      - "9001:9001"      # MQTT WebSocket
+    volumes:
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    networks:
+      - telemetry_network
+    restart: unless-stopped
+
+  # Backend Python (FastAPI)
+  backend:
+    build:
+      context: ./telemetry_boe_backend
+      dockerfile: Dockerfile
+    container_name: telemetry_backend
+    ports:
+      - "8001:8001"
+    environment:
+      - MQTT_HOST=mqtt
+      - MQTT_PORT=1883
+      - SCAN_SUBNET=10.8.0.0/24
+      - MIN_LAST_OCTET=30
+    volumes:
+      - ./telemetry_boe_backend/users.db:/app/users.db
+      - ./telemetry_boe_backend/backend.log:/app/backend.log
+    depends_on:
+      - mqtt
+    networks:
+      - telemetry_network
+    restart: unless-stopped
+
+  # Frontend React (Vite)
+  frontend:
+    build:
+      context: ./telemetry_boe_frontend
+      dockerfile: Dockerfile
+    container_name: telemetry_frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://10.8.0.9:8001
+      - VITE_MQTT_HOST=10.8.0.9
+      - VITE_MQTT_PORT=1883
+      - VITE_MQTT_WS_PORT=9001
+    depends_on:
+      - backend
+    networks:
+      - telemetry_network
+    restart: unless-stopped
+
+networks:
+  telemetry_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+
+volumes:
+  mqtt_data:
+  mqtt_log: 

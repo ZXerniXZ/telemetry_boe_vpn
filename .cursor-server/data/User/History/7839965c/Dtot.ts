@@ -1,0 +1,44 @@
+// Configurazione URL per API e MQTT
+// Modifica questi valori per cambiare l'indirizzo del server
+
+export const API_CONFIG = {
+  // Indirizzo del backend API
+  BASE_URL: 'http://10.8.0.9:8001',
+  
+  // Endpoint specifici
+  AUTH: {
+    LOGIN: '/auth/login',
+    REGISTER: '/auth/register',
+    USERS: '/auth/users',
+  },
+  
+  BOA: {
+    SCAN: '/scan',
+    ADD: '/aggiungiboa',
+    REMOVE: '/rimuoviboa',
+    VAIA: '/vaia',
+    STOP_VAIA: '/stop_vaia',
+    CHANGE_STATE: '/cambia_stato',
+    IS_GOING: '/isgoing',
+  }
+};
+
+export const MQTT_CONFIG = {
+  // Indirizzo WebSocket MQTT
+  WS_URL: 'ws://10.8.0.9:9001',
+  
+  // Configurazione client
+  CLIENT_ID: 'telemetry_frontend',
+  KEEPALIVE: 60,
+  RECONNECT_PERIOD: 2000,
+  CONNECT_TIMEOUT: 10000,
+};
+
+// Funzioni helper per costruire URL completi
+export const getApiUrl = (endpoint: string): string => {
+  return `${API_CONFIG.BASE_URL}${endpoint}`;
+};
+
+export const getMqttUrl = (): string => {
+  return MQTT_CONFIG.WS_URL;
+}; 

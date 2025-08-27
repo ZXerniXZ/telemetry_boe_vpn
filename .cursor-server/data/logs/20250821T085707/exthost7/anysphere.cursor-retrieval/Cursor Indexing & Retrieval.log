@@ -1,0 +1,48 @@
+2025-08-23 10:38:24.230 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-23 10:38:24.230 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-23 10:38:24.230 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-23 10:38:24.230 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 10:38:24.230 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 10:38:24.230 [info] Using existing keys for an index
+2025-08-23 10:38:24.230 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-23 10:38:24.282 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 10:38:24.283 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:38:24.292 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 10:38:25.588 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 10:38:25.846 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 10:38:26.898 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:38:26.901 [info] Indexing job successfully done or aborted.
+2025-08-23 10:38:26.939 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:38:35.063 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:43:11.895 [info] multiCodebaseIndexingJob dispose
+2025-08-23 10:43:11.895 [info] Aborting indexing job.
+2025-08-23 10:43:11.895 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:43:11.895 [info] Indexing job successfully done or aborted.
+2025-08-23 10:47:56.896 [info] multiCodebaseIndexingJob dispose
+2025-08-23 10:47:56.896 [info] Aborting indexing job.
+2025-08-23 10:47:56.896 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:47:56.896 [info] Indexing job successfully done or aborted.
+2025-08-23 10:52:41.900 [info] multiCodebaseIndexingJob dispose
+2025-08-23 10:52:41.900 [info] Aborting indexing job.
+2025-08-23 10:52:41.900 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:52:41.900 [info] Indexing job successfully done or aborted.
+2025-08-23 10:57:04.953 [info] multiCodebaseIndexingJob dispose
+2025-08-23 10:57:04.955 [info] Aborting indexing job.
+2025-08-23 10:57:04.960 [error] Error getting server config, using proto default config Canceled

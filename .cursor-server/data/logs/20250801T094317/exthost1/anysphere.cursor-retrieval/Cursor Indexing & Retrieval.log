@@ -1,0 +1,1438 @@
+2025-08-01 09:44:15.484 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-01 09:44:15.485 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-01 09:44:15.485 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-01 09:44:15.485 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-01 09:44:15.485 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-01 09:44:15.909 [info] Using existing keys for an index
+2025-08-01 09:44:15.909 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-01 09:44:15.925 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-01 09:44:15.930 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-01 09:44:15.931 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-01 09:44:15.933 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-01 09:44:15.934 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-01 09:44:15.934 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:44:15.940 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-01 09:44:15.967 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-01 09:44:15.983 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-01 09:44:16.004 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-01 09:44:16.030 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-01 09:44:16.641 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-01 09:44:16.687 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-01 09:44:16.698 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-01 09:44:16.766 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-01 09:44:16.769 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-01 09:44:16.770 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-01 09:44:16.771 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-01 09:44:16.847 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-01 09:44:16.856 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-01 09:44:16.933 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-01 09:44:17.075 [error] We currently do not allow indexing the home directory.
+2025-08-01 09:44:17.077 [info] Indexing job successfully done or aborted.
+2025-08-01 09:44:21.526 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:44:28.739 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:47:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:49:02.071 [info] multiCodebaseIndexingJob dispose
+2025-08-01 09:49:02.071 [info] Aborting indexing job.
+2025-08-01 09:49:02.072 [error] We currently do not allow indexing the home directory.
+2025-08-01 09:49:02.072 [info] Indexing job successfully done or aborted.
+2025-08-01 09:52:11.324 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:52:11.325 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:52:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:53:47.073 [info] multiCodebaseIndexingJob dispose
+2025-08-01 09:53:47.073 [info] Aborting indexing job.
+2025-08-01 09:53:47.073 [error] We currently do not allow indexing the home directory.
+2025-08-01 09:53:47.073 [info] Indexing job successfully done or aborted.
+2025-08-01 09:57:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 09:58:32.072 [info] multiCodebaseIndexingJob dispose
+2025-08-01 09:58:32.072 [info] Aborting indexing job.
+2025-08-01 09:58:32.072 [error] We currently do not allow indexing the home directory.
+2025-08-01 09:58:32.072 [info] Indexing job successfully done or aborted.
+2025-08-01 10:02:11.332 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:02:11.332 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:02:12.064 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:03:17.074 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:03:17.074 [info] Aborting indexing job.
+2025-08-01 10:03:17.074 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:03:17.074 [info] Indexing job successfully done or aborted.
+2025-08-01 10:07:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:08:02.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:08:02.088 [info] Aborting indexing job.
+2025-08-01 10:08:02.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:08:02.088 [info] Indexing job successfully done or aborted.
+2025-08-01 10:12:11.327 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:12:11.328 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:12:12.083 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:12:47.075 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:12:47.075 [info] Aborting indexing job.
+2025-08-01 10:12:47.075 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:12:47.075 [info] Indexing job successfully done or aborted.
+2025-08-01 10:17:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:17:32.077 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:17:32.077 [info] Aborting indexing job.
+2025-08-01 10:17:32.078 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:17:32.078 [info] Indexing job successfully done or aborted.
+2025-08-01 10:22:11.338 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:22:11.338 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:22:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:22:17.076 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:22:17.082 [info] Aborting indexing job.
+2025-08-01 10:22:17.082 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:22:17.082 [info] Indexing job successfully done or aborted.
+2025-08-01 10:27:02.076 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:27:02.076 [info] Aborting indexing job.
+2025-08-01 10:27:02.077 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:27:02.077 [info] Indexing job successfully done or aborted.
+2025-08-01 10:27:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:31:47.079 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:31:47.079 [info] Aborting indexing job.
+2025-08-01 10:31:47.079 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:31:47.079 [info] Indexing job successfully done or aborted.
+2025-08-01 10:32:11.373 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:32:11.373 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:32:12.071 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:36:32.078 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:36:32.078 [info] Aborting indexing job.
+2025-08-01 10:36:32.078 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:36:32.078 [info] Indexing job successfully done or aborted.
+2025-08-01 10:37:12.064 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:41:17.078 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:41:17.078 [info] Aborting indexing job.
+2025-08-01 10:41:17.078 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:41:17.078 [info] Indexing job successfully done or aborted.
+2025-08-01 10:42:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:42:11.335 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:42:12.072 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:46:02.078 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:46:02.078 [info] Aborting indexing job.
+2025-08-01 10:46:02.078 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:46:02.078 [info] Indexing job successfully done or aborted.
+2025-08-01 10:47:12.080 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:50:47.080 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:50:47.080 [info] Aborting indexing job.
+2025-08-01 10:50:47.080 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:50:47.080 [info] Indexing job successfully done or aborted.
+2025-08-01 10:52:11.357 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:52:11.358 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:52:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 10:55:32.079 [info] multiCodebaseIndexingJob dispose
+2025-08-01 10:55:32.079 [info] Aborting indexing job.
+2025-08-01 10:55:32.079 [error] We currently do not allow indexing the home directory.
+2025-08-01 10:55:32.079 [info] Indexing job successfully done or aborted.
+2025-08-01 10:57:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:00:17.080 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:00:17.080 [info] Aborting indexing job.
+2025-08-01 11:00:17.080 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:00:17.080 [info] Indexing job successfully done or aborted.
+2025-08-01 11:02:11.345 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:02:11.345 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:02:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:05:02.081 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:05:02.084 [info] Aborting indexing job.
+2025-08-01 11:05:02.084 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:05:02.084 [info] Indexing job successfully done or aborted.
+2025-08-01 11:07:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:09:47.080 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:09:47.080 [info] Aborting indexing job.
+2025-08-01 11:09:47.080 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:09:47.081 [info] Indexing job successfully done or aborted.
+2025-08-01 11:12:11.370 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:12:11.371 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:12:12.055 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:14:32.081 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:14:32.081 [info] Aborting indexing job.
+2025-08-01 11:14:32.081 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:14:32.081 [info] Indexing job successfully done or aborted.
+2025-08-01 11:17:12.052 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:19:17.081 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:19:17.081 [info] Aborting indexing job.
+2025-08-01 11:19:17.081 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:19:17.081 [info] Indexing job successfully done or aborted.
+2025-08-01 11:22:11.333 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:22:11.333 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:22:12.064 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:24:02.083 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:24:02.086 [info] Aborting indexing job.
+2025-08-01 11:24:02.086 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:24:02.086 [info] Indexing job successfully done or aborted.
+2025-08-01 11:27:12.070 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:28:47.082 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:28:47.082 [info] Aborting indexing job.
+2025-08-01 11:28:47.082 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:28:47.082 [info] Indexing job successfully done or aborted.
+2025-08-01 11:32:11.336 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:32:11.336 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:32:12.054 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:33:32.082 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:33:32.082 [info] Aborting indexing job.
+2025-08-01 11:33:32.082 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:33:32.082 [info] Indexing job successfully done or aborted.
+2025-08-01 11:37:12.051 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:38:17.082 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:38:17.082 [info] Aborting indexing job.
+2025-08-01 11:38:17.082 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:38:17.082 [info] Indexing job successfully done or aborted.
+2025-08-01 11:42:11.333 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:42:11.333 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:42:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:43:02.083 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:43:02.083 [info] Aborting indexing job.
+2025-08-01 11:43:02.083 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:43:02.083 [info] Indexing job successfully done or aborted.
+2025-08-01 11:47:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:47:47.084 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:47:47.084 [info] Aborting indexing job.
+2025-08-01 11:47:47.084 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:47:47.084 [info] Indexing job successfully done or aborted.
+2025-08-01 11:52:11.345 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:52:11.345 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:52:12.063 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:52:32.085 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:52:32.085 [info] Aborting indexing job.
+2025-08-01 11:52:32.085 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:52:32.085 [info] Indexing job successfully done or aborted.
+2025-08-01 11:57:12.068 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 11:57:17.084 [info] multiCodebaseIndexingJob dispose
+2025-08-01 11:57:17.085 [info] Aborting indexing job.
+2025-08-01 11:57:17.085 [error] We currently do not allow indexing the home directory.
+2025-08-01 11:57:17.085 [info] Indexing job successfully done or aborted.
+2025-08-01 12:02:02.085 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:02:02.085 [info] Aborting indexing job.
+2025-08-01 12:02:02.086 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:02:02.086 [info] Indexing job successfully done or aborted.
+2025-08-01 12:02:11.343 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:02:11.343 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:02:12.068 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:06:47.086 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:06:47.086 [info] Aborting indexing job.
+2025-08-01 12:06:47.086 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:06:47.086 [info] Indexing job successfully done or aborted.
+2025-08-01 12:07:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:11:32.087 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:11:32.087 [info] Aborting indexing job.
+2025-08-01 12:11:32.087 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:11:32.087 [info] Indexing job successfully done or aborted.
+2025-08-01 12:12:11.366 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:12:11.366 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:12:12.072 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:16:17.087 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:16:17.088 [info] Aborting indexing job.
+2025-08-01 12:16:17.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:16:17.088 [info] Indexing job successfully done or aborted.
+2025-08-01 12:17:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:21:02.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:21:02.088 [info] Aborting indexing job.
+2025-08-01 12:21:02.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:21:02.088 [info] Indexing job successfully done or aborted.
+2025-08-01 12:22:11.348 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:22:11.349 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:22:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:25:47.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:25:47.088 [info] Aborting indexing job.
+2025-08-01 12:25:47.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:25:47.088 [info] Indexing job successfully done or aborted.
+2025-08-01 12:27:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:30:32.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:30:32.088 [info] Aborting indexing job.
+2025-08-01 12:30:32.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:30:32.088 [info] Indexing job successfully done or aborted.
+2025-08-01 12:32:11.349 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:32:11.349 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:32:12.068 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:35:17.087 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:35:17.087 [info] Aborting indexing job.
+2025-08-01 12:35:17.087 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:35:17.087 [info] Indexing job successfully done or aborted.
+2025-08-01 12:37:12.055 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:40:02.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:40:02.089 [info] Aborting indexing job.
+2025-08-01 12:40:02.089 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:40:02.089 [info] Indexing job successfully done or aborted.
+2025-08-01 12:42:11.322 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:42:11.323 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:42:12.055 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:44:47.087 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:44:47.087 [info] Aborting indexing job.
+2025-08-01 12:44:47.088 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:44:47.088 [info] Indexing job successfully done or aborted.
+2025-08-01 12:47:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:49:32.087 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:49:32.087 [info] Aborting indexing job.
+2025-08-01 12:49:32.087 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:49:32.087 [info] Indexing job successfully done or aborted.
+2025-08-01 12:52:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:52:11.337 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:52:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:54:17.088 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:54:17.089 [info] Aborting indexing job.
+2025-08-01 12:54:17.089 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:54:17.089 [info] Indexing job successfully done or aborted.
+2025-08-01 12:57:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 12:59:02.090 [info] multiCodebaseIndexingJob dispose
+2025-08-01 12:59:02.090 [info] Aborting indexing job.
+2025-08-01 12:59:02.090 [error] We currently do not allow indexing the home directory.
+2025-08-01 12:59:02.090 [info] Indexing job successfully done or aborted.
+2025-08-01 13:02:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:02:11.334 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:02:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:03:47.089 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:03:47.089 [info] Aborting indexing job.
+2025-08-01 13:03:47.089 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:03:47.089 [info] Indexing job successfully done or aborted.
+2025-08-01 13:07:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:08:32.090 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:08:32.090 [info] Aborting indexing job.
+2025-08-01 13:08:32.090 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:08:32.090 [info] Indexing job successfully done or aborted.
+2025-08-01 13:12:11.332 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:12:11.332 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:12:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:13:17.091 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:13:17.091 [info] Aborting indexing job.
+2025-08-01 13:13:17.091 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:13:17.091 [info] Indexing job successfully done or aborted.
+2025-08-01 13:17:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:18:02.092 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:18:02.092 [info] Aborting indexing job.
+2025-08-01 13:18:02.092 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:18:02.092 [info] Indexing job successfully done or aborted.
+2025-08-01 13:22:11.333 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:22:11.333 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:22:12.074 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:22:47.092 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:22:47.092 [info] Aborting indexing job.
+2025-08-01 13:22:47.092 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:22:47.092 [info] Indexing job successfully done or aborted.
+2025-08-01 13:27:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:27:32.094 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:27:32.094 [info] Aborting indexing job.
+2025-08-01 13:27:32.095 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:27:32.095 [info] Indexing job successfully done or aborted.
+2025-08-01 13:32:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:32:11.334 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:32:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:32:17.094 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:32:17.094 [info] Aborting indexing job.
+2025-08-01 13:32:17.094 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:32:17.094 [info] Indexing job successfully done or aborted.
+2025-08-01 13:37:02.093 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:37:02.094 [info] Aborting indexing job.
+2025-08-01 13:37:02.094 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:37:02.094 [info] Indexing job successfully done or aborted.
+2025-08-01 13:37:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:41:47.094 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:41:47.094 [info] Aborting indexing job.
+2025-08-01 13:41:47.094 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:41:47.094 [info] Indexing job successfully done or aborted.
+2025-08-01 13:42:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:42:11.334 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:42:12.065 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:46:32.095 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:46:32.095 [info] Aborting indexing job.
+2025-08-01 13:46:32.095 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:46:32.095 [info] Indexing job successfully done or aborted.
+2025-08-01 13:47:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:51:17.096 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:51:17.096 [info] Aborting indexing job.
+2025-08-01 13:51:17.096 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:51:17.096 [info] Indexing job successfully done or aborted.
+2025-08-01 13:52:11.350 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:52:11.350 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:52:12.073 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 13:56:02.098 [info] multiCodebaseIndexingJob dispose
+2025-08-01 13:56:02.100 [info] Aborting indexing job.
+2025-08-01 13:56:02.100 [error] We currently do not allow indexing the home directory.
+2025-08-01 13:56:02.100 [info] Indexing job successfully done or aborted.
+2025-08-01 13:57:12.069 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:00:47.098 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:00:47.098 [info] Aborting indexing job.
+2025-08-01 14:00:47.098 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:00:47.098 [info] Indexing job successfully done or aborted.
+2025-08-01 14:02:11.347 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:02:11.347 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:02:12.066 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:05:32.099 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:05:32.099 [info] Aborting indexing job.
+2025-08-01 14:05:32.099 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:05:32.099 [info] Indexing job successfully done or aborted.
+2025-08-01 14:07:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:10:17.100 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:10:17.100 [info] Aborting indexing job.
+2025-08-01 14:10:17.100 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:10:17.100 [info] Indexing job successfully done or aborted.
+2025-08-01 14:12:11.350 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:12:11.350 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:12:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:15:02.101 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:15:02.102 [info] Aborting indexing job.
+2025-08-01 14:15:02.102 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:15:02.102 [info] Indexing job successfully done or aborted.
+2025-08-01 14:17:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:19:47.106 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:19:47.112 [info] Aborting indexing job.
+2025-08-01 14:19:47.112 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:19:47.112 [info] Indexing job successfully done or aborted.
+2025-08-01 14:22:11.329 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:22:11.330 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:22:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:24:32.105 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:24:32.105 [info] Aborting indexing job.
+2025-08-01 14:24:32.105 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:24:32.105 [info] Indexing job successfully done or aborted.
+2025-08-01 14:27:12.070 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:29:17.108 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:29:17.108 [info] Aborting indexing job.
+2025-08-01 14:29:17.108 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:29:17.108 [info] Indexing job successfully done or aborted.
+2025-08-01 14:32:11.338 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:32:11.338 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:32:12.065 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:34:02.108 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:34:02.108 [info] Aborting indexing job.
+2025-08-01 14:34:02.108 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:34:02.108 [info] Indexing job successfully done or aborted.
+2025-08-01 14:37:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:38:47.107 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:38:47.107 [info] Aborting indexing job.
+2025-08-01 14:38:47.107 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:38:47.107 [info] Indexing job successfully done or aborted.
+2025-08-01 14:42:11.352 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:42:11.352 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:42:12.063 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:43:32.107 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:43:32.107 [info] Aborting indexing job.
+2025-08-01 14:43:32.108 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:43:32.108 [info] Indexing job successfully done or aborted.
+2025-08-01 14:47:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:48:17.108 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:48:17.108 [info] Aborting indexing job.
+2025-08-01 14:48:17.108 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:48:17.108 [info] Indexing job successfully done or aborted.
+2025-08-01 14:52:11.336 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:52:11.336 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:52:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:53:02.109 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:53:02.109 [info] Aborting indexing job.
+2025-08-01 14:53:02.109 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:53:02.109 [info] Indexing job successfully done or aborted.
+2025-08-01 14:57:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 14:57:47.110 [info] multiCodebaseIndexingJob dispose
+2025-08-01 14:57:47.110 [info] Aborting indexing job.
+2025-08-01 14:57:47.110 [error] We currently do not allow indexing the home directory.
+2025-08-01 14:57:47.110 [info] Indexing job successfully done or aborted.
+2025-08-01 15:02:11.334 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:02:11.335 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:02:12.055 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:02:32.110 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:02:32.110 [info] Aborting indexing job.
+2025-08-01 15:02:32.110 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:02:32.110 [info] Indexing job successfully done or aborted.
+2025-08-01 15:07:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:07:17.110 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:07:17.111 [info] Aborting indexing job.
+2025-08-01 15:07:17.111 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:07:17.111 [info] Indexing job successfully done or aborted.
+2025-08-01 15:12:02.110 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:12:02.111 [info] Aborting indexing job.
+2025-08-01 15:12:02.111 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:12:02.111 [info] Indexing job successfully done or aborted.
+2025-08-01 15:12:11.332 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:12:11.332 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:12:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:16:47.112 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:16:47.112 [info] Aborting indexing job.
+2025-08-01 15:16:47.112 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:16:47.112 [info] Indexing job successfully done or aborted.
+2025-08-01 15:17:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:21:32.113 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:21:32.113 [info] Aborting indexing job.
+2025-08-01 15:21:32.113 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:21:32.113 [info] Indexing job successfully done or aborted.
+2025-08-01 15:22:11.336 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:22:11.336 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:22:12.117 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:26:17.114 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:26:17.116 [info] Aborting indexing job.
+2025-08-01 15:26:17.116 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:26:17.116 [info] Indexing job successfully done or aborted.
+2025-08-01 15:27:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:31:02.115 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:31:02.115 [info] Aborting indexing job.
+2025-08-01 15:31:02.115 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:31:02.115 [info] Indexing job successfully done or aborted.
+2025-08-01 15:32:11.330 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:32:11.330 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:32:12.055 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:35:47.116 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:35:47.116 [info] Aborting indexing job.
+2025-08-01 15:35:47.116 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:35:47.116 [info] Indexing job successfully done or aborted.
+2025-08-01 15:37:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:40:32.116 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:40:32.116 [info] Aborting indexing job.
+2025-08-01 15:40:32.116 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:40:32.116 [info] Indexing job successfully done or aborted.
+2025-08-01 15:42:11.398 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:42:11.399 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:42:12.069 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:45:17.117 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:45:17.117 [info] Aborting indexing job.
+2025-08-01 15:45:17.117 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:45:17.117 [info] Indexing job successfully done or aborted.
+2025-08-01 15:47:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:50:02.120 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:50:02.120 [info] Aborting indexing job.
+2025-08-01 15:50:02.120 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:50:02.121 [info] Indexing job successfully done or aborted.
+2025-08-01 15:52:11.336 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:52:11.337 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:52:12.054 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:54:47.118 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:54:47.118 [info] Aborting indexing job.
+2025-08-01 15:54:47.118 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:54:47.118 [info] Indexing job successfully done or aborted.
+2025-08-01 15:57:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 15:59:32.120 [info] multiCodebaseIndexingJob dispose
+2025-08-01 15:59:32.120 [info] Aborting indexing job.
+2025-08-01 15:59:32.120 [error] We currently do not allow indexing the home directory.
+2025-08-01 15:59:32.120 [info] Indexing job successfully done or aborted.
+2025-08-01 16:02:11.328 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:02:11.328 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:02:12.053 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:04:17.120 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:04:17.120 [info] Aborting indexing job.
+2025-08-01 16:04:17.120 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:04:17.120 [info] Indexing job successfully done or aborted.
+2025-08-01 16:07:12.064 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:09:02.124 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:09:02.124 [info] Aborting indexing job.
+2025-08-01 16:09:02.124 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:09:02.124 [info] Indexing job successfully done or aborted.
+2025-08-01 16:12:11.324 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:12:11.324 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:12:12.054 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:13:47.125 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:13:47.125 [info] Aborting indexing job.
+2025-08-01 16:13:47.125 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:13:47.125 [info] Indexing job successfully done or aborted.
+2025-08-01 16:17:12.074 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:18:32.126 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:18:32.126 [info] Aborting indexing job.
+2025-08-01 16:18:32.126 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:18:32.126 [info] Indexing job successfully done or aborted.
+2025-08-01 16:22:11.368 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:22:11.368 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:22:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:23:17.125 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:23:17.125 [info] Aborting indexing job.
+2025-08-01 16:23:17.125 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:23:17.125 [info] Indexing job successfully done or aborted.
+2025-08-01 16:27:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:28:02.125 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:28:02.126 [info] Aborting indexing job.
+2025-08-01 16:28:02.126 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:28:02.126 [info] Indexing job successfully done or aborted.
+2025-08-01 16:32:11.353 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:32:11.353 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:32:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:32:47.127 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:32:47.127 [info] Aborting indexing job.
+2025-08-01 16:32:47.127 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:32:47.127 [info] Indexing job successfully done or aborted.
+2025-08-01 16:37:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:37:32.127 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:37:32.127 [info] Aborting indexing job.
+2025-08-01 16:37:32.127 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:37:32.127 [info] Indexing job successfully done or aborted.
+2025-08-01 16:42:11.338 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:42:11.338 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:42:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:42:17.128 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:42:17.128 [info] Aborting indexing job.
+2025-08-01 16:42:17.128 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:42:17.128 [info] Indexing job successfully done or aborted.
+2025-08-01 16:47:02.129 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:47:02.129 [info] Aborting indexing job.
+2025-08-01 16:47:02.129 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:47:02.129 [info] Indexing job successfully done or aborted.
+2025-08-01 16:47:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:51:47.129 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:51:47.129 [info] Aborting indexing job.
+2025-08-01 16:51:47.129 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:51:47.129 [info] Indexing job successfully done or aborted.
+2025-08-01 16:52:11.326 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:52:11.326 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:52:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 16:56:32.129 [info] multiCodebaseIndexingJob dispose
+2025-08-01 16:56:32.130 [info] Aborting indexing job.
+2025-08-01 16:56:32.130 [error] We currently do not allow indexing the home directory.
+2025-08-01 16:56:32.130 [info] Indexing job successfully done or aborted.
+2025-08-01 16:57:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:01:17.130 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:01:17.130 [info] Aborting indexing job.
+2025-08-01 17:01:17.130 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:01:17.130 [info] Indexing job successfully done or aborted.
+2025-08-01 17:02:11.333 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:02:11.334 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:02:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:06:02.136 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:06:02.136 [info] Aborting indexing job.
+2025-08-01 17:06:02.136 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:06:02.136 [info] Indexing job successfully done or aborted.
+2025-08-01 17:07:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:10:47.136 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:10:47.136 [info] Aborting indexing job.
+2025-08-01 17:10:47.136 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:10:47.136 [info] Indexing job successfully done or aborted.
+2025-08-01 17:12:11.345 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:12:11.346 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:12:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:15:32.137 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:15:32.137 [info] Aborting indexing job.
+2025-08-01 17:15:32.137 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:15:32.137 [info] Indexing job successfully done or aborted.
+2025-08-01 17:17:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:20:17.138 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:20:17.138 [info] Aborting indexing job.
+2025-08-01 17:20:17.138 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:20:17.138 [info] Indexing job successfully done or aborted.
+2025-08-01 17:22:11.333 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:22:11.333 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:22:12.063 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:25:02.137 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:25:02.137 [info] Aborting indexing job.
+2025-08-01 17:25:02.137 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:25:02.137 [info] Indexing job successfully done or aborted.
+2025-08-01 17:27:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:29:47.136 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:29:47.136 [info] Aborting indexing job.
+2025-08-01 17:29:47.136 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:29:47.137 [info] Indexing job successfully done or aborted.
+2025-08-01 17:32:11.329 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:32:11.329 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:32:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:34:32.138 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:34:32.139 [info] Aborting indexing job.
+2025-08-01 17:34:32.139 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:34:32.139 [info] Indexing job successfully done or aborted.
+2025-08-01 17:37:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:39:17.138 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:39:17.138 [info] Aborting indexing job.
+2025-08-01 17:39:17.138 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:39:17.138 [info] Indexing job successfully done or aborted.
+2025-08-01 17:42:11.329 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:42:11.329 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:42:12.072 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:44:02.139 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:44:02.140 [info] Aborting indexing job.
+2025-08-01 17:44:02.140 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:44:02.140 [info] Indexing job successfully done or aborted.
+2025-08-01 17:47:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:48:47.140 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:48:47.140 [info] Aborting indexing job.
+2025-08-01 17:48:47.140 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:48:47.140 [info] Indexing job successfully done or aborted.
+2025-08-01 17:52:11.325 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:52:11.325 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:52:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:53:32.141 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:53:32.141 [info] Aborting indexing job.
+2025-08-01 17:53:32.141 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:53:32.141 [info] Indexing job successfully done or aborted.
+2025-08-01 17:57:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 17:58:17.142 [info] multiCodebaseIndexingJob dispose
+2025-08-01 17:58:17.142 [info] Aborting indexing job.
+2025-08-01 17:58:17.142 [error] We currently do not allow indexing the home directory.
+2025-08-01 17:58:17.142 [info] Indexing job successfully done or aborted.
+2025-08-01 18:02:11.329 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:02:11.329 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:02:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:03:02.142 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:03:02.142 [info] Aborting indexing job.
+2025-08-01 18:03:02.142 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:03:02.142 [info] Indexing job successfully done or aborted.
+2025-08-01 18:07:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:07:47.143 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:07:47.143 [info] Aborting indexing job.
+2025-08-01 18:07:47.143 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:07:47.143 [info] Indexing job successfully done or aborted.
+2025-08-01 18:12:11.332 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:12:11.333 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:12:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:12:32.142 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:12:32.142 [info] Aborting indexing job.
+2025-08-01 18:12:32.142 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:12:32.142 [info] Indexing job successfully done or aborted.
+2025-08-01 18:17:12.056 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:17:17.143 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:17:17.143 [info] Aborting indexing job.
+2025-08-01 18:17:17.143 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:17:17.143 [info] Indexing job successfully done or aborted.
+2025-08-01 18:22:02.144 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:22:02.145 [info] Aborting indexing job.
+2025-08-01 18:22:02.145 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:22:02.145 [info] Indexing job successfully done or aborted.
+2025-08-01 18:22:11.343 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:22:11.344 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:22:12.063 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:26:47.144 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:26:47.145 [info] Aborting indexing job.
+2025-08-01 18:26:47.145 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:26:47.145 [info] Indexing job successfully done or aborted.
+2025-08-01 18:27:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:31:32.145 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:31:32.145 [info] Aborting indexing job.
+2025-08-01 18:31:32.145 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:31:32.145 [info] Indexing job successfully done or aborted.
+2025-08-01 18:32:11.328 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:32:11.328 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:32:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:36:17.146 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:36:17.146 [info] Aborting indexing job.
+2025-08-01 18:36:17.146 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:36:17.146 [info] Indexing job successfully done or aborted.
+2025-08-01 18:37:12.061 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:41:02.148 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:41:02.148 [info] Aborting indexing job.
+2025-08-01 18:41:02.148 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:41:02.148 [info] Indexing job successfully done or aborted.
+2025-08-01 18:42:11.324 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:42:11.324 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:42:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:45:47.154 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:45:47.155 [info] Aborting indexing job.
+2025-08-01 18:45:47.155 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:45:47.155 [info] Indexing job successfully done or aborted.
+2025-08-01 18:47:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:50:32.154 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:50:32.154 [info] Aborting indexing job.
+2025-08-01 18:50:32.154 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:50:32.154 [info] Indexing job successfully done or aborted.
+2025-08-01 18:52:11.358 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:52:11.358 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:52:12.057 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 18:55:17.155 [info] multiCodebaseIndexingJob dispose
+2025-08-01 18:55:17.155 [info] Aborting indexing job.
+2025-08-01 18:55:17.155 [error] We currently do not allow indexing the home directory.
+2025-08-01 18:55:17.155 [info] Indexing job successfully done or aborted.
+2025-08-01 18:57:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:00:02.158 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:00:02.158 [info] Aborting indexing job.
+2025-08-01 19:00:02.158 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:00:02.158 [info] Indexing job successfully done or aborted.
+2025-08-01 19:02:11.346 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:02:11.346 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:02:12.062 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:04:47.159 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:04:47.159 [info] Aborting indexing job.
+2025-08-01 19:04:47.159 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:04:47.160 [info] Indexing job successfully done or aborted.
+2025-08-01 19:07:12.058 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:09:32.159 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:09:32.159 [info] Aborting indexing job.
+2025-08-01 19:09:32.159 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:09:32.159 [info] Indexing job successfully done or aborted.
+2025-08-01 19:12:11.331 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:12:11.331 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:12:12.067 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:14:17.159 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:14:17.159 [info] Aborting indexing job.
+2025-08-01 19:14:17.159 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:14:17.159 [info] Indexing job successfully done or aborted.
+2025-08-01 19:17:12.060 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:19:02.159 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:19:02.160 [info] Aborting indexing job.
+2025-08-01 19:19:02.160 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:19:02.160 [info] Indexing job successfully done or aborted.
+2025-08-01 19:22:11.340 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:22:11.340 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:22:12.065 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:23:47.160 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:23:47.160 [info] Aborting indexing job.
+2025-08-01 19:23:47.160 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:23:47.160 [info] Indexing job successfully done or aborted.
+2025-08-01 19:27:12.065 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:28:32.161 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:28:32.161 [info] Aborting indexing job.
+2025-08-01 19:28:32.161 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:28:32.161 [info] Indexing job successfully done or aborted.
+2025-08-01 19:32:11.357 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:32:11.357 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:32:12.059 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-01 19:33:17.162 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:33:17.162 [info] Aborting indexing job.
+2025-08-01 19:33:17.162 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:33:17.162 [info] Indexing job successfully done or aborted.
+2025-08-01 19:38:02.164 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:38:02.164 [info] Aborting indexing job.
+2025-08-01 19:38:02.164 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:38:02.164 [info] Indexing job successfully done or aborted.
+2025-08-01 19:42:47.165 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:42:47.165 [info] Aborting indexing job.
+2025-08-01 19:42:47.165 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:42:47.165 [info] Indexing job successfully done or aborted.
+2025-08-01 19:47:32.166 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:47:32.166 [info] Aborting indexing job.
+2025-08-01 19:47:32.167 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:47:32.167 [info] Indexing job successfully done or aborted.
+2025-08-01 19:52:17.167 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:52:17.167 [info] Aborting indexing job.
+2025-08-01 19:52:17.167 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:52:17.167 [info] Indexing job successfully done or aborted.
+2025-08-01 19:57:02.168 [info] multiCodebaseIndexingJob dispose
+2025-08-01 19:57:02.168 [info] Aborting indexing job.
+2025-08-01 19:57:02.168 [error] We currently do not allow indexing the home directory.
+2025-08-01 19:57:02.168 [info] Indexing job successfully done or aborted.
+2025-08-01 20:01:47.168 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:01:47.168 [info] Aborting indexing job.
+2025-08-01 20:01:47.168 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:01:47.168 [info] Indexing job successfully done or aborted.
+2025-08-01 20:06:32.169 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:06:32.169 [info] Aborting indexing job.
+2025-08-01 20:06:32.169 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:06:32.169 [info] Indexing job successfully done or aborted.
+2025-08-01 20:11:17.170 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:11:17.170 [info] Aborting indexing job.
+2025-08-01 20:11:17.170 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:11:17.170 [info] Indexing job successfully done or aborted.
+2025-08-01 20:16:02.170 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:16:02.171 [info] Aborting indexing job.
+2025-08-01 20:16:02.171 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:16:02.171 [info] Indexing job successfully done or aborted.
+2025-08-01 20:20:47.170 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:20:47.170 [info] Aborting indexing job.
+2025-08-01 20:20:47.170 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:20:47.170 [info] Indexing job successfully done or aborted.
+2025-08-01 20:25:32.170 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:25:32.170 [info] Aborting indexing job.
+2025-08-01 20:25:32.170 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:25:32.170 [info] Indexing job successfully done or aborted.
+2025-08-01 20:30:17.170 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:30:17.170 [info] Aborting indexing job.
+2025-08-01 20:30:17.171 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:30:17.171 [info] Indexing job successfully done or aborted.
+2025-08-01 20:35:02.171 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:35:02.171 [info] Aborting indexing job.
+2025-08-01 20:35:02.171 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:35:02.171 [info] Indexing job successfully done or aborted.
+2025-08-01 20:39:47.172 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:39:47.172 [info] Aborting indexing job.
+2025-08-01 20:39:47.172 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:39:47.172 [info] Indexing job successfully done or aborted.
+2025-08-01 20:44:32.172 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:44:32.173 [info] Aborting indexing job.
+2025-08-01 20:44:32.173 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:44:32.173 [info] Indexing job successfully done or aborted.
+2025-08-01 20:49:17.174 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:49:17.174 [info] Aborting indexing job.
+2025-08-01 20:49:17.174 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:49:17.174 [info] Indexing job successfully done or aborted.
+2025-08-01 20:54:02.174 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:54:02.175 [info] Aborting indexing job.
+2025-08-01 20:54:02.175 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:54:02.175 [info] Indexing job successfully done or aborted.
+2025-08-01 20:58:47.175 [info] multiCodebaseIndexingJob dispose
+2025-08-01 20:58:47.175 [info] Aborting indexing job.
+2025-08-01 20:58:47.175 [error] We currently do not allow indexing the home directory.
+2025-08-01 20:58:47.175 [info] Indexing job successfully done or aborted.
+2025-08-01 21:03:32.176 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:03:32.176 [info] Aborting indexing job.
+2025-08-01 21:03:32.176 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:03:32.176 [info] Indexing job successfully done or aborted.
+2025-08-01 21:08:17.177 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:08:17.177 [info] Aborting indexing job.
+2025-08-01 21:08:17.177 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:08:17.177 [info] Indexing job successfully done or aborted.
+2025-08-01 21:13:02.179 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:13:02.179 [info] Aborting indexing job.
+2025-08-01 21:13:02.179 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:13:02.179 [info] Indexing job successfully done or aborted.
+2025-08-01 21:17:47.179 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:17:47.179 [info] Aborting indexing job.
+2025-08-01 21:17:47.179 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:17:47.179 [info] Indexing job successfully done or aborted.
+2025-08-01 21:22:32.180 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:22:32.180 [info] Aborting indexing job.
+2025-08-01 21:22:32.180 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:22:32.180 [info] Indexing job successfully done or aborted.
+2025-08-01 21:27:17.181 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:27:17.181 [info] Aborting indexing job.
+2025-08-01 21:27:17.181 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:27:17.181 [info] Indexing job successfully done or aborted.
+2025-08-01 21:32:02.183 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:32:02.183 [info] Aborting indexing job.
+2025-08-01 21:32:02.183 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:32:02.183 [info] Indexing job successfully done or aborted.
+2025-08-01 21:36:47.184 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:36:47.184 [info] Aborting indexing job.
+2025-08-01 21:36:47.184 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:36:47.184 [info] Indexing job successfully done or aborted.
+2025-08-01 21:41:32.185 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:41:32.185 [info] Aborting indexing job.
+2025-08-01 21:41:32.185 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:41:32.186 [info] Indexing job successfully done or aborted.
+2025-08-01 21:46:17.187 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:46:17.187 [info] Aborting indexing job.
+2025-08-01 21:46:17.187 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:46:17.187 [info] Indexing job successfully done or aborted.
+2025-08-01 21:51:02.188 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:51:02.188 [info] Aborting indexing job.
+2025-08-01 21:51:02.188 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:51:02.188 [info] Indexing job successfully done or aborted.
+2025-08-01 21:55:47.188 [info] multiCodebaseIndexingJob dispose
+2025-08-01 21:55:47.188 [info] Aborting indexing job.
+2025-08-01 21:55:47.188 [error] We currently do not allow indexing the home directory.
+2025-08-01 21:55:47.188 [info] Indexing job successfully done or aborted.
+2025-08-01 22:00:32.189 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:00:32.189 [info] Aborting indexing job.
+2025-08-01 22:00:32.189 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:00:32.189 [info] Indexing job successfully done or aborted.
+2025-08-01 22:05:17.190 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:05:17.190 [info] Aborting indexing job.
+2025-08-01 22:05:17.190 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:05:17.190 [info] Indexing job successfully done or aborted.
+2025-08-01 22:10:02.191 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:10:02.191 [info] Aborting indexing job.
+2025-08-01 22:10:02.191 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:10:02.191 [info] Indexing job successfully done or aborted.
+2025-08-01 22:14:47.191 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:14:47.192 [info] Aborting indexing job.
+2025-08-01 22:14:47.192 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:14:47.192 [info] Indexing job successfully done or aborted.
+2025-08-01 22:19:32.192 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:19:32.192 [info] Aborting indexing job.
+2025-08-01 22:19:32.192 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:19:32.192 [info] Indexing job successfully done or aborted.
+2025-08-01 22:24:17.192 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:24:17.192 [info] Aborting indexing job.
+2025-08-01 22:24:17.192 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:24:17.192 [info] Indexing job successfully done or aborted.
+2025-08-01 22:29:02.193 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:29:02.193 [info] Aborting indexing job.
+2025-08-01 22:29:02.193 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:29:02.193 [info] Indexing job successfully done or aborted.
+2025-08-01 22:33:47.193 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:33:47.193 [info] Aborting indexing job.
+2025-08-01 22:33:47.193 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:33:47.193 [info] Indexing job successfully done or aborted.
+2025-08-01 22:38:32.195 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:38:32.195 [info] Aborting indexing job.
+2025-08-01 22:38:32.195 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:38:32.195 [info] Indexing job successfully done or aborted.
+2025-08-01 22:43:17.195 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:43:17.195 [info] Aborting indexing job.
+2025-08-01 22:43:17.195 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:43:17.195 [info] Indexing job successfully done or aborted.
+2025-08-01 22:48:02.196 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:48:02.196 [info] Aborting indexing job.
+2025-08-01 22:48:02.196 [error] We currently do not allow indexing the home directory.
+2025-08-01 22:48:02.196 [info] Indexing job successfully done or aborted.
+2025-08-01 22:52:13.588 [info] multiCodebaseIndexingJob dispose
+2025-08-01 22:52:13.590 [info] Aborting indexing job.
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.595 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.595 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.603 [error] Error getting server config, using proto default config Canceled

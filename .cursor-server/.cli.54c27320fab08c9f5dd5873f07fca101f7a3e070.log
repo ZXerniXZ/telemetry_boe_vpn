@@ -1,0 +1,12 @@
+Listening on 127.0.0.1:36363
+[2025-08-04 13:43:59] info Disposed of connection to running server.
+[2025-08-04 13:43:59] info Checking /root/.cursor-server/cli/servers/Stable-54c27320fab08c9f5dd5873f07fca101f7a3e070/log.txt and /root/.cursor-server/cli/servers/Stable-54c27320fab08c9f5dd5873f07fca101f7a3e070/pid.txt for a running server...
+[2025-08-04 13:44:00] info Downloading Cursor server -> /tmp/.tmpQi9DAJ/vscode-reh-linux-x64.tar.gz
+[2025-08-04 13:44:37] info server entrypoint: cursor-server
+[2025-08-04 13:44:37] info Starting server...
+[2025-08-04 13:44:37] info Server started
+[2025-08-04 13:45:22] info Disposed of connection to running server.
+[2025-08-04 13:45:23] info Disposed of connection to running server.
+[2025-08-04 13:45:23] info Checking /root/.cursor-server/cli/servers/Stable-54c27320fab08c9f5dd5873f07fca101f7a3e070/log.txt and /root/.cursor-server/cli/servers/Stable-54c27320fab08c9f5dd5873f07fca101f7a3e070/pid.txt for a running server...
+[2025-08-04 13:45:23] info Found running server (pid=256110)
+[2025-08-04 14:36:52] info Disposed of connection to running server.

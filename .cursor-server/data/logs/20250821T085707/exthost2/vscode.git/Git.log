@@ -1,0 +1,385 @@
+2025-08-21 09:37:09.368 [info] [main] Log level: Info
+2025-08-21 09:37:09.368 [info] [main] Validating found git in: "git"
+2025-08-21 09:37:09.368 [info] [main] Using git "2.48.1" from "git"
+2025-08-21 09:37:09.368 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-21 09:37:09.368 [info] > git config --global user.name [305ms]
+2025-08-21 09:37:09.368 [info] > git config --global user.email [4ms]
+2025-08-21 09:37:09.368 [info] [main] Stored git author name in global state:  <>
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [119ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [6ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [9ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [27ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [17ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [16ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [32ms]
+2025-08-21 09:37:09.368 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.368 [info] > git rev-parse --show-toplevel [34ms]
+2025-08-21 09:37:09.368 [info] > git rev-parse --git-dir --git-common-dir [73ms]
+2025-08-21 09:37:09.368 [info] [Model][openRepository] Opened repository: /root/telemetry_boe_backend
+2025-08-21 09:37:09.368 [info] > git config --get commit.template [23ms]
+2025-08-21 09:37:09.371 [info] > git rev-parse --show-toplevel [12ms]
+2025-08-21 09:37:09.520 [info] > git rev-parse --git-dir --git-common-dir [10ms]
+2025-08-21 09:37:09.571 [info] [Model][openRepository] Opened repository: /root/telemetry_boe_frontend
+2025-08-21 09:37:09.577 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [147ms]
+2025-08-21 09:37:09.842 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:09.860 [info] > git config --get commit.template [181ms]
+2025-08-21 09:37:09.866 [info] > git rev-parse refs/remotes/origin/main [24ms]
+2025-08-21 09:37:09.953 [info] > git rev-parse --show-toplevel [173ms]
+2025-08-21 09:37:09.953 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:09.984 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-21 09:37:10.046 [info] > git status -z -uall [152ms]
+2025-08-21 09:37:10.046 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [96ms]
+2025-08-21 09:37:10.510 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [371ms]
+2025-08-21 09:37:10.550 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [514ms]
+2025-08-21 09:37:10.591 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:10.618 [info] > git config --local branch.main.vscode-merge-base [60ms]
+2025-08-21 09:37:10.682 [info] > git config --get commit.template [186ms]
+2025-08-21 09:37:10.696 [info] > git rev-parse refs/remotes/origin/main [105ms]
+2025-08-21 09:37:11.108 [info] > git status -z -uall [311ms]
+2025-08-21 09:37:11.115 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [434ms]
+2025-08-21 09:37:11.198 [info] > git merge-base refs/heads/main refs/remotes/origin/main [31ms]
+2025-08-21 09:37:11.240 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [134ms]
+2025-08-21 09:37:11.249 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [374ms]
+2025-08-21 09:37:11.351 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:11.409 [info] > git diff --name-status -z --diff-filter=ADMR 96243f2cf53d01c663f9e6934383b211b8d6affd...refs/remotes/origin/main [170ms]
+2025-08-21 09:37:11.579 [info] > git config --get commit.template [172ms]
+2025-08-21 09:37:11.580 [info] > git rev-parse refs/remotes/origin/main [228ms]
+2025-08-21 09:37:11.682 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [367ms]
+2025-08-21 09:37:11.744 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [62ms]
+2025-08-21 09:37:11.788 [info] > git config --local branch.main.vscode-merge-base [53ms]
+2025-08-21 09:37:11.846 [info] > git status -z -uall [220ms]
+2025-08-21 09:37:11.848 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [21ms]
+2025-08-21 09:37:11.882 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [95ms]
+2025-08-21 09:37:11.955 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:11.962 [info] > git merge-base refs/heads/main refs/remotes/origin/main [80ms]
+2025-08-21 09:37:11.994 [info] > git rev-parse refs/remotes/origin/main [40ms]
+2025-08-21 09:37:12.097 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [46ms]
+2025-08-21 09:37:12.098 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [105ms]
+2025-08-21 09:37:12.098 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:12.110 [info] > git diff --name-status -z --diff-filter=ADMR 4b14785535ed0293158953a11a518c7d1ecc55c6...refs/remotes/origin/main [137ms]
+2025-08-21 09:37:12.157 [info] > git status -z -uall [152ms]
+2025-08-21 09:37:12.183 [info] > git rev-parse --verify origin/main [36ms]
+2025-08-21 09:37:12.183 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:12.581 [info] > git rev-parse --verify origin/master [369ms]
+2025-08-21 09:37:12.581 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:12.643 [info] > git rev-parse --verify origin/develop [11ms]
+2025-08-21 09:37:12.643 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:12.693 [info] > git branch -r [26ms]
+2025-08-21 09:37:12.693 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-21 09:37:12.754 [info] > git config --get init.defaultBranch [21ms]
+2025-08-21 09:37:13.130 [info] > git diff --no-color [67ms]
+2025-08-21 09:37:13.130 [info] warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+usage: git diff --no-index [<options>] <path> <path>
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --[no-]function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1>,<param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1>,<param2>...]
+                          synonym for --dirstat=files,<param1>,<param2>...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --[no-]compact-summary
+                          generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --[no-]full-index     show full pre- and post-image object names on the "index" lines
+    --[no-]color[=<when>] show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --[no-]abbrev[=<n>]   use <n> digits to display object names
+    --src-prefix <prefix> show the given source prefix instead of "a/"
+    --dst-prefix <prefix> show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --default-prefix      use default prefixes a/ and b/
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --[no-]find-copies-harder
+                          use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --[no-]rename-empty   use empty blobs as rename source
+    --[no-]follow         continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --[no-]ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --[no-]indent-heuristic
+                          heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --[no-]color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --[no-]color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --[no-]relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --[no-]text       treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
+    --[no-]quiet          disable all output of the program
+    --[no-]ext-diff       allow an external diff helper to be executed
+    --[no-]textconv       run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       output to a specific file
+2025-08-21 09:37:13.168 [info] > git diff --no-color [8ms]
+2025-08-21 09:37:13.168 [info] warning: Not a git repository. Use --no-index to compare two paths outside a working tree
+usage: git diff --no-index [<options>] <path> <path>
+
+Diff output format options
+    -p, --patch           generate patch
+    -s, --no-patch        suppress diff output
+    -u                    generate patch
+    -U, --unified[=<n>]   generate diffs with <n> lines context
+    -W, --[no-]function-context
+                          generate diffs with <n> lines context
+    --raw                 generate the diff in raw format
+    --patch-with-raw      synonym for '-p --raw'
+    --patch-with-stat     synonym for '-p --stat'
+    --numstat             machine friendly --stat
+    --shortstat           output only the last line of --stat
+    -X, --dirstat[=<param1>,<param2>...]
+                          output the distribution of relative amount of changes for each sub-directory
+    --cumulative          synonym for --dirstat=cumulative
+    --dirstat-by-file[=<param1>,<param2>...]
+                          synonym for --dirstat=files,<param1>,<param2>...
+    --check               warn if changes introduce conflict markers or whitespace errors
+    --summary             condensed summary such as creations, renames and mode changes
+    --name-only           show only names of changed files
+    --name-status         show only names and status of changed files
+    --stat[=<width>[,<name-width>[,<count>]]]
+                          generate diffstat
+    --stat-width <width>  generate diffstat with a given width
+    --stat-name-width <width>
+                          generate diffstat with a given name width
+    --stat-graph-width <width>
+                          generate diffstat with a given graph width
+    --stat-count <count>  generate diffstat with limited lines
+    --[no-]compact-summary
+                          generate compact summary in diffstat
+    --binary              output a binary diff that can be applied
+    --[no-]full-index     show full pre- and post-image object names on the "index" lines
+    --[no-]color[=<when>] show colored diff
+    --ws-error-highlight <kind>
+                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
+    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
+    --[no-]abbrev[=<n>]   use <n> digits to display object names
+    --src-prefix <prefix> show the given source prefix instead of "a/"
+    --dst-prefix <prefix> show the given destination prefix instead of "b/"
+    --line-prefix <prefix>
+                          prepend an additional prefix to every line of output
+    --no-prefix           do not show any source or destination prefix
+    --default-prefix      use default prefixes a/ and b/
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    --output-indicator-new <char>
+                          specify the character to indicate a new line instead of '+'
+    --output-indicator-old <char>
+                          specify the character to indicate an old line instead of '-'
+    --output-indicator-context <char>
+                          specify the character to indicate a context instead of ' '
+
+Diff rename options
+    -B, --break-rewrites[=<n>[/<m>]]
+                          break complete rewrite changes into pairs of delete and create
+    -M, --find-renames[=<n>]
+                          detect renames
+    -D, --irreversible-delete
+                          omit the preimage for deletes
+    -C, --find-copies[=<n>]
+                          detect copies
+    --[no-]find-copies-harder
+                          use unmodified files as source to find copies
+    --no-renames          disable rename detection
+    --[no-]rename-empty   use empty blobs as rename source
+    --[no-]follow         continue listing the history of a file beyond renames
+    -l <n>                prevent rename/copy detection if the number of rename/copy targets exceeds given limit
+
+Diff algorithm options
+    --minimal             produce the smallest possible diff
+    -w, --ignore-all-space
+                          ignore whitespace when comparing lines
+    -b, --ignore-space-change
+                          ignore changes in amount of whitespace
+    --ignore-space-at-eol ignore changes in whitespace at EOL
+    --ignore-cr-at-eol    ignore carrier-return at the end of line
+    --ignore-blank-lines  ignore changes whose lines are all blank
+    -I, --[no-]ignore-matching-lines <regex>
+                          ignore changes whose all lines match <regex>
+    --[no-]indent-heuristic
+                          heuristic to shift diff hunk boundaries for easy reading
+    --patience            generate diff using the "patience diff" algorithm
+    --histogram           generate diff using the "histogram diff" algorithm
+    --diff-algorithm <algorithm>
+                          choose a diff algorithm
+    --anchored <text>     generate diff using the "anchored diff" algorithm
+    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
+    --word-diff-regex <regex>
+                          use <regex> to decide what a word is
+    --color-words[=<regex>]
+                          equivalent to --word-diff=color --word-diff-regex=<regex>
+    --[no-]color-moved[=<mode>]
+                          moved lines of code are colored differently
+    --[no-]color-moved-ws <mode>
+                          how white spaces are ignored in --color-moved
+
+Other diff options
+    --[no-]relative[=<prefix>]
+                          when run from subdir, exclude changes outside and show relative paths
+    -a, --[no-]text       treat all files as text
+    -R                    swap two inputs, reverse the diff
+    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
+    --[no-]quiet          disable all output of the program
+    --[no-]ext-diff       allow an external diff helper to be executed
+    --[no-]textconv       run external text conversion filters when comparing binary files
+    --ignore-submodules[=<when>]
+                          ignore changes to submodules in the diff generation
+    --submodule[=<format>]
+                          specify how differences in submodules are shown
+    --ita-invisible-in-index
+                          hide 'git add -N' entries from the index
+    --ita-visible-in-index
+                          treat 'git add -N' entries as real in the index
+    -S <string>           look for differences that change the number of occurrences of the specified string
+    -G <regex>            look for differences that change the number of occurrences of the specified regex
+    --pickaxe-all         show all changes in the changeset with -S or -G
+    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
+    -O <file>             control the order in which files appear in the output
+    --rotate-to <path>    show the change in the specified path first
+    --skip-to <path>      skip the output to the specified path
+    --find-object <object-id>
+                          look for differences that change the number of occurrences of the specified object
+    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
+                          select files by diff type
+    --output <file>       output to a specific file
+2025-08-21 09:37:14.255 [info] > git check-ignore -v -z --stdin [42ms]
+2025-08-21 09:37:14.262 [info] > git check-ignore -v -z --stdin [26ms]
+2025-08-21 09:37:43.815 [info] > git config --get commit.template [38ms]
+2025-08-21 09:37:43.818 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-21 09:37:43.841 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:43.847 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-21 09:37:43.939 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-21 09:37:44.035 [info] > git status -z -uall [148ms]
+2025-08-21 09:37:49.893 [info] > git config --get commit.template [137ms]
+2025-08-21 09:37:49.893 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [25ms]
+2025-08-21 09:37:49.937 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:49.945 [info] > git rev-parse refs/remotes/origin/main [16ms]
+2025-08-21 09:37:50.164 [info] > git status -z -uall [195ms]
+2025-08-21 09:37:50.168 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [30ms]
+2025-08-21 09:37:56.762 [info] > git config --get commit.template [6ms]
+2025-08-21 09:37:56.809 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [24ms]
+2025-08-21 09:37:56.846 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:37:56.859 [info] > git rev-parse refs/remotes/origin/main [13ms]
+2025-08-21 09:37:56.961 [info] > git status -z -uall [65ms]
+2025-08-21 09:37:56.969 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-21 09:47:43.363 [info] > git config --get commit.template [21ms]
+2025-08-21 09:47:43.365 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-21 09:47:43.386 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:47:43.398 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-08-21 09:47:43.464 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [14ms]
+2025-08-21 09:47:43.474 [info] > git status -z -uall [52ms]
+2025-08-21 09:47:48.504 [info] > git config --get commit.template [14ms]
+2025-08-21 09:47:48.507 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-21 09:47:48.517 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:47:48.521 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-21 09:47:48.558 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [5ms]
+2025-08-21 09:47:48.592 [info] > git status -z -uall [60ms]
+2025-08-21 09:50:53.355 [info] > git config --get commit.template [1ms]
+2025-08-21 09:50:53.375 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-21 09:50:53.403 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:50:53.418 [info] > git rev-parse refs/remotes/origin/main [15ms]
+2025-08-21 09:50:53.509 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-21 09:50:53.690 [info] > git status -z -uall [247ms]
+2025-08-21 09:51:38.294 [info] > git config --get commit.template [32ms]
+2025-08-21 09:51:38.356 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-08-21 09:51:38.412 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:51:38.420 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-21 09:51:38.772 [info] > git status -z -uall [275ms]
+2025-08-21 09:51:38.811 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [65ms]
+2025-08-21 09:51:51.869 [info] > git config --get commit.template [4ms]
+2025-08-21 09:51:51.894 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-21 09:51:51.911 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-21 09:51:51.918 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-21 09:51:51.985 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-21 09:51:52.041 [info] > git status -z -uall [105ms]

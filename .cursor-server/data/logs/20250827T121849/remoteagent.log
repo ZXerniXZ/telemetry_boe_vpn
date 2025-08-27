@@ -1,0 +1,10 @@
+2025-08-27 12:18:49.136 [info] 
+
+
+
+
+2025-08-27 12:18:49.151 [info] Extension host agent started.
+2025-08-27 12:18:49.408 [info] [127.0.0.1][84aa7442][ManagementConnection] New connection established.
+2025-08-27 12:18:49.475 [info] [127.0.0.1][b47f136c][ExtensionHostConnection] New connection established.
+2025-08-27 12:18:49.669 [info] [127.0.0.1][b47f136c][ExtensionHostConnection] <53049> Launched Extension Host Process.
+2025-08-27 12:23:49.152 [info] New EH opened, aborting shutdown

@@ -1,0 +1,23 @@
+2025-08-20 09:33:40.666 [info] Extension host with pid 2710 started
+2025-08-20 09:33:40.667 [info] Lock '/root/.cursor-server/data/User/workspaceStorage/7ccc47335ab45a5708c45895c48ddb46/vscode.lock': Lock acquired.
+2025-08-20 09:33:42.065 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-08-20 09:33:43.068 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-08-20 09:33:45.665 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-08-20 09:33:45.665 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-08-20 09:33:46.111 [info] Eager extensions activated
+2025-08-20 09:33:46.112 [info] ExtensionService#_doActivateExtension anysphere.cursor-retrieval, startup: false, activationEvent: 'onStartupFinished'
+2025-08-20 09:33:46.112 [info] ExtensionService#_doActivateExtension anysphere.cursor-shadow-workspace, startup: false, activationEvent: 'onStartupFinished'
+2025-08-20 09:33:46.112 [info] ExtensionService#_doActivateExtension anysphere.cursor-tokenize, startup: false, activationEvent: 'onStartupFinished'
+2025-08-20 09:33:46.113 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-08-20 09:33:46.113 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-08-20 09:33:48.784 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-08-20 09:33:48.785 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-08-20 09:33:49.671 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2025-08-20 09:34:54.013 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2025-08-20 09:34:54.014 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2025-08-20 09:34:54.014 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2025-08-20 09:35:12.460 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:typescriptreact'
+2025-08-20 09:40:22.748 [info] ExtensionService#_doActivateExtension vscode.tunnel-forwarding, startup: false, activationEvent: 'onTunnel'
+2025-08-20 14:38:27.535 [info] Extension host terminating: received terminate message from renderer
+2025-08-20 14:38:27.543 [info] Lock '/root/.cursor-server/data/User/workspaceStorage/7ccc47335ab45a5708c45895c48ddb46/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-08-20 14:38:27.866 [info] Extension host with pid 2710 exiting with code 0

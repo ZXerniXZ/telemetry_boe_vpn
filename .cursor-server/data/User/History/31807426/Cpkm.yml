@@ -1,0 +1,68 @@
+version: '3.8'
+
+services:
+  # Server MQTT Mosquitto
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: telemetry_mqtt
+    restart: unless-stopped
+    ports:
+      - "1883:1883"    # MQTT
+      - "9001:9001"    # WebSocket
+    volumes:
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    networks:
+      - telemetry-network
+
+  # Backend Python FastAPI
+  backend:
+    image: telemetry_backend:latest
+    container_name: telemetry_backend
+    restart: unless-stopped
+    ports:
+      - "8001:8001"
+    depends_on:
+      - mqtt
+    environment:
+      - MQTT_HOST=mqtt
+      - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - ./telemetry_boe_backend:/app
+    networks:
+      - telemetry-network
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+      - 1.1.1.1
+
+  # Frontend React
+  frontend:
+    image: telemetry_frontend:latest
+    container_name: telemetry_frontend
+    restart: unless-stopped
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    environment:
+      - NODE_ENV=development
+    volumes:
+      - ./telemetry_boe_frontend:/app
+      - /app/node_modules  # Evita il bind mount di node_modules
+    networks:
+      - telemetry-network
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+      - 1.1.1.1
+
+networks:
+  telemetry-network:
+    driver: bridge
+
+volumes:
+  mqtt_data:
+  mqtt_logs: 

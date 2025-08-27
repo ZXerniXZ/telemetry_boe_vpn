@@ -1,0 +1,2 @@
+2025-08-21 15:38:55.122 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-21 15:38:57.564 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404

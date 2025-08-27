@@ -1,0 +1,27 @@
+2025-08-01 09:44:15.485 [error] Failed to get git graph client
+2025-08-01 09:44:15.485 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-01 09:44:27.601 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-01 09:44:32.711 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-01 09:44:53.125 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-01 09:44:59.447 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-01 09:49:15.782 [info] Git graph is disabled. shouldIndex: true isEnabled: false
+2025-08-01 22:49:14.987 [error] Failed to check if git graph is enabled [unavailable] HTTP 503
+2025-08-01 22:52:13.593 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.594 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.595 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.595 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.597 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.598 [error] Error getting server config, using proto default config Canceled
+2025-08-01 22:52:13.603 [error] Error getting server config, using proto default config Canceled

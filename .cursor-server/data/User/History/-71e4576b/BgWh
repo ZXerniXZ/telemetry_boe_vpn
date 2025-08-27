@@ -1,0 +1,29 @@
+# Dockerfile per Frontend React con Vite - Ottimizzato per VPN
+FROM node:18-alpine
+
+# Configura npm per VPN
+ENV NPM_CONFIG_TIMEOUT=300000
+ENV NPM_CONFIG_RETRIES=10
+ENV NPM_CONFIG_RETRY_DELAY=3000
+ENV NPM_CONFIG_MAXSOCKETS=1
+
+# Imposta la directory di lavoro
+WORKDIR /app
+
+# Copia package.json e package-lock.json
+COPY package*.json ./
+
+# Installa le dipendenze con configurazioni VPN-friendly
+RUN npm config set timeout 300000 && \
+    npm config set retries 10 && \
+    npm config set maxsockets 1 && \
+    npm ci --verbose
+
+# Copia il codice sorgente
+COPY . .
+
+# Espone la porta 5173 (default di Vite)
+EXPOSE 5173
+
+# Comando per avviare l'applicazione in modalità dev
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "5173"] 

@@ -1,0 +1,95 @@
+2025-08-23 12:01:21.916 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 12:01:21.916 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 12:01:22.157 [warning] No repository found: /root (candidates: /root/telemetry_boe_frontend, /root/telemetry_boe_backend)
+2025-08-23 12:01:22.558 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-23 12:06:22.154 [info] doUpdate: Disposing completed index job...
+2025-08-23 12:06:22.159 [info] MultiBranchIndexJob dispose
+2025-08-23 12:06:22.159 [info] Aborting multi-branch indexing job.
+2025-08-23 12:06:22.312 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-23 12:11:22.155 [info] doUpdate: Disposing completed index job...
+2025-08-23 12:11:22.155 [info] MultiBranchIndexJob dispose
+2025-08-23 12:11:22.155 [info] Aborting multi-branch indexing job.
+2025-08-23 12:11:22.327 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-23 12:16:22.156 [info] doUpdate: Disposing completed index job...
+2025-08-23 12:16:22.156 [info] MultiBranchIndexJob dispose
+2025-08-23 12:16:22.156 [info] Aborting multi-branch indexing job.
+2025-08-23 12:16:22.278 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-23 12:21:22.156 [info] doUpdate: Disposing completed index job...
+2025-08-23 12:21:22.157 [info] MultiBranchIndexJob dispose
+2025-08-23 12:21:22.157 [info] Aborting multi-branch indexing job.
+2025-08-23 12:26:22.157 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:31:22.157 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:36:22.158 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:41:22.159 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:46:22.159 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:51:22.160 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 12:56:22.160 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:01:22.160 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:06:22.161 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:11:22.161 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:16:22.161 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:21:22.163 [warning] MultiBranchIndexJob timed out after 1 hour
+2025-08-23 13:21:22.163 [info] doUpdate: Disposing completed index job...
+2025-08-23 13:21:22.163 [info] MultiBranchIndexJob dispose
+2025-08-23 13:21:22.163 [info] Aborting multi-branch indexing job.
+2025-08-23 13:26:22.162 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:31:22.163 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:36:22.164 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:41:22.164 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:46:22.164 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:51:22.165 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 13:56:22.165 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:01:22.166 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:06:22.167 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:11:22.167 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:16:22.168 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:21:22.172 [warning] MultiBranchIndexJob timed out after 1 hour
+2025-08-23 14:21:22.173 [info] doUpdate: Disposing completed index job...
+2025-08-23 14:21:22.173 [info] MultiBranchIndexJob dispose
+2025-08-23 14:21:22.173 [info] Aborting multi-branch indexing job.
+2025-08-23 14:26:22.174 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:31:22.175 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:36:22.175 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:41:22.176 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:46:22.176 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:51:22.180 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 14:56:22.181 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 15:01:22.180 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 15:06:22.181 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 15:11:22.181 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 15:16:22.182 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 15:20:23.229 [info] MultiBranchIndexJob dispose
+2025-08-23 15:20:23.229 [info] Aborting multi-branch indexing job.
+2025-08-23 15:20:23.283 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.332 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.360 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.393 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.410 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.443 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.469 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.509 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.531 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.541 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.556 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.566 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.576 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.579 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.587 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.592 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.596 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.605 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.617 [error] Git indexing job failed: Canceled: Canceled
+2025-08-23 15:20:23.618 [error] Git indexing job failed: Canceled: Canceled
+2025-08-23 15:20:23.618 [error] Git indexing job failed: Canceled: Canceled

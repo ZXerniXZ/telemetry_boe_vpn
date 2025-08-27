@@ -1,0 +1,429 @@
+2025-08-20 09:33:48.325 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-20 09:33:48.325 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-20 09:33:48.768 [warning] No repository found: /root (candidates: )
+2025-08-20 09:33:49.409 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 09:38:48.768 [info] doUpdate: Disposing completed index job...
+2025-08-20 09:38:48.768 [info] MultiBranchIndexJob dispose
+2025-08-20 09:38:48.768 [info] Aborting multi-branch indexing job.
+2025-08-20 09:38:48.815 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 09:43:48.770 [info] doUpdate: Disposing completed index job...
+2025-08-20 09:43:48.773 [info] MultiBranchIndexJob dispose
+2025-08-20 09:43:48.773 [info] Aborting multi-branch indexing job.
+2025-08-20 09:43:48.930 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 09:48:48.768 [info] doUpdate: Disposing completed index job...
+2025-08-20 09:48:48.769 [info] MultiBranchIndexJob dispose
+2025-08-20 09:48:48.769 [info] Aborting multi-branch indexing job.
+2025-08-20 09:48:48.815 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 09:53:48.770 [info] doUpdate: Disposing completed index job...
+2025-08-20 09:53:48.776 [info] MultiBranchIndexJob dispose
+2025-08-20 09:53:48.777 [info] Aborting multi-branch indexing job.
+2025-08-20 09:53:48.823 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 09:58:48.770 [info] doUpdate: Disposing completed index job...
+2025-08-20 09:58:48.770 [info] MultiBranchIndexJob dispose
+2025-08-20 09:58:48.770 [info] Aborting multi-branch indexing job.
+2025-08-20 09:58:48.824 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:03:48.770 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:03:48.771 [info] MultiBranchIndexJob dispose
+2025-08-20 10:03:48.771 [info] Aborting multi-branch indexing job.
+2025-08-20 10:03:48.818 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:08:48.770 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:08:48.770 [info] MultiBranchIndexJob dispose
+2025-08-20 10:08:48.770 [info] Aborting multi-branch indexing job.
+2025-08-20 10:08:48.819 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:13:48.773 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:13:48.773 [info] MultiBranchIndexJob dispose
+2025-08-20 10:13:48.773 [info] Aborting multi-branch indexing job.
+2025-08-20 10:13:48.824 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:18:48.773 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:18:48.775 [info] MultiBranchIndexJob dispose
+2025-08-20 10:18:48.775 [info] Aborting multi-branch indexing job.
+2025-08-20 10:18:48.820 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:23:48.774 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:23:48.776 [info] MultiBranchIndexJob dispose
+2025-08-20 10:23:48.776 [info] Aborting multi-branch indexing job.
+2025-08-20 10:23:48.830 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:28:48.774 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:28:48.776 [info] MultiBranchIndexJob dispose
+2025-08-20 10:28:48.776 [info] Aborting multi-branch indexing job.
+2025-08-20 10:28:48.825 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:33:48.775 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:33:48.775 [info] MultiBranchIndexJob dispose
+2025-08-20 10:33:48.775 [info] Aborting multi-branch indexing job.
+2025-08-20 10:33:48.823 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:38:48.777 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:38:48.778 [info] MultiBranchIndexJob dispose
+2025-08-20 10:38:48.778 [info] Aborting multi-branch indexing job.
+2025-08-20 10:38:48.830 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:43:48.779 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:43:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 10:43:48.783 [info] Aborting multi-branch indexing job.
+2025-08-20 10:43:48.834 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:48:48.782 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:48:48.785 [info] MultiBranchIndexJob dispose
+2025-08-20 10:48:48.785 [info] Aborting multi-branch indexing job.
+2025-08-20 10:48:48.835 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:53:48.782 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:53:48.782 [info] MultiBranchIndexJob dispose
+2025-08-20 10:53:48.782 [info] Aborting multi-branch indexing job.
+2025-08-20 10:53:48.829 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 10:58:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 10:58:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 10:58:48.783 [info] Aborting multi-branch indexing job.
+2025-08-20 10:58:48.834 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:03:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:03:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 11:03:48.783 [info] Aborting multi-branch indexing job.
+2025-08-20 11:03:48.833 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:08:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:08:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 11:08:48.784 [info] Aborting multi-branch indexing job.
+2025-08-20 11:08:48.840 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:13:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:13:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 11:13:48.783 [info] Aborting multi-branch indexing job.
+2025-08-20 11:13:48.834 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:18:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:18:48.783 [info] MultiBranchIndexJob dispose
+2025-08-20 11:18:48.783 [info] Aborting multi-branch indexing job.
+2025-08-20 11:18:48.837 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:23:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:23:48.786 [info] MultiBranchIndexJob dispose
+2025-08-20 11:23:48.786 [info] Aborting multi-branch indexing job.
+2025-08-20 11:23:48.838 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:28:48.783 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:28:48.786 [info] MultiBranchIndexJob dispose
+2025-08-20 11:28:48.786 [info] Aborting multi-branch indexing job.
+2025-08-20 11:28:48.836 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:33:48.784 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:33:48.785 [info] MultiBranchIndexJob dispose
+2025-08-20 11:33:48.787 [info] Aborting multi-branch indexing job.
+2025-08-20 11:33:48.837 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:38:48.785 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:38:48.786 [info] MultiBranchIndexJob dispose
+2025-08-20 11:38:48.788 [info] Aborting multi-branch indexing job.
+2025-08-20 11:38:48.836 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:43:48.786 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:43:48.787 [info] MultiBranchIndexJob dispose
+2025-08-20 11:43:48.787 [info] Aborting multi-branch indexing job.
+2025-08-20 11:43:48.838 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:48:48.787 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:48:48.787 [info] MultiBranchIndexJob dispose
+2025-08-20 11:48:48.787 [info] Aborting multi-branch indexing job.
+2025-08-20 11:48:48.838 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:53:48.789 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:53:48.789 [info] MultiBranchIndexJob dispose
+2025-08-20 11:53:48.789 [info] Aborting multi-branch indexing job.
+2025-08-20 11:53:48.838 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 11:58:48.789 [info] doUpdate: Disposing completed index job...
+2025-08-20 11:58:48.790 [info] MultiBranchIndexJob dispose
+2025-08-20 11:58:48.793 [info] Aborting multi-branch indexing job.
+2025-08-20 11:58:48.842 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:03:48.792 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:03:48.792 [info] MultiBranchIndexJob dispose
+2025-08-20 12:03:48.793 [info] Aborting multi-branch indexing job.
+2025-08-20 12:03:48.843 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:08:48.793 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:08:48.793 [info] MultiBranchIndexJob dispose
+2025-08-20 12:08:48.793 [info] Aborting multi-branch indexing job.
+2025-08-20 12:08:48.842 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:13:48.793 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:13:48.797 [info] MultiBranchIndexJob dispose
+2025-08-20 12:13:48.797 [info] Aborting multi-branch indexing job.
+2025-08-20 12:13:48.841 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:18:48.794 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:18:48.795 [info] MultiBranchIndexJob dispose
+2025-08-20 12:18:48.795 [info] Aborting multi-branch indexing job.
+2025-08-20 12:18:48.845 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:23:48.797 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:23:48.797 [info] MultiBranchIndexJob dispose
+2025-08-20 12:23:48.797 [info] Aborting multi-branch indexing job.
+2025-08-20 12:23:48.850 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:28:48.797 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:28:48.799 [info] MultiBranchIndexJob dispose
+2025-08-20 12:28:48.799 [info] Aborting multi-branch indexing job.
+2025-08-20 12:28:48.853 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:33:48.799 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:33:48.800 [info] MultiBranchIndexJob dispose
+2025-08-20 12:33:48.800 [info] Aborting multi-branch indexing job.
+2025-08-20 12:33:48.858 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:38:48.804 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:38:48.804 [info] MultiBranchIndexJob dispose
+2025-08-20 12:38:48.804 [info] Aborting multi-branch indexing job.
+2025-08-20 12:38:48.854 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:43:48.806 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:43:48.808 [info] MultiBranchIndexJob dispose
+2025-08-20 12:43:48.808 [info] Aborting multi-branch indexing job.
+2025-08-20 12:43:48.858 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:48:48.807 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:48:48.808 [info] MultiBranchIndexJob dispose
+2025-08-20 12:48:48.808 [info] Aborting multi-branch indexing job.
+2025-08-20 12:48:48.864 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:53:48.809 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:53:48.811 [info] MultiBranchIndexJob dispose
+2025-08-20 12:53:48.811 [info] Aborting multi-branch indexing job.
+2025-08-20 12:53:48.861 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 12:58:48.810 [info] doUpdate: Disposing completed index job...
+2025-08-20 12:58:48.811 [info] MultiBranchIndexJob dispose
+2025-08-20 12:58:48.811 [info] Aborting multi-branch indexing job.
+2025-08-20 12:58:48.864 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:03:48.813 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:03:48.814 [info] MultiBranchIndexJob dispose
+2025-08-20 13:03:48.814 [info] Aborting multi-branch indexing job.
+2025-08-20 13:03:48.864 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:08:48.817 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:08:48.818 [info] MultiBranchIndexJob dispose
+2025-08-20 13:08:48.818 [info] Aborting multi-branch indexing job.
+2025-08-20 13:08:48.869 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:13:48.818 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:13:48.818 [info] MultiBranchIndexJob dispose
+2025-08-20 13:13:48.818 [info] Aborting multi-branch indexing job.
+2025-08-20 13:13:48.865 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:18:48.819 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:18:48.821 [info] MultiBranchIndexJob dispose
+2025-08-20 13:18:48.821 [info] Aborting multi-branch indexing job.
+2025-08-20 13:18:48.877 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:23:48.822 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:23:48.822 [info] MultiBranchIndexJob dispose
+2025-08-20 13:23:48.822 [info] Aborting multi-branch indexing job.
+2025-08-20 13:23:48.873 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:28:48.822 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:28:48.822 [info] MultiBranchIndexJob dispose
+2025-08-20 13:28:48.822 [info] Aborting multi-branch indexing job.
+2025-08-20 13:28:48.873 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:33:48.823 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:33:48.824 [info] MultiBranchIndexJob dispose
+2025-08-20 13:33:48.824 [info] Aborting multi-branch indexing job.
+2025-08-20 13:33:48.875 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:38:48.825 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:38:48.826 [info] MultiBranchIndexJob dispose
+2025-08-20 13:38:48.826 [info] Aborting multi-branch indexing job.
+2025-08-20 13:38:48.878 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:43:48.826 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:43:48.829 [info] MultiBranchIndexJob dispose
+2025-08-20 13:43:48.829 [info] Aborting multi-branch indexing job.
+2025-08-20 13:43:49.004 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:48:48.826 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:48:48.826 [info] MultiBranchIndexJob dispose
+2025-08-20 13:48:48.826 [info] Aborting multi-branch indexing job.
+2025-08-20 13:48:48.905 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:53:48.826 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:53:48.826 [info] MultiBranchIndexJob dispose
+2025-08-20 13:53:48.827 [info] Aborting multi-branch indexing job.
+2025-08-20 13:53:48.882 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 13:58:48.827 [info] doUpdate: Disposing completed index job...
+2025-08-20 13:58:48.830 [info] MultiBranchIndexJob dispose
+2025-08-20 13:58:48.830 [info] Aborting multi-branch indexing job.
+2025-08-20 13:58:48.915 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:03:48.831 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:03:48.831 [info] MultiBranchIndexJob dispose
+2025-08-20 14:03:48.834 [info] Aborting multi-branch indexing job.
+2025-08-20 14:03:48.883 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:08:48.831 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:08:48.831 [info] MultiBranchIndexJob dispose
+2025-08-20 14:08:48.831 [info] Aborting multi-branch indexing job.
+2025-08-20 14:08:48.943 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:13:48.834 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:13:48.835 [info] MultiBranchIndexJob dispose
+2025-08-20 14:13:48.835 [info] Aborting multi-branch indexing job.
+2025-08-20 14:13:48.887 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:18:48.835 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:18:48.836 [info] MultiBranchIndexJob dispose
+2025-08-20 14:18:48.836 [info] Aborting multi-branch indexing job.
+2025-08-20 14:18:48.887 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:23:48.837 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:23:48.837 [info] MultiBranchIndexJob dispose
+2025-08-20 14:23:48.837 [info] Aborting multi-branch indexing job.
+2025-08-20 14:23:48.891 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:28:48.837 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:28:48.840 [info] MultiBranchIndexJob dispose
+2025-08-20 14:28:48.840 [info] Aborting multi-branch indexing job.
+2025-08-20 14:28:48.892 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:33:48.838 [info] doUpdate: Disposing completed index job...
+2025-08-20 14:33:48.839 [info] MultiBranchIndexJob dispose
+2025-08-20 14:33:48.839 [info] Aborting multi-branch indexing job.
+2025-08-20 14:33:48.894 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-20 14:38:27.856 [info] MultiBranchIndexJob dispose
+2025-08-20 14:38:27.856 [info] Aborting multi-branch indexing job.

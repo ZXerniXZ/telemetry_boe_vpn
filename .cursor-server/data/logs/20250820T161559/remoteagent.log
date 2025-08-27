@@ -1,0 +1,28 @@
+2025-08-20 16:15:59.536 [info] 
+
+
+
+
+2025-08-20 16:15:59.550 [info] Extension host agent started.
+2025-08-20 16:15:59.835 [info] [127.0.0.1][75168538][ManagementConnection] New connection established.
+2025-08-20 16:15:59.844 [info] [127.0.0.1][e7ca831a][ExtensionHostConnection] New connection established.
+2025-08-20 16:16:00.108 [info] [127.0.0.1][e7ca831a][ExtensionHostConnection] <56236> Launched Extension Host Process.
+2025-08-20 16:16:09.612 [info] [127.0.0.1][75168538][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-08-20 16:16:09.694 [info] [127.0.0.1][e7ca831a][ExtensionHostConnection] <56236> Extension Host Process exited with code: 0, signal: null.
+2025-08-20 16:16:09.695 [info] Cancelling previous shutdown timeout
+2025-08-20 16:16:09.695 [info] Last EH closed, waiting before shutting down
+2025-08-20 16:16:23.165 [info] [127.0.0.1][fadb35ca][ManagementConnection] New connection established.
+2025-08-20 16:16:23.205 [info] [127.0.0.1][09e07b84][ExtensionHostConnection] New connection established.
+2025-08-20 16:16:23.210 [info] [127.0.0.1][09e07b84][ExtensionHostConnection] <56504> Launched Extension Host Process.
+2025-08-20 16:20:09.164 [info] [127.0.0.1][15eca36c][ManagementConnection] New connection established.
+2025-08-20 16:20:09.237 [info] [127.0.0.1][dc88fc67][ExtensionHostConnection] New connection established.
+2025-08-20 16:20:09.272 [info] [127.0.0.1][dc88fc67][ExtensionHostConnection] <58256> Launched Extension Host Process.
+2025-08-20 16:21:09.717 [info] New EH opened, aborting shutdown
+2025-08-20 16:35:49.015 [info] [127.0.0.1][fadb35ca][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-20 19:35:37.965 [info] [127.0.0.1][09e07b84][ExtensionHostConnection] <56504> Extension Host Process exited with code: 0, signal: null.
+2025-08-20 19:36:02.505 [info] [127.0.0.1][fadb35ca][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2025-08-20 21:19:29.724 [info] [127.0.0.1][15eca36c][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-08-21 00:19:10.067 [info] [127.0.0.1][dc88fc67][ExtensionHostConnection] <58256> Extension Host Process exited with code: 0, signal: null.
+2025-08-21 00:19:10.072 [info] Last EH closed, waiting before shutting down
+2025-08-21 00:19:38.382 [info] [127.0.0.1][15eca36c][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2025-08-21 00:24:10.074 [info] Last EH closed, shutting down

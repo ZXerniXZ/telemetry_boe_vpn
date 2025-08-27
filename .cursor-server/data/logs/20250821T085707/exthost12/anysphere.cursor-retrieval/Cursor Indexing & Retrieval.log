@@ -1,0 +1,252 @@
+2025-08-23 12:01:21.915 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-23 12:01:21.916 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-23 12:01:21.916 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-23 12:01:21.916 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 12:01:21.916 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 12:01:21.983 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 12:01:21.985 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:01:21.988 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 12:01:22.006 [info] Using existing keys for an index
+2025-08-23 12:01:22.007 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-23 12:01:22.061 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 12:01:22.086 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 12:01:22.154 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:01:22.158 [info] Indexing job successfully done or aborted.
+2025-08-23 12:01:22.293 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:01:37.013 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:05:19.913 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:05:54.516 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 12:05:54.520 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:05:54.520 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:05:54.985 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:06:00.487 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 12:06:00.488 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:06:00.489 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:06:00.963 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:06:07.224 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:06:07.224 [info] Aborting indexing job.
+2025-08-23 12:06:07.224 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:06:07.224 [info] Indexing job successfully done or aborted.
+2025-08-23 12:10:19.149 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:10:19.150 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:10:19.930 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:10:52.216 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:10:52.216 [info] Aborting indexing job.
+2025-08-23 12:10:52.216 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:10:52.216 [info] Indexing job successfully done or aborted.
+2025-08-23 12:15:20.147 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 12:15:37.216 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:15:37.216 [info] Aborting indexing job.
+2025-08-23 12:15:37.216 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:15:37.216 [info] Indexing job successfully done or aborted.
+2025-08-23 12:20:22.217 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:20:22.217 [info] Aborting indexing job.
+2025-08-23 12:20:22.217 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:20:22.217 [info] Indexing job successfully done or aborted.
+2025-08-23 12:25:07.218 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:25:07.220 [info] Aborting indexing job.
+2025-08-23 12:25:07.220 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:25:07.220 [info] Indexing job successfully done or aborted.
+2025-08-23 12:29:52.219 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:29:52.219 [info] Aborting indexing job.
+2025-08-23 12:29:52.219 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:29:52.219 [info] Indexing job successfully done or aborted.
+2025-08-23 12:34:37.219 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:34:37.219 [info] Aborting indexing job.
+2025-08-23 12:34:37.220 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:34:37.220 [info] Indexing job successfully done or aborted.
+2025-08-23 12:39:22.221 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:39:22.221 [info] Aborting indexing job.
+2025-08-23 12:39:22.221 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:39:22.221 [info] Indexing job successfully done or aborted.
+2025-08-23 12:44:07.222 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:44:07.222 [info] Aborting indexing job.
+2025-08-23 12:44:07.222 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:44:07.222 [info] Indexing job successfully done or aborted.
+2025-08-23 12:48:52.222 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:48:52.222 [info] Aborting indexing job.
+2025-08-23 12:48:52.222 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:48:52.223 [info] Indexing job successfully done or aborted.
+2025-08-23 12:53:37.223 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:53:37.223 [info] Aborting indexing job.
+2025-08-23 12:53:37.223 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:53:37.223 [info] Indexing job successfully done or aborted.
+2025-08-23 12:58:22.224 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:58:22.224 [info] Aborting indexing job.
+2025-08-23 12:58:22.224 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:58:22.224 [info] Indexing job successfully done or aborted.
+2025-08-23 13:03:07.224 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:03:07.224 [info] Aborting indexing job.
+2025-08-23 13:03:07.224 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:03:07.224 [info] Indexing job successfully done or aborted.
+2025-08-23 13:07:52.226 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:07:52.226 [info] Aborting indexing job.
+2025-08-23 13:07:52.226 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:07:52.226 [info] Indexing job successfully done or aborted.
+2025-08-23 13:12:37.225 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:12:37.225 [info] Aborting indexing job.
+2025-08-23 13:12:37.225 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:12:37.225 [info] Indexing job successfully done or aborted.
+2025-08-23 13:17:22.288 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:17:22.288 [info] Aborting indexing job.
+2025-08-23 13:17:22.288 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:17:22.288 [info] Indexing job successfully done or aborted.
+2025-08-23 13:22:07.289 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:22:07.289 [info] Aborting indexing job.
+2025-08-23 13:22:07.289 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:22:07.289 [info] Indexing job successfully done or aborted.
+2025-08-23 13:26:52.289 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:26:52.294 [info] Aborting indexing job.
+2025-08-23 13:26:52.294 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:26:52.294 [info] Indexing job successfully done or aborted.
+2025-08-23 13:31:37.290 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:31:37.290 [info] Aborting indexing job.
+2025-08-23 13:31:37.290 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:31:37.290 [info] Indexing job successfully done or aborted.
+2025-08-23 13:36:22.291 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:36:22.291 [info] Aborting indexing job.
+2025-08-23 13:36:22.291 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:36:22.291 [info] Indexing job successfully done or aborted.
+2025-08-23 13:41:07.291 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:41:07.292 [info] Aborting indexing job.
+2025-08-23 13:41:07.292 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:41:07.292 [info] Indexing job successfully done or aborted.
+2025-08-23 13:45:52.292 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:45:52.293 [info] Aborting indexing job.
+2025-08-23 13:45:52.293 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:45:52.293 [info] Indexing job successfully done or aborted.
+2025-08-23 13:50:37.293 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:50:37.293 [info] Aborting indexing job.
+2025-08-23 13:50:37.293 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:50:37.293 [info] Indexing job successfully done or aborted.
+2025-08-23 13:55:22.294 [info] multiCodebaseIndexingJob dispose
+2025-08-23 13:55:22.294 [info] Aborting indexing job.
+2025-08-23 13:55:22.294 [error] We currently do not allow indexing the home directory.
+2025-08-23 13:55:22.294 [info] Indexing job successfully done or aborted.
+2025-08-23 14:00:07.295 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:00:07.297 [info] Aborting indexing job.
+2025-08-23 14:00:07.297 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:00:07.298 [info] Indexing job successfully done or aborted.
+2025-08-23 14:04:52.295 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:04:52.296 [info] Aborting indexing job.
+2025-08-23 14:04:52.296 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:04:52.296 [info] Indexing job successfully done or aborted.
+2025-08-23 14:09:37.297 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:09:37.297 [info] Aborting indexing job.
+2025-08-23 14:09:37.297 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:09:37.297 [info] Indexing job successfully done or aborted.
+2025-08-23 14:14:22.297 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:14:22.297 [info] Aborting indexing job.
+2025-08-23 14:14:22.297 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:14:22.297 [info] Indexing job successfully done or aborted.
+2025-08-23 14:19:07.298 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:19:07.298 [info] Aborting indexing job.
+2025-08-23 14:19:07.298 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:19:07.298 [info] Indexing job successfully done or aborted.
+2025-08-23 14:23:52.299 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:23:52.299 [info] Aborting indexing job.
+2025-08-23 14:23:52.299 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:23:52.299 [info] Indexing job successfully done or aborted.
+2025-08-23 14:28:37.299 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:28:37.300 [info] Aborting indexing job.
+2025-08-23 14:28:37.300 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:28:37.300 [info] Indexing job successfully done or aborted.
+2025-08-23 14:33:22.301 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:33:22.306 [info] Aborting indexing job.
+2025-08-23 14:33:22.306 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:33:22.306 [info] Indexing job successfully done or aborted.
+2025-08-23 14:38:07.301 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:38:07.301 [info] Aborting indexing job.
+2025-08-23 14:38:07.301 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:38:07.301 [info] Indexing job successfully done or aborted.
+2025-08-23 14:42:52.303 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:42:52.303 [info] Aborting indexing job.
+2025-08-23 14:42:52.303 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:42:52.303 [info] Indexing job successfully done or aborted.
+2025-08-23 14:47:37.304 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:47:37.304 [info] Aborting indexing job.
+2025-08-23 14:47:37.304 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:47:37.304 [info] Indexing job successfully done or aborted.
+2025-08-23 14:52:22.305 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:52:22.305 [info] Aborting indexing job.
+2025-08-23 14:52:22.305 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:52:22.305 [info] Indexing job successfully done or aborted.
+2025-08-23 14:57:07.305 [info] multiCodebaseIndexingJob dispose
+2025-08-23 14:57:07.305 [info] Aborting indexing job.
+2025-08-23 14:57:07.305 [error] We currently do not allow indexing the home directory.
+2025-08-23 14:57:07.305 [info] Indexing job successfully done or aborted.
+2025-08-23 15:01:52.305 [info] multiCodebaseIndexingJob dispose
+2025-08-23 15:01:52.305 [info] Aborting indexing job.
+2025-08-23 15:01:52.305 [error] We currently do not allow indexing the home directory.
+2025-08-23 15:01:52.305 [info] Indexing job successfully done or aborted.
+2025-08-23 15:06:37.305 [info] multiCodebaseIndexingJob dispose
+2025-08-23 15:06:37.305 [info] Aborting indexing job.
+2025-08-23 15:06:37.305 [error] We currently do not allow indexing the home directory.
+2025-08-23 15:06:37.305 [info] Indexing job successfully done or aborted.
+2025-08-23 15:11:22.305 [info] multiCodebaseIndexingJob dispose
+2025-08-23 15:11:22.306 [info] Aborting indexing job.
+2025-08-23 15:11:22.306 [error] We currently do not allow indexing the home directory.
+2025-08-23 15:11:22.306 [info] Indexing job successfully done or aborted.
+2025-08-23 15:16:07.307 [info] multiCodebaseIndexingJob dispose
+2025-08-23 15:16:07.309 [info] Aborting indexing job.
+2025-08-23 15:16:07.309 [error] We currently do not allow indexing the home directory.
+2025-08-23 15:16:07.309 [info] Indexing job successfully done or aborted.
+2025-08-23 15:20:23.229 [info] multiCodebaseIndexingJob dispose
+2025-08-23 15:20:23.229 [info] Aborting indexing job.
+2025-08-23 15:20:23.283 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.332 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.360 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.393 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.410 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.443 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.469 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.509 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.531 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.541 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.556 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.566 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.576 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.579 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.587 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.592 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.595 [error] Error getting server config, using proto default config Canceled
+2025-08-23 15:20:23.605 [error] Error getting server config, using proto default config Canceled

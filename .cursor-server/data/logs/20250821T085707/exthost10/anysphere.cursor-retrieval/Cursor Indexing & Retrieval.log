@@ -1,0 +1,68 @@
+2025-08-23 11:43:11.904 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-23 11:43:11.904 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-23 11:43:11.904 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-23 11:43:11.904 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 11:43:11.904 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 11:43:11.963 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 11:43:11.968 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:11.969 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:12.029 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:12.045 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 11:43:12.047 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 11:43:12.098 [info] Using existing keys for an index
+2025-08-23 11:43:12.098 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-23 11:43:12.193 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 11:43:12.261 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:12.262 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:12.276 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 11:43:12.309 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 11:43:12.359 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:43:12.361 [info] Indexing job successfully done or aborted.
+2025-08-23 11:43:12.541 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:43:22.350 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:44:39.663 [error] Error getting submodules: A system error occurred (ENOENT: no such file or directory, open '/root/.gitmodules')
+2025-08-23 11:44:39.689 [error] Git command failed: git ls-files --others --exclude-standard Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:44:39.690 [error] Error getting untracked files: Command failed: git ls-files --others --exclude-standard
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:44:40.092 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:59:34.867 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:59:34.868 [info] Aborting indexing job.
+2025-08-23 11:59:34.868 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:59:34.868 [info] Indexing job successfully done or aborted.
+2025-08-23 12:04:19.870 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:04:19.871 [info] Aborting indexing job.
+2025-08-23 12:04:19.871 [error] We currently do not allow indexing the home directory.
+2025-08-23 12:04:19.871 [info] Indexing job successfully done or aborted.
+2025-08-23 12:05:11.747 [info] multiCodebaseIndexingJob dispose
+2025-08-23 12:05:11.749 [info] Aborting indexing job.
+2025-08-23 12:05:11.789 [error] Error getting server config, using proto default config Canceled

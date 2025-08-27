@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # Solo il server MQTT in container
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: telemetry_mqtt
+    restart: unless-stopped
+    ports:
+      - "1883:1883"    # MQTT
+      - "9001:9001"    # WebSocket
+    volumes:
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    networks:
+      - telemetry-network
+
+networks:
+  telemetry-network:
+    driver: bridge
+
+volumes:
+  mqtt_data:
+  mqtt_logs: 

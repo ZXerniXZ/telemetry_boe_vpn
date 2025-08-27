@@ -1,0 +1,19 @@
+2025-08-01 09:43:44.476 [info] [main] Log level: Info
+2025-08-01 09:43:44.476 [info] [main] Validating found git in: "git"
+2025-08-01 09:43:44.476 [info] [main] Using git "2.48.1" from "git"
+2025-08-01 09:43:44.476 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-01 09:43:44.476 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-01 09:43:44.989 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [8ms]
+2025-08-01 09:43:44.989 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:43:45.072 [info] > git rev-parse --verify origin/main [13ms]
+2025-08-01 09:43:45.072 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:43:45.118 [info] > git rev-parse --verify origin/master [14ms]
+2025-08-01 09:43:45.118 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:43:45.143 [info] > git rev-parse --verify origin/develop [5ms]
+2025-08-01 09:43:45.143 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:43:45.167 [info] > git branch -r [6ms]
+2025-08-01 09:43:45.167 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:43:45.189 [info] > git config --get init.defaultBranch [4ms]
+2025-08-01 09:43:51.305 [info] > git config --global user.name [3ms]
+2025-08-01 09:43:51.321 [info] > git config --global user.email [5ms]
+2025-08-01 09:43:51.321 [info] [main] Stored git author name in global state:  <>

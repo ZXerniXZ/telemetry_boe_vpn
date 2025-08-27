@@ -1,0 +1,31 @@
+FROM python:3.11-slim
+
+# Imposta la directory di lavoro
+WORKDIR /app
+
+# Installa le dipendenze di sistema necessarie
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    libffi-dev \
+    libssl-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copia i file di requirements
+COPY requirements.txt .
+
+# Installa le dipendenze Python
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copia il codice dell'applicazione
+COPY . .
+
+# Crea un utente non-root per sicurezza
+RUN useradd --create-home --shell /bin/bash app && chown -R app:app /app
+USER app
+
+# Espone la porta
+EXPOSE 8001
+
+# Comando per avviare l'applicazione
+CMD ["uvicorn", "fetch_boe.api_server:app", "--host", "0.0.0.0", "--port", "8001"] 

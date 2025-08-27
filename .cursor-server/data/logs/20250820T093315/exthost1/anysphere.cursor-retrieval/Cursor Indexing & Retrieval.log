@@ -1,0 +1,11 @@
+2025-08-20 09:33:23.482 [error] Error getting repo info: Failed to execute git
+2025-08-20 09:33:23.482 [error] Error: Failed to execute git
+	at t.Git._exec (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/git/dist/main.js:2:34408)
+	at async t.Git.exec (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/git/dist/main.js:2:33531)
+	at async t.GitProvider.executeGitCommandStable (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/cursor-retrieval/dist/main.js:2:1347452)
+	at async t.GitProvider.getRepoInfo (/root/.cursor-server/bin/af58d92614edb1f72bdd756615d131bf8dfa5290/extensions/cursor-retrieval/dist/main.js:2:1320321)
+2025-08-20 09:33:23.482 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-20 09:33:23.482 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-20 09:33:23.727 [error] NoWorkspaceUriError
+2025-08-20 09:33:24.082 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-20 09:33:24.083 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '.git/HEAD')

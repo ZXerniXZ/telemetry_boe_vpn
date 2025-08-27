@@ -1,0 +1,16 @@
+2025-08-23 10:38:24.230 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 10:38:24.230 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 10:38:26.898 [warning] No repository found: /root (candidates: /root/telemetry_boe_frontend, /root/telemetry_boe_backend)
+2025-08-23 10:38:27.152 [error] Git indexing job failed: Error: Error creating embedding client: "/root" does not appear to be a git repository
+
+Caused by:
+    Missing HEAD at '.git/HEAD'
+2025-08-23 10:43:26.898 [info] doUpdate: Disposing completed index job...
+2025-08-23 10:43:26.898 [info] MultiBranchIndexJob dispose
+2025-08-23 10:43:26.898 [info] Aborting multi-branch indexing job.
+2025-08-23 10:48:26.900 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 10:53:26.900 [info] doUpdate: Skipping new indexing job: indexing in progress
+2025-08-23 10:57:04.955 [info] MultiBranchIndexJob dispose
+2025-08-23 10:57:04.955 [info] Aborting multi-branch indexing job.
+2025-08-23 10:57:04.961 [error] Error getting server config, using proto default config Canceled
+2025-08-23 10:57:04.967 [error] Git indexing job failed: Canceled: Canceled

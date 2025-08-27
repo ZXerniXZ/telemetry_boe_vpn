@@ -1,0 +1,115 @@
+2025-08-20 16:20:42.964 [error] Failed to get git graph client
+2025-08-20 16:20:42.964 [info] Using repo backend url https://repo42.cursor.sh
+2025-08-20 16:25:43.011 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:30:42.752 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:35:42.750 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:40:42.752 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:45:42.760 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:50:42.752 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 16:55:42.753 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:00:42.750 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:05:42.750 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:10:42.757 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:15:42.749 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:20:42.753 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:25:42.756 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:30:42.757 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:35:43.031 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:40:42.753 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:45:42.757 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:50:42.760 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 17:55:42.755 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:00:42.753 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:05:42.782 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:10:42.758 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:15:42.777 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:20:42.764 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:25:42.767 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:30:42.764 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:35:42.763 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:40:42.768 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:45:42.971 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:50:42.764 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 18:55:42.767 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:00:42.766 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:05:42.762 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:10:42.765 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:15:42.763 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:20:42.770 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:25:42.766 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:30:42.764 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:35:42.771 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:40:42.768 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:45:42.787 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:50:42.778 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 19:55:42.994 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:00:42.784 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:05:42.774 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:10:42.779 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:15:42.773 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:20:42.772 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:25:42.775 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:30:42.774 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:35:42.775 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:40:42.774 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:45:42.776 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:50:42.779 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 20:55:42.774 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:00:42.781 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:05:42.993 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:10:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:15:42.780 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:20:42.778 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:25:42.780 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:30:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:35:42.780 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:40:42.802 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:45:42.782 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:50:42.799 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 21:55:42.790 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:00:42.788 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:05:42.789 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:10:42.795 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:15:43.011 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:20:42.789 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:25:42.806 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:30:42.792 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:35:42.794 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:40:42.793 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:45:42.847 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:50:42.799 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 22:55:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:00:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:05:42.797 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:10:42.797 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:15:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:20:42.807 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:25:43.005 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:30:42.799 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:35:42.817 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:40:42.801 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:45:42.827 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:50:42.800 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-20 23:55:42.818 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-21 00:00:42.816 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-21 00:05:42.821 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-21 00:10:42.804 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-21 00:15:42.867 [error] Failed to check if git graph is enabled [unimplemented] HTTP 404
+2025-08-21 00:19:09.875 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.879 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.881 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.881 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.882 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.882 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.882 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.888 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.888 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.888 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.889 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.895 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.895 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.896 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.896 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.896 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.896 [error] Error getting server config, using proto default config Canceled
+2025-08-21 00:19:09.896 [error] Error getting server config, using proto default config Canceled

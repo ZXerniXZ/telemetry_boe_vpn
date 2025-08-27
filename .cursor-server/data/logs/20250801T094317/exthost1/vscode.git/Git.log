@@ -1,0 +1,125 @@
+2025-08-01 09:44:13.579 [info] [main] Log level: Info
+2025-08-01 09:44:13.579 [info] [main] Validating found git in: "git"
+2025-08-01 09:44:13.579 [info] [main] Using git "2.48.1" from "git"
+2025-08-01 09:44:13.579 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-01 09:44:13.579 [info] > git config --global user.name [235ms]
+2025-08-01 09:44:13.579 [info] > git config --global user.email [103ms]
+2025-08-01 09:44:13.579 [info] [main] Stored git author name in global state:  <>
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [346ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [13ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [8ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [15ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [10ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [6ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [4ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [14ms]
+2025-08-01 09:44:13.579 [info] > git rev-parse --git-dir --git-common-dir [8ms]
+2025-08-01 09:44:13.579 [info] [Model][openRepository] Opened repository: /root/telemetry_boe_backend
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [10ms]
+2025-08-01 09:44:13.579 [info] > git config --get commit.template [43ms]
+2025-08-01 09:44:13.579 [info] > git rev-parse --git-dir --git-common-dir [47ms]
+2025-08-01 09:44:13.579 [info] [Model][openRepository] Opened repository: /root/telemetry_boe_frontend
+2025-08-01 09:44:13.579 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [131ms]
+2025-08-01 09:44:13.579 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-01 09:44:13.579 [info] > git rev-parse --show-toplevel [61ms]
+2025-08-01 09:44:13.579 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:13.579 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-01 09:44:13.579 [info] > git config --get commit.template [129ms]
+2025-08-01 09:44:13.579 [info] > git rev-parse refs/remotes/origin/main [52ms]
+2025-08-01 09:44:13.579 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [855ms]
+2025-08-01 09:44:13.579 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [792ms]
+2025-08-01 09:44:13.579 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-01 09:44:13.579 [info] > git check-ignore -v -z --stdin [145ms]
+2025-08-01 09:44:13.579 [info] > git check-ignore -v -z --stdin [51ms]
+2025-08-01 09:44:13.579 [info] > git rev-parse refs/remotes/origin/main [247ms]
+2025-08-01 09:44:13.579 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [35ms]
+2025-08-01 09:44:13.614 [info] > git status -z -uall [150ms]
+2025-08-01 09:44:13.925 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [165ms]
+2025-08-01 09:44:13.970 [info] > git config --get commit.template [45ms]
+2025-08-01 09:44:13.973 [info] > git config --local branch.main.vscode-merge-base [10ms]
+2025-08-01 09:44:14.036 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [43ms]
+2025-08-01 09:44:14.614 [info] > git check-ignore -v -z --stdin [19ms]
+2025-08-01 09:44:14.616 [info] > git check-ignore -v -z --stdin [9ms]
+2025-08-01 09:44:14.617 [info] > git merge-base refs/heads/main refs/remotes/origin/main [539ms]
+2025-08-01 09:44:14.625 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [590ms]
+2025-08-01 09:44:14.636 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-01 09:44:14.642 [info] > git diff --name-status -z --diff-filter=ADMR 4b14785535ed0293158953a11a518c7d1ecc55c6...refs/remotes/origin/main [17ms]
+2025-08-01 09:44:14.645 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-01 09:44:14.687 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-01 09:44:14.814 [info] > git status -z -uall [132ms]
+2025-08-01 09:44:15.344 [info] > git check-ignore -v -z --stdin [36ms]
+2025-08-01 09:44:15.346 [info] > git check-ignore -v -z --stdin [11ms]
+2025-08-01 09:44:15.920 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [20ms]
+2025-08-01 09:44:15.920 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:15.930 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [51ms]
+2025-08-01 09:44:15.930 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:15.931 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [98ms]
+2025-08-01 09:44:15.931 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:15.931 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [139ms]
+2025-08-01 09:44:15.931 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:15.933 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [181ms]
+2025-08-01 09:44:15.933 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.072 [info] > git rev-parse --verify origin/main [42ms]
+2025-08-01 09:44:16.072 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.096 [info] > git rev-parse --verify origin/main [92ms]
+2025-08-01 09:44:16.096 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.115 [info] > git rev-parse --verify origin/main [133ms]
+2025-08-01 09:44:16.115 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.130 [info] > git rev-parse --verify origin/main [164ms]
+2025-08-01 09:44:16.130 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.147 [info] > git rev-parse --verify origin/master [5ms]
+2025-08-01 09:44:16.147 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.168 [info] > git rev-parse --verify origin/master [39ms]
+2025-08-01 09:44:16.168 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.212 [info] > git rev-parse --verify origin/master [98ms]
+2025-08-01 09:44:16.212 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.256 [info] > git rev-parse --verify origin/master [161ms]
+2025-08-01 09:44:16.256 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.297 [info] > git rev-parse --verify origin/main [239ms]
+2025-08-01 09:44:16.297 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.335 [info] > git rev-parse --verify origin/develop [35ms]
+2025-08-01 09:44:16.335 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.374 [info] > git rev-parse --verify origin/develop [118ms]
+2025-08-01 09:44:16.374 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.415 [info] > git rev-parse --verify origin/develop [204ms]
+2025-08-01 09:44:16.416 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.478 [info] > git rev-parse --verify origin/develop [310ms]
+2025-08-01 09:44:16.478 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.641 [info] > git branch -r [163ms]
+2025-08-01 09:44:16.641 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.684 [info] > git branch -r [269ms]
+2025-08-01 09:44:16.686 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.697 [info] > git branch -r [324ms]
+2025-08-01 09:44:16.697 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.725 [info] > git rev-parse --verify origin/master [399ms]
+2025-08-01 09:44:16.725 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.766 [info] > git config --get init.defaultBranch [41ms]
+2025-08-01 09:44:16.768 [info] > git config --get init.defaultBranch [71ms]
+2025-08-01 09:44:16.770 [info] > git config --get init.defaultBranch [85ms]
+2025-08-01 09:44:16.770 [info] > git branch -r [154ms]
+2025-08-01 09:44:16.770 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.804 [info] > git rev-parse --verify origin/develop [42ms]
+2025-08-01 09:44:16.804 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.845 [info] > git config --get init.defaultBranch [50ms]
+2025-08-01 09:44:16.852 [info] > git branch -r [16ms]
+2025-08-01 09:44:16.856 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-08-01 09:44:16.933 [info] > git config --get init.defaultBranch [44ms]
+2025-08-01 09:44:20.760 [info] > git status -z -uall [8685ms]
+2025-08-01 09:44:20.792 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-08-01 09:44:20.803 [info] > git config --get commit.template [13ms]
+2025-08-01 09:44:20.902 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [90ms]
+2025-08-01 09:44:20.902 [info] > git config --local branch.main.vscode-merge-base [100ms]
+2025-08-01 09:44:20.934 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-01 09:44:20.939 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [24ms]
+2025-08-01 09:44:20.984 [info] > git rev-parse refs/remotes/origin/main [49ms]
+2025-08-01 09:44:21.075 [info] > git merge-base refs/heads/main refs/remotes/origin/main [98ms]
+2025-08-01 09:44:21.112 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [44ms]
+2025-08-01 09:44:21.126 [info] > git diff --name-status -z --diff-filter=ADMR 96243f2cf53d01c663f9e6934383b211b8d6affd...refs/remotes/origin/main [18ms]
+2025-08-01 09:44:23.293 [info] > git status -z -uall [2288ms]

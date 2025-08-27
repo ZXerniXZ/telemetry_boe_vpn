@@ -1,0 +1,4 @@
+2025-07-30 13:49:23.908 [info] Using repo backend url https://repo42.cursor.sh
+2025-07-30 13:49:27.759 [info] Git graph is disabled. shouldIndex: true isEnabled: false
+2025-07-30 14:59:55.427 [error] Error getting server config, using proto default config Canceled
+2025-07-30 14:59:55.428 [error] Error getting server config, using proto default config Canceled

@@ -1,0 +1,123 @@
+2025-08-23 10:52:18.341 [error] Git command failed: git config --get remote.origin.url Command failed: git config --get remote.origin.url
+
+2025-08-23 10:52:18.341 [error] Error getting repo info: Command failed: git config --get remote.origin.url
+
+2025-08-23 10:52:18.341 [error] Error: Command failed: git config --get remote.origin.url
+
+	at genericNodeError (node:internal/errors:984:15)
+	at wrappedFn (node:internal/errors:538:14)
+	at ChildProcess.exithandler (node:child_process:423:12)
+	at ChildProcess.emit (node:events:518:28)
+	at maybeClose (node:internal/child_process:1104:16)
+	at Socket.<anonymous> (node:internal/child_process:456:11)
+	at Socket.emit (node:events:518:28)
+	at Pipe.<anonymous> (node:net:343:12)
+2025-08-23 10:52:18.341 [info] Creating Indexing Repo client:  https://repo42.cursor.sh
+2025-08-23 10:52:18.341 [info] Creating repo client with backend url: https://repo42.cursor.sh
+2025-08-23 10:52:18.341 [info] Using existing keys for an index
+2025-08-23 10:52:18.341 [info] InternalRepoInfo constructor with preferredEmbeddingModel 0
+2025-08-23 10:52:18.341 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 10:52:18.341 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:52:18.341 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 10:52:19.374 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 10:52:19.422 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 10:52:20.329 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:52:20.330 [info] Indexing job successfully done or aborted.
+2025-08-23 10:52:20.372 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:52:33.984 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:56:26.967 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 10:57:05.326 [info] multiCodebaseIndexingJob dispose
+2025-08-23 10:57:05.326 [info] Aborting indexing job.
+2025-08-23 10:57:05.326 [error] We currently do not allow indexing the home directory.
+2025-08-23 10:57:05.326 [info] Indexing job successfully done or aborted.
+2025-08-23 11:01:23.820 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:01:23.820 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:01:27.129 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:01:50.329 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:01:50.329 [info] Aborting indexing job.
+2025-08-23 11:01:50.329 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:01:50.329 [info] Indexing job successfully done or aborted.
+2025-08-23 11:06:27.023 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:06:35.326 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:06:35.326 [info] Aborting indexing job.
+2025-08-23 11:06:35.326 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:06:35.326 [info] Indexing job successfully done or aborted.
+2025-08-23 11:11:20.327 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:11:20.327 [info] Aborting indexing job.
+2025-08-23 11:11:20.327 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:11:20.327 [info] Indexing job successfully done or aborted.
+2025-08-23 11:11:23.650 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:11:23.650 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:11:27.049 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:15:19.214 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 11:15:19.215 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 11:15:19.217 [warning] Failed to get symbolic ref: Failed to execute git
+2025-08-23 11:15:19.217 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 11:15:19.227 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 11:15:19.239 [warning] Failed to read .git/HEAD: A system error occurred (ENOENT: no such file or directory, open '/root/.git/HEAD')
+2025-08-23 11:15:19.311 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 11:15:19.351 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 11:15:19.375 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 11:15:19.385 [warning] Failed to get branches from remote: Failed to execute git
+2025-08-23 11:15:19.398 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 11:15:19.399 [warning] Failed to get default branch from git config: Failed to execute git
+2025-08-23 11:16:05.327 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:16:05.327 [info] Aborting indexing job.
+2025-08-23 11:16:05.327 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:16:05.327 [info] Indexing job successfully done or aborted.
+2025-08-23 11:16:27.075 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:20:50.328 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:20:50.328 [info] Aborting indexing job.
+2025-08-23 11:20:50.328 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:20:50.328 [info] Indexing job successfully done or aborted.
+2025-08-23 11:21:23.719 [error] Git command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)" Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:21:23.719 [error] Error getting user commits: Command failed: git log --pretty=format:"%H<|ENT|><|RY|>%s<|COM|><|MIT|>" -n 10 --author="$(git config user.email || git config user.name || whoami)"
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:21:27.026 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:25:35.329 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:25:35.329 [info] Aborting indexing job.
+2025-08-23 11:25:35.329 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:25:35.330 [info] Indexing job successfully done or aborted.
+2025-08-23 11:26:27.174 [error] Git command failed: git rev-parse --show-toplevel Command failed: git rev-parse --show-toplevel
+fatal: not a git repository (or any of the parent directories): .git
+
+2025-08-23 11:30:20.327 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:30:20.327 [info] Aborting indexing job.
+2025-08-23 11:30:20.327 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:30:20.327 [info] Indexing job successfully done or aborted.
+2025-08-23 11:35:05.329 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:35:05.335 [info] Aborting indexing job.
+2025-08-23 11:35:05.335 [error] We currently do not allow indexing the home directory.
+2025-08-23 11:35:05.335 [info] Indexing job successfully done or aborted.
+2025-08-23 11:37:22.055 [info] multiCodebaseIndexingJob dispose
+2025-08-23 11:37:22.059 [info] Aborting indexing job.
+2025-08-23 11:37:22.064 [error] Error getting server config, using proto default config Canceled

@@ -1,0 +1,28 @@
+2025-08-21 09:36:22.048 [info] Expanding terminal instance, old id dc7e4c36a4df776c55e38ce81ba5bcf1-1 -> new id undefined
+2025-08-21 09:36:29.690 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2025-08-21 09:36:29.691 [info] Persistent process reconnection "1"
+2025-08-21 09:36:30.260 [info] Persistent process "1": Replaying 5405 chars and 1 size events
+2025-08-21 11:00:33.319 [info] Expanding terminal instance, old id dc7e4c36a4df776c55e38ce81ba5bcf1-1 -> new id undefined
+2025-08-21 11:00:37.520 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2025-08-21 11:00:37.521 [info] Persistent process reconnection "1"
+2025-08-21 11:00:37.846 [info] Persistent process "1": Replaying 5405 chars and 1 size events
+2025-08-21 15:39:11.681 [info] Expanding terminal instance, old id dc7e4c36a4df776c55e38ce81ba5bcf1-1 -> new id undefined
+2025-08-21 15:39:14.921 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2025-08-21 15:39:14.921 [info] Persistent process reconnection "1"
+2025-08-21 15:39:15.048 [info] Persistent process "1": Replaying 4631 chars and 1 size events
+2025-08-23 10:52:04.379 [info] Expanding terminal instance, old id 7ccc47335ab45a5708c45895c48ddb46-13 -> new id undefined
+2025-08-23 10:52:10.474 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2025-08-23 10:52:10.474 [info] Persistent process reconnection "13"
+2025-08-23 10:52:10.871 [info] Persistent process "13": Replaying 5519 chars and 1 size events
+2025-08-23 11:31:44.926 [info] Expanding terminal instance, old id 7ccc47335ab45a5708c45895c48ddb46-13 -> new id undefined
+2025-08-23 11:31:51.613 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2025-08-23 11:31:51.613 [info] Persistent process reconnection "13"
+2025-08-23 11:31:52.025 [info] Persistent process "13": Replaying 5431 chars and 1 size events
+2025-08-23 11:42:29.743 [info] Expanding terminal instance, old id 7ccc47335ab45a5708c45895c48ddb46-13 -> new id undefined
+2025-08-23 11:42:37.337 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2025-08-23 11:42:37.337 [info] Persistent process reconnection "13"
+2025-08-23 11:42:37.499 [info] Persistent process "13": Replaying 5679 chars and 1 size events
+2025-08-23 12:00:51.383 [info] Expanding terminal instance, old id 7ccc47335ab45a5708c45895c48ddb46-13 -> new id undefined
+2025-08-23 12:00:54.526 [warning] Persistent process "13": Process had no disconnect runners but was an orphan
+2025-08-23 12:00:54.526 [info] Persistent process reconnection "13"
+2025-08-23 12:00:54.641 [info] Persistent process "13": Replaying 5000 chars and 1 size events
