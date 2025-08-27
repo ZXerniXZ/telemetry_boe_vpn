@@ -1,0 +1,126 @@
+version: '3.8'
+
+services:
+  # Server MQTT Mosquitto
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: telemetry_mqtt
+    restart: unless-stopped
+    ports:
+      - "1883:1883"    # MQTT
+      - "9001:9001"    # WebSocket
+    volumes:
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    networks:
+      - telemetry-network
+    healthcheck:
+      test: ["CMD", "mosquitto_pub", "-h", "localhost", "-t", "test", "-m", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Backend Python FastAPI
+  backend:
+    image: telemetry_backend:latest
+    container_name: telemetry_backend
+    restart: unless-stopped
+    expose:
+      - "8001"  # Non esporre direttamente, solo per Nginx
+    depends_on:
+      mqtt:
+        condition: service_healthy
+    environment:
+      - MQTT_HOST=mqtt
+      - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
+      - HOST=0.0.0.0
+      - PORT=8001
+    volumes:
+      - ./telemetry_boe_backend:/app
+    networks:
+      - telemetry-network
+      - vpn-network  # Rete per accesso VPN
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+      - 1.1.1.1
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Frontend React (build statico)
+  frontend-builder:
+    image: telemetry_frontend:latest
+    container_name: telemetry_frontend_builder
+    command: sh -c "npm run build && cp -r dist/* /frontend-build/"
+    volumes:
+      - ./telemetry_boe_frontend:/app
+      - ./frontend-build:/frontend-build
+    networks:
+      - telemetry-network
+    profiles:
+      - build
+
+  # Nginx Reverse Proxy con HTTPS
+  reverse-proxy:
+    image: nginx:stable-alpine
+    container_name: telemetry_nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx/app.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certs:/etc/letsencrypt:ro
+      - ./frontend-build:/var/www/frontend:ro
+      - nginx-logs:/var/log/nginx
+    depends_on:
+      - backend
+    networks:
+      - telemetry-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Container VPN Client per split tunneling
+  vpn-client:
+    image: dperson/openvpn-client:latest
+    container_name: telemetry_vpn_client
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun
+    volumes:
+      - ./vpn/buoystage-split.ovpn:/vpn/config.ovpn:ro
+      - vpn-logs:/var/log/openvpn
+    environment:
+      - VPN_CONFIG=/vpn/config.ovpn
+      - VPN_USERNAME=
+      - VPN_PASSWORD=
+    networks:
+      - vpn-network
+    healthcheck:
+      test: ["CMD", "ping", "-c", "1", "10.8.0.1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+networks:
+  telemetry-network:
+    driver: bridge
+  vpn-network:
+    driver: bridge
+    # Isolamento per sicurezza
+
+volumes:
+  mqtt_data:
+  mqtt_logs:
+  nginx-logs:
+  vpn-logs: 

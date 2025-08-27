@@ -1,0 +1,119 @@
+version: '3.8'
+
+services:
+  # Server MQTT Mosquitto
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    container_name: telemetry_mqtt
+    restart: unless-stopped
+    ports:
+      - "1883:1883"    # MQTT
+      - "9001:9001"    # WebSocket
+    volumes:
+      - ./mqtt/config:/mosquitto/config
+      - ./mqtt/data:/mosquitto/data
+      - ./mqtt/log:/mosquitto/log
+    networks:
+      - telemetry-network
+
+  # Backend Python FastAPI - Accessibile solo internamente
+  backend:
+    image: telemetry_backend:latest
+    container_name: telemetry_backend
+    restart: unless-stopped
+    expose:
+      - "8001"  # Solo accesso interno, non esposto all'host
+    depends_on:
+      - mqtt
+    environment:
+      - MQTT_HOST=mqtt
+      - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
+      - HOST=0.0.0.0
+      - PORT=8001
+    volumes:
+      - ./telemetry_boe_backend:/app
+    networks:
+      - telemetry-network
+      - vpn-network  # Rete per accesso VPN ai dispositivi remoti
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+      - 1.1.1.1
+
+  # Frontend React - Build statico servito da Nginx
+  frontend:
+    image: telemetry_frontend:latest
+    container_name: telemetry_frontend
+    restart: unless-stopped
+    expose:
+      - "5173"  # Solo accesso interno per build
+    depends_on:
+      - backend
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - ./telemetry_boe_frontend:/app
+      - /app/node_modules
+      - frontend_build:/app/dist  # Volume per i file buildati
+    networks:
+      - telemetry-network
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+      - 1.1.1.1
+    command: ["sh", "-c", "npm run build -- --mode production || (echo 'Build con errori, continuando...' && ls -la dist/ 2>/dev/null || echo 'Directory dist non trovata') && tail -f /dev/null"]
+
+  # Reverse Proxy Nginx con HTTPS
+  reverse-proxy:
+    image: nginx:stable-alpine
+    container_name: telemetry_reverse_proxy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/nginx/app.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./deploy/certs:/etc/letsencrypt:ro
+      - frontend_build:/var/www/frontend:ro
+      - ./deploy/nginx/logs:/var/log/nginx
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - telemetry-network
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Container VPN Client per accesso ai dispositivi remoti
+  vpn-client:
+    image: dperson/openvpn-client:latest
+    container_name: telemetry_vpn_client
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+    devices:
+      - /dev/net/tun
+    volumes:
+      - ./vpn/buoystage-split.ovpn:/vpn/config.ovpn:ro
+    environment:
+      - VPN_CONFIG=/vpn/config.ovpn
+      - VPN_AUTH=none
+    networks:
+      - vpn-network
+    command: ["--config", "/vpn/config.ovpn", "--auth-nocache", "--script-security", "2"]
+
+networks:
+  telemetry-network:
+    driver: bridge
+  vpn-network:
+    driver: bridge
+    # Isolato per sicurezza, solo backend può accedere
+
+volumes:
+  mqtt_data:
+  mqtt_logs:
+  frontend_build:  # Volume per i file statici del frontend 

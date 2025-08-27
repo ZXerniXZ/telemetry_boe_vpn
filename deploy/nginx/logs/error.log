@@ -1,0 +1,398 @@
+2025/08/27 12:42:59 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:42:59 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:42:59 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:42:59 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:00 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:00 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:01 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:01 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:03 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:03 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:05 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:05 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:09 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:09 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:16 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:16 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:30 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:30 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:43:56 [warn] 1#1: the "listen ... http2" directive is deprecated, use the "http2" directive instead in /etc/nginx/conf.d/default.conf:34
+2025/08/27 12:43:56 [emerg] 1#1: "limit_req_zone" directive is not allowed here in /etc/nginx/conf.d/default.conf:56
+2025/08/27 12:44:48 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:44:57 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:44:58 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:44:59 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:00 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:02 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:04 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:08 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:15 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:28 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:45:55 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:46:47 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:47:47 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:48:48 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:49:49 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:50:49 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/telemetry-boe.com/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:51:50 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:52:51 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:53:51 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:54:52 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:55:53 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:56:34 [emerg] 1#1: cannot load certificate "/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem": BIO_new_file() failed (SSL: error:80000002:system library::No such file or directory:calling fopen(/etc/letsencrypt/live/vrbuoycs.sophyai.io/fullchain.pem, r) error:10000080:BIO routines::no such file)
+2025/08/27 12:56:35 [notice] 1#1: using the "epoll" event method
+2025/08/27 12:56:35 [notice] 1#1: nginx/1.28.0
+2025/08/27 12:56:35 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 12:56:35 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 12:56:35 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 12:56:35 [notice] 1#1: start worker processes
+2025/08/27 12:56:35 [notice] 1#1: start worker process 21
+2025/08/27 12:56:35 [notice] 1#1: start worker process 22
+2025/08/27 12:57:21 [error] 21#21: *23 directory index of "/var/www/frontend/" is forbidden, client: 207.154.212.47, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *34 directory index of "/var/www/frontend/" is forbidden, client: 207.154.212.47, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *35 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /@vite/env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *36 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /actuator/env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *37 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /server HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *38 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /.vscode/sftp.json HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *39 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /about HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 21#21: *40 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /debug/default/view?panel=config HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *41 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /v2/_catalog HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *42 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *43 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /server-status HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *44 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /login.action HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *45 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /_all_dbs HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *46 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /.DS_Store HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *47 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *48 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /.git/config HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *49 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /s/533313e2333313e2732323e2536313/_/;/META-INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *50 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /config.json HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *51 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /telescope/requests HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *52 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 207.154.212.47, server: _, request: "GET /info.php HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:21 [error] 22#22: *53 directory index of "/var/www/frontend/" is forbidden, client: 207.154.212.47, server: _, request: "GET /?rest_route=/wp/v2/users/ HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:23 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 12:57:23 [notice] 22#22: gracefully shutting down
+2025/08/27 12:57:23 [notice] 21#21: gracefully shutting down
+2025/08/27 12:57:23 [notice] 22#22: exiting
+2025/08/27 12:57:23 [notice] 21#21: exiting
+2025/08/27 12:57:23 [notice] 22#22: exit
+2025/08/27 12:57:23 [notice] 21#21: exit
+2025/08/27 12:57:23 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 12:57:23 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 12:57:23 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 12:57:23 [notice] 1#1: exit
+2025/08/27 12:57:23 [notice] 1#1: using the "epoll" event method
+2025/08/27 12:57:23 [notice] 1#1: nginx/1.28.0
+2025/08/27 12:57:23 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 12:57:23 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 12:57:23 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 12:57:23 [notice] 1#1: start worker processes
+2025/08/27 12:57:23 [notice] 1#1: start worker process 21
+2025/08/27 12:57:23 [notice] 1#1: start worker process 22
+2025/08/27 12:57:35 [error] 22#22: *1 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:35 [error] 21#21: *2 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:35 [error] 22#22: *3 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:35 [error] 22#22: *4 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:41 [error] 22#22: *6 directory index of "/var/www/frontend/" is forbidden, client: 192.64.113.146, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io", referrer: "http://vrbuoycs.sophyai.io"
+2025/08/27 12:57:41 [error] 22#22: *9 open() "/var/www/frontend/favicon.ico" failed (2: No such file or directory), client: 86.106.74.248, server: _, request: "GET /favicon.ico HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:54 [error] 22#22: *13 directory index of "/var/www/frontend/" is forbidden, client: 195.123.244.84, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io", referrer: "http://vrbuoycs.sophyai.io"
+2025/08/27 12:57:59 [error] 22#22: *14 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:59 [error] 22#22: *15 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:59 [error] 22#22: *16 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:57:59 [error] 22#22: *17 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:58:16 [error] 22#22: *19 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:58:16 [error] 22#22: *20 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:58:16 [error] 22#22: *21 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:58:16 [error] 22#22: *22 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:58:25 [error] 22#22: *23 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:14 [error] 21#21: *25 directory index of "/var/www/frontend/" is forbidden, client: 104.168.71.231, server: _, request: "GET / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:14 [error] 22#22: *24 directory index of "/var/www/frontend/" is forbidden, client: 104.168.71.53, server: _, request: "GET / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:14 [error] 21#21: *25 open() "/var/www/frontend/favicon.ico" failed (2: No such file or directory), client: 104.168.71.231, server: _, request: "GET /favicon.ico HTTP/2.0", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/"
+2025/08/27 12:59:14 [error] 22#22: *24 open() "/var/www/frontend/favicon.ico" failed (2: No such file or directory), client: 104.168.71.53, server: _, request: "GET /favicon.ico HTTP/2.0", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/"
+2025/08/27 12:59:18 [error] 21#21: *27 directory index of "/var/www/frontend/" is forbidden, client: 202.120.37.109, server: _, request: "HEAD / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:23 [error] 21#21: *28 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:23 [error] 21#21: *29 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:23 [error] 21#21: *30 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:23 [error] 21#21: *31 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:49 [error] 21#21: *32 directory index of "/var/www/frontend/" is forbidden, client: 103.4.251.53, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 12:59:50 [error] 21#21: *33 directory index of "/var/www/frontend/" is forbidden, client: 107.172.195.182, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:02 [error] 21#21: *36 directory index of "/var/www/frontend/" is forbidden, client: 31.214.129.15, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:04 [error] 21#21: *35 directory index of "/var/www/frontend/" is forbidden, client: 103.196.9.166, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:13 [error] 21#21: *37 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:13 [error] 21#21: *38 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:13 [error] 21#21: *39 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:13 [error] 21#21: *40 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:16 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:00:16 [notice] 22#22: gracefully shutting down
+2025/08/27 13:00:16 [notice] 21#21: gracefully shutting down
+2025/08/27 13:00:16 [notice] 22#22: exiting
+2025/08/27 13:00:16 [notice] 22#22: exit
+2025/08/27 13:00:16 [notice] 21#21: exiting
+2025/08/27 13:00:16 [notice] 21#21: exit
+2025/08/27 13:00:16 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:00:16 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:00:16 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:00:16 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 13:00:16 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:00:16 [notice] 1#1: exit
+2025/08/27 13:00:34 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:00:34 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:00:34 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:00:34 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:00:34 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:00:34 [notice] 1#1: start worker processes
+2025/08/27 13:00:34 [notice] 1#1: start worker process 21
+2025/08/27 13:00:34 [notice] 1#1: start worker process 22
+2025/08/27 13:00:35 [error] 21#21: *1 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:35 [error] 22#22: *2 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:35 [error] 21#21: *3 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:35 [error] 21#21: *4 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:39 [error] 21#21: *5 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:39 [error] 21#21: *6 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:39 [error] 21#21: *7 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:39 [error] 21#21: *8 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:53 [error] 21#21: *9 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:53 [error] 21#21: *10 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:53 [error] 21#21: *11 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:00:53 [error] 21#21: *12 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:01 [error] 21#21: *13 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:01 [error] 21#21: *14 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:01 [error] 21#21: *15 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:01 [error] 21#21: *16 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:43 [error] 21#21: *17 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:43 [error] 21#21: *18 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:43 [error] 22#22: *19 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:01:43 [error] 22#22: *20 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:20 [error] 22#22: *25 directory index of "/var/www/frontend/" is forbidden, client: 205.169.39.212, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:37 [error] 22#22: *26 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:37 [error] 22#22: *27 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:37 [error] 22#22: *28 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:37 [error] 22#22: *29 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:02:52 [error] 22#22: *30 directory index of "/var/www/frontend/" is forbidden, client: 128.192.12.107, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:02 [error] 22#22: *31 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:02 [error] 22#22: *32 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:02 [error] 22#22: *33 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:02 [error] 22#22: *34 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:21 [error] 22#22: *35 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:21 [error] 22#22: *36 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.local HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:21 [error] 22#22: *37 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.prod HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:03:21 [error] 21#21: *38 rewrite or internal redirection cycle while internally redirecting to "/index.html", client: 104.244.74.39, server: _, request: "HEAD /.env.dev HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:04:02 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:04:02 [notice] 22#22: gracefully shutting down
+2025/08/27 13:04:02 [notice] 22#22: exiting
+2025/08/27 13:04:02 [notice] 22#22: exit
+2025/08/27 13:04:02 [notice] 21#21: gracefully shutting down
+2025/08/27 13:04:02 [notice] 21#21: exiting
+2025/08/27 13:04:02 [notice] 21#21: exit
+2025/08/27 13:04:02 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:04:02 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:04:02 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:04:02 [notice] 1#1: exit
+2025/08/27 13:04:44 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:04:44 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:04:44 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:04:44 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:04:44 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:04:44 [notice] 1#1: start worker processes
+2025/08/27 13:04:44 [notice] 1#1: start worker process 21
+2025/08/27 13:04:44 [notice] 1#1: start worker process 22
+2025/08/27 13:05:27 [error] 21#21: *4 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:05:54 [error] 22#22: *5 directory index of "/var/www/frontend/" is forbidden, client: 146.70.185.32, server: _, request: "HEAD / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:06:29 [error] 21#21: *7 directory index of "/var/www/frontend/" is forbidden, client: 104.197.69.115, server: _, request: "GET / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:08:30 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:08:30 [notice] 21#21: gracefully shutting down
+2025/08/27 13:08:30 [notice] 22#22: gracefully shutting down
+2025/08/27 13:08:30 [notice] 21#21: exiting
+2025/08/27 13:08:30 [notice] 22#22: exiting
+2025/08/27 13:08:30 [notice] 22#22: exit
+2025/08/27 13:08:30 [notice] 21#21: exit
+2025/08/27 13:08:30 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:08:30 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:08:30 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:08:30 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 13:08:30 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:08:30 [notice] 1#1: exit
+2025/08/27 13:08:31 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:08:31 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:08:31 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:08:31 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:08:31 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:08:31 [notice] 1#1: start worker processes
+2025/08/27 13:08:31 [notice] 1#1: start worker process 22
+2025/08/27 13:08:31 [notice] 1#1: start worker process 23
+2025/08/27 13:08:34 [error] 23#23: *1 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:08:45 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:08:45 [notice] 22#22: gracefully shutting down
+2025/08/27 13:08:45 [notice] 22#22: exiting
+2025/08/27 13:08:45 [notice] 23#23: gracefully shutting down
+2025/08/27 13:08:45 [notice] 23#23: exiting
+2025/08/27 13:08:45 [notice] 23#23: exit
+2025/08/27 13:08:45 [notice] 22#22: exit
+2025/08/27 13:08:45 [notice] 1#1: signal 17 (SIGCHLD) received from 23
+2025/08/27 13:08:45 [notice] 1#1: worker process 23 exited with code 0
+2025/08/27 13:08:45 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:08:45 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:08:45 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:08:45 [notice] 1#1: exit
+2025/08/27 13:08:45 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:08:45 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:08:45 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:08:45 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:08:45 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:08:45 [notice] 1#1: start worker processes
+2025/08/27 13:08:45 [notice] 1#1: start worker process 21
+2025/08/27 13:08:45 [notice] 1#1: start worker process 22
+2025/08/27 13:08:49 [error] 21#21: *1 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "HEAD / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:26:07 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:26:07 [notice] 21#21: gracefully shutting down
+2025/08/27 13:26:07 [notice] 21#21: exiting
+2025/08/27 13:26:07 [notice] 22#22: gracefully shutting down
+2025/08/27 13:26:07 [notice] 22#22: exiting
+2025/08/27 13:26:07 [notice] 22#22: exit
+2025/08/27 13:26:07 [notice] 21#21: exit
+2025/08/27 13:26:07 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 13:26:07 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:26:07 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:26:07 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:26:07 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:26:07 [notice] 1#1: exit
+2025/08/27 13:26:52 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:26:52 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:26:52 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:26:52 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:26:52 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:26:52 [notice] 1#1: start worker processes
+2025/08/27 13:26:52 [notice] 1#1: start worker process 21
+2025/08/27 13:26:52 [notice] 1#1: start worker process 22
+2025/08/27 13:32:41 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:32:41 [notice] 22#22: gracefully shutting down
+2025/08/27 13:32:41 [notice] 21#21: gracefully shutting down
+2025/08/27 13:32:41 [notice] 22#22: exiting
+2025/08/27 13:32:41 [notice] 21#21: exiting
+2025/08/27 13:32:41 [notice] 21#21: exit
+2025/08/27 13:32:41 [notice] 22#22: exit
+2025/08/27 13:32:41 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:32:41 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:32:41 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:32:41 [notice] 1#1: exit
+2025/08/27 13:33:14 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:33:14 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:33:14 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:33:14 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:33:14 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:33:14 [notice] 1#1: start worker processes
+2025/08/27 13:33:14 [notice] 1#1: start worker process 21
+2025/08/27 13:33:14 [notice] 1#1: start worker process 22
+2025/08/27 13:34:34 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:34:34 [notice] 21#21: gracefully shutting down
+2025/08/27 13:34:34 [notice] 22#22: gracefully shutting down
+2025/08/27 13:34:34 [notice] 22#22: exiting
+2025/08/27 13:34:34 [notice] 21#21: exiting
+2025/08/27 13:34:34 [notice] 22#22: exit
+2025/08/27 13:34:34 [notice] 21#21: exit
+2025/08/27 13:34:34 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:34:34 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:34:34 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:34:34 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 13:34:34 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:34:34 [notice] 1#1: exit
+2025/08/27 13:35:01 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:35:01 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:35:01 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:35:01 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:35:01 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:35:01 [notice] 1#1: start worker processes
+2025/08/27 13:35:01 [notice] 1#1: start worker process 21
+2025/08/27 13:35:01 [notice] 1#1: start worker process 22
+2025/08/27 13:35:30 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:35:30 [notice] 21#21: gracefully shutting down
+2025/08/27 13:35:30 [notice] 21#21: exiting
+2025/08/27 13:35:30 [notice] 22#22: gracefully shutting down
+2025/08/27 13:35:30 [notice] 22#22: exiting
+2025/08/27 13:35:30 [notice] 21#21: exit
+2025/08/27 13:35:30 [notice] 22#22: exit
+2025/08/27 13:35:30 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:35:30 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:35:30 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:35:30 [notice] 1#1: exit
+2025/08/27 13:44:19 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:44:19 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:44:19 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:44:19 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:44:19 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:44:19 [notice] 1#1: start worker processes
+2025/08/27 13:44:19 [notice] 1#1: start worker process 21
+2025/08/27 13:44:19 [notice] 1#1: start worker process 22
+2025/08/27 13:45:21 [error] 22#22: *4 upstream prematurely closed connection while reading response header from upstream, client: 165.227.133.135, server: _, request: "HEAD /mqtt HTTP/2.0", upstream: "http://172.19.0.2:9001/", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:45:32 [error] 21#21: *6 directory index of "/var/www/frontend/" is forbidden, client: 185.213.155.208, server: _, request: "GET / HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:45:33 [error] 21#21: *6 open() "/var/www/frontend/favicon.ico" failed (2: No such file or directory), client: 185.213.155.208, server: _, request: "GET /favicon.ico HTTP/1.1", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:48:30 [error] 21#21: *20 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "GET / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:50:17 [error] 21#21: *21 directory index of "/var/www/frontend/" is forbidden, client: 165.227.133.135, server: _, request: "GET / HTTP/2.0", host: "vrbuoycs.sophyai.io"
+2025/08/27 13:50:35 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 13:50:35 [notice] 21#21: gracefully shutting down
+2025/08/27 13:50:35 [notice] 21#21: exiting
+2025/08/27 13:50:35 [notice] 22#22: gracefully shutting down
+2025/08/27 13:50:35 [notice] 22#22: exiting
+2025/08/27 13:50:35 [notice] 22#22: exit
+2025/08/27 13:50:35 [notice] 21#21: exit
+2025/08/27 13:50:35 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 13:50:35 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 13:50:35 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 13:50:35 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 13:50:35 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 13:50:35 [notice] 1#1: exit
+2025/08/27 13:51:17 [notice] 1#1: using the "epoll" event method
+2025/08/27 13:51:17 [notice] 1#1: nginx/1.28.0
+2025/08/27 13:51:17 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 13:51:17 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 13:51:17 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 13:51:17 [notice] 1#1: start worker processes
+2025/08/27 13:51:17 [notice] 1#1: start worker process 21
+2025/08/27 13:51:17 [notice] 1#1: start worker process 22
+2025/08/27 13:54:03 [error] 21#21: *5 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 18.198.0.86, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/boe"
+2025/08/27 13:55:20 [error] 21#21: *16 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 18.198.0.86, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/boe"
+2025/08/27 13:55:56 [error] 21#21: *20 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 18.198.0.86, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/boe"
+2025/08/27 13:59:53 [error] 21#21: *29 open() "/var/www/frontend/env.test.js" failed (2: No such file or directory), client: 78.153.140.179, server: _, request: "GET /env.test.js HTTP/1.1", host: "104.248.102.136"
+2025/08/27 13:59:55 [error] 22#22: *43 open() "/var/www/frontend/env/.env.js" failed (2: No such file or directory), client: 78.153.140.179, server: _, request: "GET /env/.env.js HTTP/1.1", host: "104.248.102.136"
+2025/08/27 14:08:48 [error] 22#22: *99 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 18.198.0.86, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/boe"
+2025/08/27 14:14:45 [error] 22#22: *103 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 18.198.0.86, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io", referrer: "https://vrbuoycs.sophyai.io/boe"
+2025/08/27 14:19:44 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 14:19:44 [notice] 21#21: gracefully shutting down
+2025/08/27 14:19:44 [notice] 21#21: exiting
+2025/08/27 14:19:44 [notice] 21#21: exit
+2025/08/27 14:19:44 [notice] 22#22: gracefully shutting down
+2025/08/27 14:19:44 [notice] 22#22: exiting
+2025/08/27 14:19:44 [notice] 22#22: exit
+2025/08/27 14:19:44 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 14:19:44 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 14:19:44 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 14:19:44 [notice] 1#1: exit
+2025/08/27 14:19:45 [notice] 1#1: using the "epoll" event method
+2025/08/27 14:19:45 [notice] 1#1: nginx/1.28.0
+2025/08/27 14:19:45 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 14:19:45 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 14:19:45 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 14:19:45 [notice] 1#1: start worker processes
+2025/08/27 14:19:45 [notice] 1#1: start worker process 21
+2025/08/27 14:19:45 [notice] 1#1: start worker process 22
+2025/08/27 14:20:42 [notice] 1#1: signal 3 (SIGQUIT) received, shutting down
+2025/08/27 14:20:42 [notice] 21#21: gracefully shutting down
+2025/08/27 14:20:42 [notice] 21#21: exiting
+2025/08/27 14:20:42 [notice] 22#22: gracefully shutting down
+2025/08/27 14:20:42 [notice] 22#22: exiting
+2025/08/27 14:20:42 [notice] 21#21: exit
+2025/08/27 14:20:42 [notice] 22#22: exit
+2025/08/27 14:20:42 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2025/08/27 14:20:42 [notice] 1#1: worker process 22 exited with code 0
+2025/08/27 14:20:42 [notice] 1#1: signal 29 (SIGIO) received
+2025/08/27 14:20:42 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2025/08/27 14:20:42 [notice] 1#1: worker process 21 exited with code 0
+2025/08/27 14:20:42 [notice] 1#1: exit
+2025/08/27 14:20:43 [notice] 1#1: using the "epoll" event method
+2025/08/27 14:20:43 [notice] 1#1: nginx/1.28.0
+2025/08/27 14:20:43 [notice] 1#1: built by gcc 14.2.0 (Alpine 14.2.0) 
+2025/08/27 14:20:43 [notice] 1#1: OS: Linux 6.14.0-28-generic
+2025/08/27 14:20:43 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1024:524288
+2025/08/27 14:20:43 [notice] 1#1: start worker processes
+2025/08/27 14:20:43 [notice] 1#1: start worker process 21
+2025/08/27 14:20:43 [notice] 1#1: start worker process 22
+2025/08/27 14:23:50 [error] 21#21: *5 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 165.227.133.135, server: _, request: "GET /api/scan HTTP/2.0", upstream: "http://172.19.0.3:8001/scan", host: "vrbuoycs.sophyai.io"

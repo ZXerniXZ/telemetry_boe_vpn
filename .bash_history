@@ -1378,3 +1378,189 @@ ip route
 ip addr show
 ps aux | grep -E "(wg|openvpn|vpn)" | grep -v grep
 ls -la /etc/wireguard/ 2>/dev/null || ls -la /etc/openvpn/ 2>/dev/null || echo "No VPN config found"
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+git checkout -b feat/public-frontend-vpn-split
+git init && git add . && git commit -m "Initial commit" && git checkout -b feat/public-frontend-vpn-split
+git config --global user.email "dev@telemetry-boe.com" && git config --global user.name "Telemetry BOE Dev" && git add . && git commit -m "Initial commit" && git checkout -b feat/public-frontend-vpn-split
+ip route
+ip addr show
+ps aux | grep -E "(openvpn|wireguard|vpn)" | grep -v grep
+mkdir -p deploy/nginx deploy/certs deploy/scripts
+mkdir -p deploy/nginx/logs
+chmod +x deploy/scripts/setup-ssl.sh
+chmod +x deploy/test.sh
+chmod +x deploy/scripts/setup-firewall.sh
+git add .
+git commit -m "feat: implement public frontend access with VPN split tunneling
+
+- Add Nginx reverse proxy with HTTPS support
+- Implement split tunneling VPN configuration
+- Add firewall setup with UFW
+- Create SSL certificate management with Let's Encrypt
+- Add comprehensive testing and monitoring scripts
+- Update docker-compose for secure architecture
+- Add detailed deployment documentation
+
+Architecture:
+- Frontend: Public HTTPS access via Nginx
+- Backend: Internal access only, VPN connectivity to remote devices
+- MQTT: Internal communication
+- Security: Firewall, rate limiting, SSL certificates"
+git add ROLLBACK_README.md && git commit -m "docs: add rollback procedures and emergency guide"
+git log --oneline -5
+docker --version && docker-compose --version
+ufw --version
+cp docker-compose.yml docker-compose.yml.backup
+echo "y" | ./deploy/scripts/setup-firewall.sh
+ufw --force enable
+ufw status verbose
+docker-compose down
+docker-compose up -d --build
+netstat -tlnp | grep :80
+systemctl stop nginx && systemctl disable nginx
+docker-compose up -d
+docker-compose ps
+sleep 10 && docker-compose ps
+docker-compose logs reverse-proxy
+docker-compose restart reverse-proxy
+sleep 5 && docker-compose ps
+docker-compose logs --tail=10 reverse-proxy
+hostname -f
+curl -s ifconfig.me
+nslookup vrbuoycs.sophyai.io
+dig +short vrbuoycs.sophyai.io
+ip addr show eth0 | grep inet
+curl -s ifconfig.me
+nslookup vrbuoycs.sophyai.io
+dig +short vrbuoycs.sophyai.io @8.8.8.8
+./deploy/scripts/setup-ssl.sh vrbuoycs.sophyai.io admin@vrbuoycs.sophyai.io
+ls -la deploy/certs/live/vrbuoycs.sophyai.io/
+docker-compose restart reverse-proxy
+sleep 5 && docker-compose ps
+curl -I http://vrbuoycs.sophyai.io
+curl -I https://vrbuoycs.sophyai.io
+docker-compose logs frontend
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+nslookup vrbuoycs.sophyai.io
+docker-compose stop reverse-proxy
+./deploy/scripts/setup-ssl.sh vrbuoycs.sophyai.io admin@vrbuoycs.sophyai.io
+ls -la deploy/certs/live/vrbuoycs.sophyai.io/
+chmod +x start_docker_services.sh stop_docker_services.sh
+./start_docker_services.sh
+docker-compose ps
+curl -I http://vrbuoycs.sophyai.io
+curl -I https://vrbuoycs.sophyai.io
+docker-compose logs frontend
+docker-compose restart frontend
+sleep 30 && docker-compose logs --tail=20 frontend
+cp deploy/nginx/index.html deploy/certs/ && docker-compose restart reverse-proxy
+curl -I https://vrbuoycs.sophyai.io
+docker-compose restart reverse-proxy
+curl -I https://vrbuoycs.sophyai.io
+docker-compose logs reverse-proxy
+docker exec telemetry_frontend sh -c "echo '<html><body><h1>Telemetry BOE - Frontend in costruzione</h1><p>Il frontend React è in fase di build...</p></body></html>' > /app/dist/index.html"
+curl -I https://vrbuoycs.sophyai.io
+curl -I https://vrbuoycs.sophyai.io/api/health
+curl -I http://localhost:8001/health
+curl -I https://vrbuoycs.sophyai.io/api/
+docker-compose logs backend
+curl -I https://vrbuoycs.sophyai.io/api/docs
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+cd telemetry_boe_frontend && npm run build
+npm run build
+cd /root && ./start_docker_services.sh
+docker-compose ps
+curl -I https://vrbuoycs.sophyai.io
+curl -I https://vrbuoycs.sophyai.io/api/docs
+docker-compose logs frontend | tail -20
+curl -s https://vrbuoycs.sophyai.io | head -10
+cd telemetry_boe_frontend && npm run build
+cd /root && docker-compose restart frontend
+curl -I https://vrbuoycs.sophyai.io/mqtt
+curl -s https://vrbuoycs.sophyai.io | grep -o 'index-[^"]*\.js'
+docker-compose down && docker-compose up -d
+sleep 30 && curl -s https://vrbuoycs.sophyai.io | grep -o 'index-[^"]*\.js'
+docker-compose logs frontend | tail -10
+docker-compose down && docker-compose build --no-cache frontend && docker-compose up -d
+docker-compose down && docker rmi telemetry_frontend:latest && docker-compose build frontend && docker-compose up -d
+docker-compose build frontend
+docker-compose down && docker volume rm root_frontend_build && docker-compose build frontend && docker-compose up -d
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+cd telemetry_boe_frontend && npm run build
+cd /root && docker-compose restart reverse-proxy frontend
+docker-compose restart telemetry_reverse_proxy telemetry_frontend
+docker-compose ps
+./start_docker_services.sh
+docker-compose ps
+curl -I https://vrbuoycs.sophyai.io/mqtt
+docker-compose logs telemetry_reverse_proxy | tail -10
+docker logs telemetry_reverse_proxy | tail -10
+docker network ls
+docker inspect telemetry_mqtt | grep -A 10 "Networks"
+docker inspect telemetry_reverse_proxy | grep -A 10 "Networks"
+docker exec telemetry_reverse_proxy wget -qO- http://mqtt:9001 || echo "Connection failed"
+cd telemetry_boe_frontend && npm run build
+cd /root && docker-compose restart telemetry_frontend
+docker restart telemetry_frontend
+curl -s https://vrbuoycs.sophyai.io | head -5
+docker logs telemetry_frontend | tail -10
+docker restart telemetry_frontend
+sleep 30 && curl -s https://vrbuoycs.sophyai.io | head -5
+docker logs telemetry_frontend | tail -20
+./stop_docker_services.sh && ./start_docker_services.sh
+sleep 60 && curl -s https://vrbuoycs.sophyai.io | head -10
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+docker-compose ps
+curl -X GET "https://vrbuoycs.sophyai.io/scan" -H "Accept: application/json"
+curl -X GET "http://localhost:8001/scan" -H "Accept: application/json"
+docker exec telemetry_backend curl -X GET "http://localhost:8001/scan" -H "Accept: application/json"
+docker logs telemetry_backend --tail 20
+docker logs telemetry_vpn_client --tail 10
+docker restart telemetry_vpn_client
+sleep 10 && docker logs telemetry_vpn_client --tail 20
+docker exec telemetry_backend python3 -c "import nmap; nm = nmap.PortScanner(); nm.scan(hosts='10.8.0.0/24', arguments='-sn -n -T4'); print('Hosts trovati:', nm.all_hosts())"
+docker exec telemetry_vpn_client ip addr show
+docker ps -a | grep vpn
+ping -c 3 10.8.0.54
+docker logs telemetry_vpn_client 2>&1 | head -50
+docker-compose up -d vpn-client
+docker-compose rm -f vpn-client
+docker-compose up -d vpn-client
+sleep 10 && docker logs telemetry_vpn_client --tail 20
+docker-compose restart backend
+curl -X GET "https://vrbuoycs.sophyai.io/scan" -H "Accept: application/json"
+docker exec telemetry_backend curl -X GET "http://localhost:8001/scan" -H "Accept: application/json"
+docker logs telemetry_backend --tail 10
+docker-compose restart backend
+docker exec telemetry_backend curl -X GET "http://localhost:8001/scan" -H "Accept: application/json"
+docker logs telemetry_backend --tail 5
+docker logs telemetry_vpn_client --tail 30
+docker-compose stop vpn-client
+docker-compose up -d vpn-client
+docker-compose rm -f vpn-client
+docker-compose up -d vpn-client
+ping -c 3 10.8.0.54
+docker-compose restart backend
+docker exec telemetry_backend curl -X GET "http://localhost:8001/scan-test" -H "Accept: application/json"
+curl -X GET "https://vrbuoycs.sophyai.io/scan-test" -H "Accept: application/json"
+docker-compose restart reverse-proxy
+curl -X GET "https://vrbuoycs.sophyai.io/scan-test" -H "Accept: application/json"
+docker-compose restart reverse-proxy
+curl -X GET "https://vrbuoycs.sophyai.io/scan-test" -H "Accept: application/json"
+docker logs telemetry_reverse_proxy --tail 10
+curl -X GET "https://vrbuoycs.sophyai.io/api/health" -H "Accept: application/json"
+curl -X GET "https://vrbuoycs.sophyai.io/scan" -H "Accept: application/json"
+docker ps | grep nginx
+docker exec telemetry_reverse_proxy nginx -t
+docker exec telemetry_frontend ls -la /app/dist/
+docker exec telemetry_frontend cat /app/dist/index.html
+curl -X GET "https://vrbuoycs.sophyai.io/api/scan" -H "Accept: application/json"
+docker ps | grep backend
+docker logs telemetry_backend --tail 5
+curl -X GET "https://vrbuoycs.sophyai.io/scan-test" -H "Accept: application/json" --max-time 10
+. "/root/.cursor-server/bin/7111807980fa9c93aedd455ffa44b682c0dc1350/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh"
+docker-compose ps
+curl -k https://vrbuoycs.sophyai.io/health
+curl -k https://vrbuoycs.sophyai.io/api/docs
+curl -k https://vrbuoycs.sophyai.io/scan-test
+docker-compose logs reverse-proxy | tail -20

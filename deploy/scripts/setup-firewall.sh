@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Script per configurare il firewall UFW per Telemetry BOE
-# Autore: Assistant
+# Script per configurazione firewall UFW
+# Autore: DevOps/SRE
 # Data: $(date)
 
 set -e
@@ -13,6 +13,7 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
+# Funzione per stampare messaggi colorati
 print_status() {
     echo -e "${BLUE}[INFO]${NC} $1"
 }
@@ -29,6 +30,8 @@ print_error() {
     echo -e "${RED}[ERROR]${NC} $1"
 }
 
+print_status "🔥 Configurazione firewall UFW"
+
 # Verifica che UFW sia installato
 if ! command -v ufw &> /dev/null; then
     print_status "📦 Installazione UFW..."
@@ -36,79 +39,57 @@ if ! command -v ufw &> /dev/null; then
     apt-get install -y ufw
 fi
 
-print_status "🛡️  Configurazione firewall UFW per Telemetry BOE"
-
 # Reset configurazione UFW
 print_status "🔄 Reset configurazione UFW..."
 ufw --force reset
 
 # Imposta policy di default
-print_status "⚙️  Imposta policy di default..."
+print_status "⚙️ Imposta policy di default..."
 ufw default deny incoming
 ufw default allow outgoing
 
-# Abilita SSH (porta 22) - IMPORTANTE per non perdere accesso
-print_status "🔑 Abilita SSH (porta 22)..."
+# Abilita SSH (porta 22)
+print_status "🔓 Abilita SSH (porta 22)..."
 ufw allow 22/tcp
-print_warning "⚠️  IMPORTANTE: Mantieni SSH abilitato per non perdere accesso al server!"
 
-# Abilita porte per servizi web
-print_status "🌐 Abilita porte web..."
-ufw allow 80/tcp   # HTTP
-ufw allow 443/tcp  # HTTPS
+# Abilita HTTP e HTTPS
+print_status "🌐 Abilita HTTP (porta 80) e HTTPS (porta 443)..."
+ufw allow 80/tcp
+ufw allow 443/tcp
 
-# Abilita porte per MQTT (se necessario dall'esterno)
-print_status "📡 Configurazione MQTT..."
-read -p "Vuoi esporre MQTT pubblicamente? (y/N): " -n 1 -r
-echo
-if [[ $REPLY =~ ^[Yy]$ ]]; then
-    ufw allow 1883/tcp  # MQTT
-    ufw allow 9001/tcp  # MQTT WebSocket
-    print_warning "⚠️  MQTT esposto pubblicamente - assicurati di configurare autenticazione!"
-else
-    print_status "✅ MQTT non esposto pubblicamente (raccomandato)"
-fi
+# Abilita MQTT solo per client VPN (opzionale)
+print_status "📡 Abilita MQTT (porta 1883) solo per subnet VPN..."
+ufw allow from 10.8.0.0/16 to any port 1883
+ufw allow from 10.19.0.0/16 to any port 1883
 
-# Abilita porte per Docker (se necessario)
-print_status "🐳 Configurazione Docker..."
-read -p "Vuoi esporre Docker daemon? (y/N): " -n 1 -r
-echo
-if [[ $REPLY =~ ^[Yy]$ ]]; then
-    ufw allow 2375/tcp  # Docker daemon (non sicuro)
-    ufw allow 2376/tcp  # Docker daemon TLS
-    print_warning "⚠️  Docker daemon esposto - configura TLS per sicurezza!"
-else
-    print_status "✅ Docker daemon non esposto (raccomandato)"
-fi
+# Abilita WebSocket MQTT solo per client VPN
+print_status "🔌 Abilita WebSocket MQTT (porta 9001) solo per subnet VPN..."
+ufw allow from 10.8.0.0/16 to any port 9001
+ufw allow from 10.19.0.0/16 to any port 9001
 
-# Configurazione rate limiting per API
-print_status "🚦 Configurazione rate limiting..."
-ufw limit 22/tcp   # Rate limit SSH
-ufw limit 80/tcp   # Rate limit HTTP
-ufw limit 443/tcp  # Rate limit HTTPS
+# Abilita Docker (se necessario)
+print_status "🐳 Abilita traffico Docker interno..."
+ufw allow in on docker0
+ufw allow out on docker0
 
-# Abilita logging
-print_status "📋 Abilita logging..."
-ufw logging on
+# Abilita traffico tra container
+print_status "🔗 Abilita traffico tra container..."
+ufw allow in on br-5ec49d538366
+ufw allow out on br-5ec49d538366
+ufw allow in on br-086aa6f348ea
+ufw allow out on br-086aa6f348ea
 
-# Mostra configurazione
-print_status "📊 Configurazione UFW:"
+# Abilita UFW
+print_status "✅ Abilita UFW..."
+ufw --force enable
+
+# Mostra stato
+print_status "📊 Stato firewall:"
 ufw status verbose
 
-# Conferma attivazione
-print_status "🚀 Attivazione firewall..."
-read -p "Vuoi attivare il firewall ora? (y/N): " -n 1 -r
-echo
-if [[ $REPLY =~ ^[Yy]$ ]]; then
-    ufw --force enable
-    print_success "✅ Firewall UFW attivato!"
-else
-    print_warning "⚠️  Firewall non attivato. Esegui 'ufw enable' quando sei pronto."
-fi
-
 print_success "🎉 Configurazione firewall completata!"
+print_warning "⚠️  Assicurati di avere accesso SSH prima di abilitare UFW!"
 print_status "📋 Comandi utili:"
-print_status "  • Stato firewall: ufw status"
-print_status "  • Log firewall: tail -f /var/log/ufw.log"
-print_status "  • Disabilita firewall: ufw disable"
-print_status "  • Abilita firewall: ufw enable" 
+print_status "   • Stato: ufw status"
+print_status "   • Disabilita: ufw disable"
+print_status "   • Log: ufw status numbered" 

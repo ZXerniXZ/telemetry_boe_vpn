@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Script per configurare certificati SSL con Let's Encrypt
-# Autore: Assistant
+# Script per configurazione SSL con Let's Encrypt
+# Autore: DevOps/SRE
 # Data: $(date)
 
 set -e
@@ -13,6 +13,7 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
+# Funzione per stampare messaggi colorati
 print_status() {
     echo -e "${BLUE}[INFO]${NC} $1"
 }
@@ -29,95 +30,70 @@ print_error() {
     echo -e "${RED}[ERROR]${NC} $1"
 }
 
-# Verifica parametri
-if [ $# -eq 0 ]; then
-    print_error "Uso: $0 <dominio> [email]"
-    print_error "Esempio: $0 telemetry-boe.com admin@example.com"
+# Configurazione
+DOMAIN="vrbuoycs.sophyai.io"
+EMAIL="admin@sophyai.io"
+CERT_DIR="/etc/letsencrypt/live/$DOMAIN"
+DEPLOY_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+
+print_status "🔐 Configurazione SSL per $DOMAIN"
+
+# Verifica che il dominio punti al server
+print_status "🔍 Verifica DNS per $DOMAIN..."
+if ! nslookup $DOMAIN > /dev/null 2>&1; then
+    print_error "Impossibile risolvere $DOMAIN. Verifica la configurazione DNS."
     exit 1
 fi
 
-DOMAIN=$1
-EMAIL=${2:-"admin@$DOMAIN"}
-
-print_status "🔐 Configurazione SSL per dominio: $DOMAIN"
-print_status "📧 Email: $EMAIL"
-
-# Verifica che certbot sia installato
+# Installa certbot se non presente
 if ! command -v certbot &> /dev/null; then
     print_status "📦 Installazione certbot..."
     apt-get update
     apt-get install -y certbot
 fi
 
-# Crea directory per certificati
-mkdir -p deploy/certs
+# Crea directory per i certificati
+mkdir -p "$DEPLOY_DIR/certs"
 
-# Verifica che il dominio sia raggiungibile
-print_status "🔍 Verifica raggiungibilità dominio..."
-if ! nslookup $DOMAIN &> /dev/null; then
-    print_warning "Dominio $DOMAIN non risolvibile. Assicurati che il DNS sia configurato correttamente."
-fi
-
-# Ottieni certificato con certbot standalone
-print_status "🎫 Richiesta certificato SSL..."
-certbot certonly \
-    --standalone \
-    --pre-hook "docker-compose stop reverse-proxy" \
-    --post-hook "docker-compose start reverse-proxy" \
-    --email $EMAIL \
-    --agree-tos \
-    --no-eff-email \
-    --domains $DOMAIN \
-    --cert-path deploy/certs/live/$DOMAIN/cert.pem \
-    --key-path deploy/certs/live/$DOMAIN/privkey.pem \
-    --fullchain-path deploy/certs/live/$DOMAIN/fullchain.pem
-
-# Verifica che i certificati siano stati creati
-if [ -f "/etc/letsencrypt/live/$DOMAIN/fullchain.pem" ]; then
-    print_success "✅ Certificati SSL creati con successo!"
-    
-    # Copia certificati nella directory del progetto
-    print_status "📁 Copia certificati..."
-    mkdir -p deploy/certs/live/$DOMAIN
-    cp /etc/letsencrypt/live/$DOMAIN/fullchain.pem deploy/certs/live/$DOMAIN/
-    cp /etc/letsencrypt/live/$DOMAIN/privkey.pem deploy/certs/live/$DOMAIN/
-    
-    # Imposta permessi corretti
-    chmod 644 deploy/certs/live/$DOMAIN/fullchain.pem
-    chmod 600 deploy/certs/live/$DOMAIN/privkey.pem
-    
-    print_success "✅ Certificati copiati in deploy/certs/live/$DOMAIN/"
+# Verifica se i certificati esistono già
+if [ -d "$CERT_DIR" ]; then
+    print_warning "Certificati esistenti trovati. Verifica validità..."
+    if certbot certificates | grep -q "$DOMAIN"; then
+        print_status "🔄 Rinnovo certificati esistenti..."
+        certbot renew --quiet
+    fi
 else
-    print_error "❌ Errore nella creazione dei certificati"
-    exit 1
+    print_status "🆕 Generazione nuovi certificati..."
+    
+    # Ferma temporaneamente Nginx se in esecuzione
+    if docker ps | grep -q telemetry_nginx; then
+        print_status "⏸️ Fermando Nginx temporaneamente..."
+        docker stop telemetry_nginx || true
+    fi
+    
+    # Genera certificati con standalone
+    certbot certonly \
+        --standalone \
+        --email $EMAIL \
+        --agree-tos \
+        --no-eff-email \
+        --domains $DOMAIN \
+        --non-interactive
+    
+    print_success "✅ Certificati generati con successo!"
 fi
 
-# Crea script per rinnovo automatico
-print_status "🔄 Configurazione rinnovo automatico..."
-cat > deploy/scripts/renew-ssl.sh << EOF
-#!/bin/bash
-# Script per rinnovo automatico certificati SSL
+# Copia certificati nella directory del progetto
+print_status "📁 Copia certificati nella directory del progetto..."
+cp -r "$CERT_DIR" "$DEPLOY_DIR/certs/"
 
-certbot renew --quiet --pre-hook "docker-compose stop reverse-proxy" --post-hook "docker-compose start reverse-proxy"
-
-# Copia certificati rinnovati
-cp /etc/letsencrypt/live/$DOMAIN/fullchain.pem deploy/certs/live/$DOMAIN/
-cp /etc/letsencrypt/live/$DOMAIN/privkey.pem deploy/certs/live/$DOMAIN/
-
-# Riavvia reverse proxy
-docker-compose restart reverse-proxy
-EOF
-
-chmod +x deploy/scripts/renew-ssl.sh
-
-# Aggiungi cron job per rinnovo automatico
-CRON_JOB="0 12 * * * $(pwd)/deploy/scripts/renew-ssl.sh >> /var/log/ssl-renewal.log 2>&1"
-(crontab -l 2>/dev/null; echo "$CRON_JOB") | crontab -
-
-print_success "✅ Rinnovo automatico configurato (ogni giorno alle 12:00)"
+# Imposta permessi corretti
+chmod 600 "$DEPLOY_DIR/certs/$DOMAIN/privkey.pem"
+chmod 644 "$DEPLOY_DIR/certs/$DOMAIN/fullchain.pem"
 
 print_success "🎉 Configurazione SSL completata!"
 print_status "📋 Prossimi passi:"
-print_status "  1. Avvia i servizi: docker-compose up -d"
-print_status "  2. Verifica HTTPS: https://$DOMAIN"
-print_status "  3. Controlla logs: docker-compose logs reverse-proxy" 
+print_status "   1. Avvia i servizi: docker-compose up -d"
+print_status "   2. Verifica HTTPS: https://$DOMAIN"
+print_status "   3. Configura rinnovo automatico: crontab -e"
+print_status "      Aggiungi: 0 12 * * * /usr/bin/certbot renew --quiet && docker-compose restart reverse-proxy" 

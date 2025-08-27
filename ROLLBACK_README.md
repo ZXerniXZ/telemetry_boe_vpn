@@ -1,131 +1,228 @@
 # Rollback Guide - Telemetry BOE
 
-## 🚨 Procedure di Rollback
+## 🚨 Quando Fare Rollback
 
-### Rollback Rapido (Raccomandato)
+- Problemi critici di sicurezza
+- Instabilità del sistema
+- Errori di configurazione
+- Problemi di performance
 
-Se qualcosa non funziona dopo il deployment, esegui questi passaggi:
+## 🔄 Rollback Rapido
+
+### 1. Rollback Completo
 
 ```bash
-# 1. Ferma tutti i servizi
+# Ferma tutti i servizi
 docker-compose down
 
-# 2. Torna al branch principale
-git checkout main
+# Ripristina docker-compose originale
+git checkout main -- docker-compose.yml
 
-# 3. Avvia la configurazione precedente
-docker-compose up -d
-
-# 4. Verifica che tutto funzioni
-docker-compose ps
-```
-
-### Rollback Completo
-
-Se il rollback rapido non funziona:
-
-```bash
-# 1. Ferma e rimuovi tutto
-docker-compose down -v
-docker system prune -f
-
-# 2. Rimuovi configurazioni aggiunte
+# Rimuovi configurazioni aggiuntive
 rm -rf deploy/
 rm -f vpn/buoystage-split.ovpn
 
-# 3. Ripristina docker-compose originale
-git checkout main -- docker-compose.yml
+# Ripristina configurazione frontend originale
+git checkout main -- telemetry_boe_frontend/src/config/api.ts
 
-# 4. Avvia servizi originali
+# Avvia servizi originali
 docker-compose up -d
 ```
 
-### Rollback Firewall
+### 2. Rollback Parziale
 
-Se il firewall blocca l'accesso:
-
+#### Solo Nginx (mantieni VPN)
 ```bash
-# 1. Disabilita UFW temporaneamente
-ufw disable
+# Ferma solo Nginx
+docker stop telemetry_nginx
+docker rm telemetry_nginx
 
-# 2. Verifica accesso SSH
-ssh user@server
+# Ripristina porte originali nel docker-compose
+sed -i 's/expose:/ports:/' docker-compose.yml
+sed -i 's/- "8001"/- "8001:8001"/' docker-compose.yml
 
-# 3. Reset configurazione UFW
-ufw --force reset
-ufw default allow incoming
-ufw enable
+# Rimuovi sezione reverse-proxy
+# (modifica manuale del docker-compose.yml)
 
-# 4. Abilita solo SSH
-ufw allow 22/tcp
+# Riavvia backend
+docker-compose restart backend
 ```
 
-### Rollback SSL
+#### Solo VPN (mantieni Nginx)
+```bash
+# Ferma container VPN
+docker stop telemetry_vpn_client
+docker rm telemetry_vpn_client
 
-Se i certificati SSL causano problemi:
+# Rimuovi rete VPN dal backend
+# (modifica manuale del docker-compose.yml)
+
+# Riavvia backend
+docker-compose restart backend
+```
+
+## 📋 Checklist Rollback
+
+### Prima del Rollback
+
+- [ ] Backup configurazioni attuali
+- [ ] Documenta problemi riscontrati
+- [ ] Verifica accesso SSH
+- [ ] Notifica team
+
+### Durante il Rollback
+
+- [ ] Ferma servizi gradualmente
+- [ ] Verifica integrità dati
+- [ ] Test funzionalità critiche
+- [ ] Monitora log errori
+
+### Dopo il Rollback
+
+- [ ] Verifica tutti i servizi
+- [ ] Test funzionalità base
+- [ ] Aggiorna documentazione
+- [ ] Analizza cause problemi
+
+## 🔧 Rollback Specifici
+
+### Problemi SSL
 
 ```bash
-# 1. Rimuovi certificati
+# Rimuovi certificati
 rm -rf deploy/certs/
 
-# 2. Modifica configurazione Nginx per HTTP only
-# Commenta le righe SSL in deploy/nginx/app.conf
+# Disabilita HTTPS in Nginx
+sed -i 's/listen 443/listen 80/' deploy/nginx/app.conf
 
-# 3. Riavvia reverse proxy
+# Riavvia Nginx
 docker-compose restart reverse-proxy
 ```
 
-## 🔍 Diagnostica Problemi
-
-### Verifica Stato Servizi
+### Problemi Firewall
 
 ```bash
-# Controlla container
+# Disabilita UFW
+ufw disable
+
+# Rimuovi regole specifiche
+ufw delete allow 80/tcp
+ufw delete allow 443/tcp
+
+# Verifica connettività
+ping google.com
+```
+
+### Problemi VPN
+
+```bash
+# Usa configurazione VPN originale
+cp vpn/buoystage.ovpn vpn/buoystage-split.ovpn
+
+# Riavvia container VPN
+docker-compose restart vpn-client
+
+# Verifica connettività
+docker exec telemetry_vpn_client ping 10.8.0.1
+```
+
+## 📊 Verifica Post-Rollback
+
+### Test Funzionali
+
+```bash
+# Test servizi base
+curl -I http://localhost:8001
+curl -I http://localhost:5173
+
+# Test MQTT
+docker exec telemetry_mqtt mosquitto_pub -h localhost -t test -m ping
+
+# Test VPN (se attivo)
+docker exec telemetry_vpn_client ping 10.8.0.1
+```
+
+### Verifica Configurazione
+
+```bash
+# Stato container
 docker-compose ps
 
-# Controlla logs
-docker-compose logs [service_name]
+# Log servizi
+docker-compose logs --tail=20
 
-# Controlla reti
+# Configurazione rete
 docker network ls
+ip route show
 ```
 
-### Verifica Porte
+## 🚨 Emergenze
+
+### Accesso Bloccato
 
 ```bash
-# Controlla porte in uso
-netstat -tlnp
+# Se SSH non funziona, accedi via console
+# Disabilita firewall
+ufw disable
 
-# Controlla firewall
-ufw status
+# Verifica servizi critici
+systemctl status ssh
+systemctl status docker
 ```
 
-### Verifica VPN
+### Dati Corrotti
 
 ```bash
-# Controlla container VPN
-docker logs telemetry_vpn_client
+# Backup immediato
+tar -czf emergency-backup-$(date +%Y%m%d-%H%M%S).tar.gz \
+  mqtt/data/ \
+  telemetry_boe_backend/ \
+  docker-compose.yml
 
-# Test connessione
-docker exec telemetry_backend ping 10.8.0.1
+# Ripristina da backup precedente
+# (se disponibile)
 ```
 
-## 📞 Contatti di Emergenza
+## 📞 Supporto Rollback
 
-Se il rollback non funziona:
+### Contatti Emergenza
 
-1. **Accesso SSH**: Mantieni sempre SSH abilitato
-2. **Backup**: Usa backup se disponibili
-3. **Documentazione**: Consulta DEPLOYMENT_README.md
-4. **Logs**: Controlla logs per errori specifici
+1. **DevOps Lead**: [contatto]
+2. **System Admin**: [contatto]
+3. **Backup Contact**: [contatto]
 
-## ⚠️ Note Importanti
+### Documentazione Necessaria
 
-- **Non disabilitare SSH** durante il rollback
-- **Mantieni backup** della configurazione originale
-- **Testa rollback** in ambiente di sviluppo
-- **Documenta modifiche** per future reference
+- Log errori
+- Screenshot problemi
+- Timestamp eventi
+- Azioni intraprese
+
+## 🔄 Ripristino Post-Rollback
+
+### Analisi Problemi
+
+```bash
+# Analizza log
+docker-compose logs > rollback-analysis.log
+
+# Verifica risorse
+df -h
+free -h
+docker system df
+
+# Test configurazione
+./deploy/test.sh > test-results.log
+```
+
+### Correzione e Re-Deploy
+
+1. Identifica cause root
+2. Correggi configurazioni
+3. Test in ambiente isolato
+4. Re-deploy graduale
+5. Monitora stabilità
 
 ---
 
-**🚨 EMERGENZA**: Se perdi accesso SSH, contatta il provider del server per accesso console. 
+**Nota**: Il rollback è una procedura critica. Eseguire sempre con cautela e documentare ogni azione. 

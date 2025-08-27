@@ -158,3 +158,771 @@
 2025-08-27 12:36:59.215 [info] > git ls-files --stage -- /root/.lesshst [12ms]
 2025-08-27 12:36:59.226 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [3ms]
 2025-08-27 12:37:43.243 [info] > git check-ignore -v -z --stdin [8ms]
+2025-08-27 12:38:23.386 [info] > git check-ignore -v -z --stdin [10ms]
+2025-08-27 12:41:36.219 [info] > git check-ignore -v -z --stdin [16ms]
+2025-08-27 12:51:53.854 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-08-27 12:51:53.856 [info] > git config --get commit.template [21ms]
+2025-08-27 12:51:53.864 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 12:51:53.868 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 12:51:53.921 [info] > git status -z -uall [44ms]
+2025-08-27 12:51:53.922 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [25ms]
+2025-08-27 12:51:53.935 [info] > git ls-files --stage -- /root/.lesshst [19ms]
+2025-08-27 12:51:53.953 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [5ms]
+2025-08-27 12:51:54.037 [info] > git show --textconv :.lesshst [23ms]
+2025-08-27 12:51:58.945 [info] > git config --get commit.template [3ms]
+2025-08-27 12:51:58.970 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [15ms]
+2025-08-27 12:51:58.986 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 12:51:58.994 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 12:51:59.032 [info] > git status -z -uall [23ms]
+2025-08-27 12:51:59.035 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:08:17.486 [info] > git check-ignore -v -z --stdin [30ms]
+2025-08-27 13:10:15.989 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [37ms]
+2025-08-27 13:10:15.989 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:10:15.992 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [48ms]
+2025-08-27 13:10:15.992 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:10:15.993 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [59ms]
+2025-08-27 13:10:15.993 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:10:16.061 [info] > git rev-parse --verify origin/main [38ms]
+2025-08-27 13:10:16.061 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.090 [info] > git rev-parse --verify origin/main [80ms]
+2025-08-27 13:10:16.090 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.202 [info] > git rev-parse --verify origin/master [16ms]
+2025-08-27 13:10:16.202 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.213 [info] > git rev-parse --verify origin/master [126ms]
+2025-08-27 13:10:16.214 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.228 [info] > git rev-parse --verify origin/main [188ms]
+2025-08-27 13:10:16.228 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.247 [info] > git rev-parse --verify origin/develop [20ms]
+2025-08-27 13:10:16.247 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.256 [info] > git rev-parse --verify origin/develop [44ms]
+2025-08-27 13:10:16.256 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.275 [info] > git branch -r [20ms]
+2025-08-27 13:10:16.288 [info] > git rev-parse --verify origin/master [48ms]
+2025-08-27 13:10:16.288 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.310 [info] > git rev-parse --verify origin/develop [10ms]
+2025-08-27 13:10:16.312 [info] fatal: Needed a single revision
+2025-08-27 13:10:16.318 [info] > git config --get init.defaultBranch [31ms]
+2025-08-27 13:10:16.324 [info] > git branch -r [61ms]
+2025-08-27 13:10:16.341 [info] > git branch -r [23ms]
+2025-08-27 13:10:16.348 [info] > git config --get init.defaultBranch [11ms]
+2025-08-27 13:10:16.354 [info] > git config --get init.defaultBranch [6ms]
+2025-08-27 13:12:00.969 [info] > git config --get commit.template [11ms]
+2025-08-27 13:12:00.972 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:12:00.982 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:00.989 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:12:01.021 [info] > git status -z -uall [18ms]
+2025-08-27 13:12:01.026 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:12:07.775 [info] > git config --get commit.template [13ms]
+2025-08-27 13:12:07.779 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:12:07.794 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:07.797 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:12:07.822 [info] > git status -z -uall [15ms]
+2025-08-27 13:12:07.827 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [5ms]
+2025-08-27 13:12:18.422 [info] > git config --get commit.template [8ms]
+2025-08-27 13:12:18.466 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:12:18.480 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:18.491 [info] > git rev-parse refs/remotes/origin/main [10ms]
+2025-08-27 13:12:18.556 [info] > git status -z -uall [29ms]
+2025-08-27 13:12:18.567 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [14ms]
+2025-08-27 13:12:27.582 [info] > git config --get commit.template [37ms]
+2025-08-27 13:12:27.588 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-08-27 13:12:27.610 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:27.620 [info] > git rev-parse refs/remotes/origin/main [9ms]
+2025-08-27 13:12:27.676 [info] > git status -z -uall [35ms]
+2025-08-27 13:12:27.682 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:12:33.072 [info] > git config --get commit.template [11ms]
+2025-08-27 13:12:33.092 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [20ms]
+2025-08-27 13:12:33.114 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:33.120 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:12:33.203 [info] > git status -z -uall [74ms]
+2025-08-27 13:12:33.205 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [12ms]
+2025-08-27 13:12:43.803 [info] > git config --get commit.template [25ms]
+2025-08-27 13:12:43.806 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:12:43.819 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:43.823 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:12:43.853 [info] > git status -z -uall [17ms]
+2025-08-27 13:12:43.859 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:12:50.708 [info] > git config --get commit.template [37ms]
+2025-08-27 13:12:50.718 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-27 13:12:50.746 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:50.756 [info] > git rev-parse refs/remotes/origin/main [10ms]
+2025-08-27 13:12:50.819 [info] > git status -z -uall [46ms]
+2025-08-27 13:12:50.823 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:12:59.809 [info] > git config --get commit.template [16ms]
+2025-08-27 13:12:59.818 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:12:59.832 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:12:59.839 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:12:59.876 [info] > git status -z -uall [18ms]
+2025-08-27 13:12:59.883 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:13:04.995 [info] > git config --get commit.template [34ms]
+2025-08-27 13:13:05.019 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [25ms]
+2025-08-27 13:13:05.063 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:05.075 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-08-27 13:13:05.169 [info] > git status -z -uall [52ms]
+2025-08-27 13:13:05.183 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [15ms]
+2025-08-27 13:13:10.323 [info] > git config --get commit.template [11ms]
+2025-08-27 13:13:10.387 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [22ms]
+2025-08-27 13:13:10.476 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:10.631 [info] > git rev-parse refs/remotes/origin/main [154ms]
+2025-08-27 13:13:10.695 [info] > git status -z -uall [18ms]
+2025-08-27 13:13:10.695 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [2ms]
+2025-08-27 13:13:15.734 [info] > git config --get commit.template [3ms]
+2025-08-27 13:13:15.753 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:13:15.779 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:15.796 [info] > git rev-parse refs/remotes/origin/main [16ms]
+2025-08-27 13:13:15.867 [info] > git status -z -uall [47ms]
+2025-08-27 13:13:15.881 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [45ms]
+2025-08-27 13:13:18.977 [info] > git check-ignore -v -z --stdin [18ms]
+2025-08-27 13:13:20.932 [info] > git config --get commit.template [20ms]
+2025-08-27 13:13:20.941 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-08-27 13:13:20.965 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:20.970 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:13:20.997 [info] > git status -z -uall [14ms]
+2025-08-27 13:13:21.006 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:13:23.977 [info] > git check-ignore -v -z --stdin [5ms]
+2025-08-27 13:13:26.054 [info] > git config --get commit.template [6ms]
+2025-08-27 13:13:26.135 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:13:26.167 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:26.170 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:13:26.364 [info] > git status -z -uall [163ms]
+2025-08-27 13:13:26.370 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:13:26.842 [info] > git diff --no-color [364ms]
+2025-08-27 13:13:28.191 [info] > git ls-files --stage -- /root/.lesshst [19ms]
+2025-08-27 13:13:28.210 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [9ms]
+2025-08-27 13:13:28.301 [info] > git show --textconv :.lesshst [46ms]
+2025-08-27 13:13:29.222 [info] > git check-ignore -v -z --stdin [4ms]
+2025-08-27 13:13:31.413 [info] > git config --get commit.template [19ms]
+2025-08-27 13:13:31.417 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:13:31.430 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:31.435 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:13:31.469 [info] > git status -z -uall [21ms]
+2025-08-27 13:13:31.476 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:13:36.510 [info] > git config --get commit.template [12ms]
+2025-08-27 13:13:36.518 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-08-27 13:13:36.542 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:36.555 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-08-27 13:13:36.598 [info] > git status -z -uall [18ms]
+2025-08-27 13:13:36.604 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:13:42.463 [info] > git config --get commit.template [18ms]
+2025-08-27 13:13:42.466 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 13:13:42.484 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:42.486 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:13:42.515 [info] > git status -z -uall [13ms]
+2025-08-27 13:13:42.521 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:13:46.575 [info] > git check-ignore -v -z --stdin [8ms]
+2025-08-27 13:13:47.618 [info] > git config --get commit.template [13ms]
+2025-08-27 13:13:47.627 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:13:47.640 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:47.642 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:13:47.661 [info] > git status -z -uall [10ms]
+2025-08-27 13:13:47.664 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [4ms]
+2025-08-27 13:13:48.203 [info] > git diff --no-color [382ms]
+2025-08-27 13:13:49.561 [info] > git ls-files --stage -- /root/.lesshst [23ms]
+2025-08-27 13:13:49.582 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [8ms]
+2025-08-27 13:13:49.644 [info] > git show --textconv :.lesshst [16ms]
+2025-08-27 13:13:56.275 [info] > git config --get commit.template [5ms]
+2025-08-27 13:13:56.305 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-27 13:13:56.333 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:13:56.336 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:13:56.428 [info] > git status -z -uall [45ms]
+2025-08-27 13:13:56.463 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [40ms]
+2025-08-27 13:14:01.534 [info] > git config --get commit.template [23ms]
+2025-08-27 13:14:01.541 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:14:01.559 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:01.565 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:14:01.621 [info] > git status -z -uall [29ms]
+2025-08-27 13:14:01.629 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [21ms]
+2025-08-27 13:14:06.968 [info] > git config --get commit.template [239ms]
+2025-08-27 13:14:06.970 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:14:06.978 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:06.983 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:14:07.002 [info] > git status -z -uall [13ms]
+2025-08-27 13:14:07.044 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [45ms]
+2025-08-27 13:14:12.081 [info] > git config --get commit.template [2ms]
+2025-08-27 13:14:12.100 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:14:12.127 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:12.131 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:14:12.164 [info] > git status -z -uall [19ms]
+2025-08-27 13:14:12.170 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:14:23.147 [info] > git config --get commit.template [32ms]
+2025-08-27 13:14:23.156 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:14:23.173 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:23.180 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:14:23.220 [info] > git status -z -uall [28ms]
+2025-08-27 13:14:23.228 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:14:28.704 [info] > git config --get commit.template [32ms]
+2025-08-27 13:14:28.712 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:14:28.766 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:28.773 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:14:28.803 [info] > git status -z -uall [17ms]
+2025-08-27 13:14:28.813 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:14:36.237 [info] > git config --get commit.template [25ms]
+2025-08-27 13:14:36.244 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:14:36.256 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:36.261 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:14:36.288 [info] > git status -z -uall [17ms]
+2025-08-27 13:14:36.297 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:14:44.720 [info] > git config --get commit.template [16ms]
+2025-08-27 13:14:44.723 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:14:44.740 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:44.753 [info] > git rev-parse refs/remotes/origin/main [13ms]
+2025-08-27 13:14:44.792 [info] > git status -z -uall [24ms]
+2025-08-27 13:14:44.798 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:14:52.538 [info] > git config --get commit.template [49ms]
+2025-08-27 13:14:52.539 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2025-08-27 13:14:52.572 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:14:52.583 [info] > git rev-parse refs/remotes/origin/main [11ms]
+2025-08-27 13:14:52.684 [info] > git status -z -uall [64ms]
+2025-08-27 13:14:52.697 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:15:02.610 [info] > git check-ignore -v -z --stdin [5ms]
+2025-08-27 13:15:03.896 [info] > git config --get commit.template [19ms]
+2025-08-27 13:15:03.905 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [10ms]
+2025-08-27 13:15:03.920 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:03.925 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:15:03.965 [info] > git status -z -uall [25ms]
+2025-08-27 13:15:03.972 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:15:04.895 [info] > git diff --no-color [678ms]
+2025-08-27 13:15:06.262 [info] > git ls-files --stage -- /root/.lesshst [22ms]
+2025-08-27 13:15:06.354 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [36ms]
+2025-08-27 13:15:06.477 [info] > git show --textconv :.lesshst [36ms]
+2025-08-27 13:15:07.880 [info] > git check-ignore -v -z --stdin [4ms]
+2025-08-27 13:15:09.111 [info] > git config --get commit.template [23ms]
+2025-08-27 13:15:09.118 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2025-08-27 13:15:09.137 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:09.144 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:15:09.176 [info] > git status -z -uall [18ms]
+2025-08-27 13:15:09.181 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [10ms]
+2025-08-27 13:15:14.781 [info] > git check-ignore -v -z --stdin [4ms]
+2025-08-27 13:15:15.930 [info] > git config --get commit.template [20ms]
+2025-08-27 13:15:15.936 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:15:15.960 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:15.966 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:15:16.001 [info] > git status -z -uall [21ms]
+2025-08-27 13:15:16.007 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:15:22.150 [info] > git config --get commit.template [18ms]
+2025-08-27 13:15:22.151 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:15:22.164 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:22.169 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:15:22.209 [info] > git status -z -uall [26ms]
+2025-08-27 13:15:22.224 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [17ms]
+2025-08-27 13:15:28.598 [info] > git check-ignore -v -z --stdin [9ms]
+2025-08-27 13:15:29.740 [info] > git config --get commit.template [7ms]
+2025-08-27 13:15:29.835 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-08-27 13:15:29.849 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:29.853 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:15:29.884 [info] > git status -z -uall [19ms]
+2025-08-27 13:15:29.892 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:15:42.340 [info] > git config --get commit.template [22ms]
+2025-08-27 13:15:42.354 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [15ms]
+2025-08-27 13:15:42.365 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:42.374 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:15:42.404 [info] > git status -z -uall [17ms]
+2025-08-27 13:15:42.409 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:15:47.921 [info] > git config --get commit.template [16ms]
+2025-08-27 13:15:47.923 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:15:47.939 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:47.945 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:15:47.984 [info] > git status -z -uall [22ms]
+2025-08-27 13:15:47.996 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [15ms]
+2025-08-27 13:15:57.564 [info] > git config --get commit.template [9ms]
+2025-08-27 13:15:57.578 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2025-08-27 13:15:57.599 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:15:57.606 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:15:57.662 [info] > git status -z -uall [42ms]
+2025-08-27 13:15:57.670 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:16:05.051 [info] > git config --get commit.template [16ms]
+2025-08-27 13:16:05.059 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-08-27 13:16:05.075 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:16:05.080 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:16:05.119 [info] > git status -z -uall [24ms]
+2025-08-27 13:16:05.122 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:16:33.608 [info] > git config --get commit.template [14ms]
+2025-08-27 13:16:33.614 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-08-27 13:16:33.624 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:16:33.627 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:16:33.652 [info] > git status -z -uall [16ms]
+2025-08-27 13:16:33.654 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:16:38.710 [info] > git config --get commit.template [22ms]
+2025-08-27 13:16:38.714 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:16:38.732 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:16:38.738 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:16:38.781 [info] > git status -z -uall [26ms]
+2025-08-27 13:16:38.796 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [18ms]
+2025-08-27 13:16:46.065 [info] > git config --get commit.template [10ms]
+2025-08-27 13:16:46.069 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:16:46.083 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:16:46.092 [info] > git rev-parse refs/remotes/origin/main [9ms]
+2025-08-27 13:16:46.174 [info] > git status -z -uall [67ms]
+2025-08-27 13:16:46.180 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [33ms]
+2025-08-27 13:16:51.264 [info] > git config --get commit.template [25ms]
+2025-08-27 13:16:51.270 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:16:51.277 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:16:51.280 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:16:51.333 [info] > git status -z -uall [33ms]
+2025-08-27 13:16:51.336 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [18ms]
+2025-08-27 13:17:04.225 [info] > git config --get commit.template [47ms]
+2025-08-27 13:17:04.234 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-27 13:17:04.284 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:04.296 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-08-27 13:17:04.342 [info] > git status -z -uall [30ms]
+2025-08-27 13:17:04.344 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:17:12.127 [info] > git config --get commit.template [11ms]
+2025-08-27 13:17:12.133 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:17:12.149 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:12.155 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:17:12.211 [info] > git status -z -uall [44ms]
+2025-08-27 13:17:12.215 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [15ms]
+2025-08-27 13:17:17.923 [info] > git config --get commit.template [30ms]
+2025-08-27 13:17:17.927 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:17:17.935 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:17.938 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:17:17.959 [info] > git status -z -uall [13ms]
+2025-08-27 13:17:17.963 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [4ms]
+2025-08-27 13:17:23.185 [info] > git config --get commit.template [19ms]
+2025-08-27 13:17:23.191 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:17:23.210 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:23.215 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:17:23.254 [info] > git status -z -uall [23ms]
+2025-08-27 13:17:23.260 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:17:29.056 [info] > git config --get commit.template [5ms]
+2025-08-27 13:17:29.076 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:17:29.089 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:29.096 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:17:29.132 [info] > git status -z -uall [24ms]
+2025-08-27 13:17:29.138 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:17:37.763 [info] > git config --get commit.template [29ms]
+2025-08-27 13:17:37.766 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:17:37.797 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:37.810 [info] > git rev-parse refs/remotes/origin/main [12ms]
+2025-08-27 13:17:37.855 [info] > git status -z -uall [27ms]
+2025-08-27 13:17:37.862 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:17:48.446 [info] > git config --get commit.template [18ms]
+2025-08-27 13:17:48.452 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:17:48.461 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:48.463 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:17:48.499 [info] > git status -z -uall [20ms]
+2025-08-27 13:17:48.504 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:17:55.276 [info] > git config --get commit.template [16ms]
+2025-08-27 13:17:55.281 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:17:55.295 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:17:55.300 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:17:55.340 [info] > git status -z -uall [27ms]
+2025-08-27 13:17:55.345 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:18:01.877 [info] > git config --get commit.template [23ms]
+2025-08-27 13:18:01.890 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-08-27 13:18:01.910 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:01.913 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:18:01.967 [info] > git status -z -uall [30ms]
+2025-08-27 13:18:01.976 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [12ms]
+2025-08-27 13:18:07.172 [info] > git config --get commit.template [44ms]
+2025-08-27 13:18:07.180 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-27 13:18:07.195 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:07.201 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:18:07.245 [info] > git status -z -uall [30ms]
+2025-08-27 13:18:07.259 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [19ms]
+2025-08-27 13:18:12.316 [info] > git config --get commit.template [18ms]
+2025-08-27 13:18:12.332 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2025-08-27 13:18:12.345 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:12.352 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:18:12.389 [info] > git status -z -uall [22ms]
+2025-08-27 13:18:12.395 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:18:17.418 [info] > git config --get commit.template [4ms]
+2025-08-27 13:18:17.436 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:18:17.450 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:17.452 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:18:17.490 [info] > git status -z -uall [18ms]
+2025-08-27 13:18:17.499 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [10ms]
+2025-08-27 13:18:22.524 [info] > git config --get commit.template [9ms]
+2025-08-27 13:18:22.538 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:18:22.547 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:22.552 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:18:22.584 [info] > git status -z -uall [19ms]
+2025-08-27 13:18:22.592 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:18:27.622 [info] > git config --get commit.template [7ms]
+2025-08-27 13:18:27.644 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:18:27.661 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:27.664 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:18:27.690 [info] > git status -z -uall [16ms]
+2025-08-27 13:18:27.699 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [10ms]
+2025-08-27 13:18:32.727 [info] > git config --get commit.template [14ms]
+2025-08-27 13:18:32.730 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:18:32.742 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:32.746 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:18:32.796 [info] > git status -z -uall [30ms]
+2025-08-27 13:18:32.802 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:18:37.848 [info] > git config --get commit.template [20ms]
+2025-08-27 13:18:37.851 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:18:37.869 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:37.874 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:18:37.904 [info] > git status -z -uall [17ms]
+2025-08-27 13:18:37.915 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:18:42.959 [info] > git config --get commit.template [16ms]
+2025-08-27 13:18:42.966 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:18:42.982 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:18:42.990 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:18:43.022 [info] > git status -z -uall [20ms]
+2025-08-27 13:18:43.027 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:19:03.421 [info] > git config --get commit.template [21ms]
+2025-08-27 13:19:03.424 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:19:03.443 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:03.449 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:19:03.488 [info] > git status -z -uall [21ms]
+2025-08-27 13:19:03.496 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:19:08.931 [info] > git config --get commit.template [18ms]
+2025-08-27 13:19:08.937 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:19:08.958 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:08.965 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:19:09.015 [info] > git status -z -uall [19ms]
+2025-08-27 13:19:09.023 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:19:15.241 [info] > git config --get commit.template [22ms]
+2025-08-27 13:19:15.247 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:19:15.269 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:15.280 [info] > git rev-parse refs/remotes/origin/main [11ms]
+2025-08-27 13:19:15.323 [info] > git status -z -uall [21ms]
+2025-08-27 13:19:15.333 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:19:21.904 [info] > git config --get commit.template [18ms]
+2025-08-27 13:19:21.915 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-08-27 13:19:21.926 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:21.932 [info] > git rev-parse refs/remotes/origin/main [6ms]
+2025-08-27 13:19:21.965 [info] > git status -z -uall [22ms]
+2025-08-27 13:19:21.969 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:19:27.006 [info] > git config --get commit.template [15ms]
+2025-08-27 13:19:27.009 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:19:27.021 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:27.026 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:19:27.060 [info] > git status -z -uall [19ms]
+2025-08-27 13:19:27.063 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:19:32.305 [info] > git config --get commit.template [22ms]
+2025-08-27 13:19:32.311 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:19:32.326 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:32.330 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:19:32.366 [info] > git status -z -uall [23ms]
+2025-08-27 13:19:32.376 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:19:37.977 [info] > git config --get commit.template [25ms]
+2025-08-27 13:19:37.983 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:19:37.993 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:19:38.001 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:19:38.034 [info] > git status -z -uall [20ms]
+2025-08-27 13:19:38.042 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:20:23.697 [info] > git config --get commit.template [18ms]
+2025-08-27 13:20:23.699 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:20:23.713 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:20:23.733 [info] > git rev-parse refs/remotes/origin/main [20ms]
+2025-08-27 13:20:23.757 [info] > git status -z -uall [17ms]
+2025-08-27 13:20:23.760 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:20:28.794 [info] > git config --get commit.template [15ms]
+2025-08-27 13:20:28.799 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:20:28.819 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:20:28.824 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:20:28.851 [info] > git status -z -uall [15ms]
+2025-08-27 13:20:28.861 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:21:03.049 [info] > git config --get commit.template [33ms]
+2025-08-27 13:21:03.061 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2025-08-27 13:21:03.096 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:21:03.104 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:21:03.173 [info] > git status -z -uall [43ms]
+2025-08-27 13:21:03.183 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:21:08.230 [info] > git config --get commit.template [17ms]
+2025-08-27 13:21:08.236 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:21:08.254 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:21:08.258 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:21:08.289 [info] > git status -z -uall [18ms]
+2025-08-27 13:21:08.312 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [24ms]
+2025-08-27 13:21:28.077 [info] > git config --get commit.template [25ms]
+2025-08-27 13:21:28.084 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-08-27 13:21:28.110 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:21:28.132 [info] > git rev-parse refs/remotes/origin/main [22ms]
+2025-08-27 13:21:28.233 [info] > git status -z -uall [65ms]
+2025-08-27 13:21:28.233 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [32ms]
+2025-08-27 13:22:24.973 [info] > git config --get commit.template [4ms]
+2025-08-27 13:22:25.001 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [11ms]
+2025-08-27 13:22:25.016 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:22:25.022 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:22:25.054 [info] > git status -z -uall [22ms]
+2025-08-27 13:22:25.056 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:22:30.098 [info] > git config --get commit.template [23ms]
+2025-08-27 13:22:30.103 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:22:30.146 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:22:30.153 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:22:30.195 [info] > git status -z -uall [17ms]
+2025-08-27 13:22:30.199 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [5ms]
+2025-08-27 13:22:36.430 [info] > git config --get commit.template [16ms]
+2025-08-27 13:22:36.436 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [7ms]
+2025-08-27 13:22:36.448 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:22:36.456 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:22:36.496 [info] > git status -z -uall [25ms]
+2025-08-27 13:22:36.508 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:23:33.835 [info] > git config --get commit.template [8ms]
+2025-08-27 13:23:33.925 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:23:33.946 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:23:33.951 [info] > git rev-parse refs/remotes/origin/main [5ms]
+2025-08-27 13:23:34.008 [info] > git status -z -uall [25ms]
+2025-08-27 13:23:34.017 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [13ms]
+2025-08-27 13:24:12.993 [info] > git config --get commit.template [29ms]
+2025-08-27 13:24:12.999 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-08-27 13:24:13.017 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:24:13.026 [info] > git rev-parse refs/remotes/origin/main [9ms]
+2025-08-27 13:24:13.087 [info] > git status -z -uall [42ms]
+2025-08-27 13:24:13.101 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [16ms]
+2025-08-27 13:24:18.132 [info] > git config --get commit.template [5ms]
+2025-08-27 13:24:18.152 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:24:18.165 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:24:18.168 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:24:18.203 [info] > git status -z -uall [15ms]
+2025-08-27 13:24:18.204 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [7ms]
+2025-08-27 13:24:54.194 [info] > git check-ignore -v -z --stdin [13ms]
+2025-08-27 13:30:00.780 [info] > git config --get commit.template [28ms]
+2025-08-27 13:30:00.792 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2025-08-27 13:30:00.823 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:30:00.831 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:30:00.877 [info] > git status -z -uall [28ms]
+2025-08-27 13:30:00.883 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:30:07.124 [info] > git config --get commit.template [15ms]
+2025-08-27 13:30:07.171 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:30:07.194 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:30:07.205 [info] > git rev-parse refs/remotes/origin/main [11ms]
+2025-08-27 13:30:07.253 [info] > git status -z -uall [28ms]
+2025-08-27 13:30:07.259 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:30:16.051 [info] > git config --get commit.template [18ms]
+2025-08-27 13:30:16.058 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2025-08-27 13:30:16.076 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:30:16.080 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:30:16.117 [info] > git status -z -uall [19ms]
+2025-08-27 13:30:16.123 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:30:46.812 [info] > git config --get commit.template [50ms]
+2025-08-27 13:30:46.813 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:30:46.825 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:30:46.830 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:30:46.857 [info] > git status -z -uall [18ms]
+2025-08-27 13:30:46.861 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [8ms]
+2025-08-27 13:31:19.282 [info] > git config --get commit.template [4ms]
+2025-08-27 13:31:19.293 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:31:19.299 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:31:19.301 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:31:19.319 [info] > git status -z -uall [12ms]
+2025-08-27 13:31:19.320 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [3ms]
+2025-08-27 13:31:24.335 [info] > git config --get commit.template [3ms]
+2025-08-27 13:31:24.345 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 13:31:24.353 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:31:24.354 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-08-27 13:31:24.381 [info] > git status -z -uall [13ms]
+2025-08-27 13:31:24.386 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:40:39.235 [info] > git config --get commit.template [10ms]
+2025-08-27 13:40:39.240 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:40:39.249 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:40:39.252 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:40:39.271 [info] > git status -z -uall [11ms]
+2025-08-27 13:40:39.276 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:40:49.611 [info] > git config --get commit.template [12ms]
+2025-08-27 13:40:49.612 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-08-27 13:40:49.619 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:40:49.622 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:40:49.647 [info] > git status -z -uall [17ms]
+2025-08-27 13:40:49.655 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:40:54.795 [info] > git config --get commit.template [10ms]
+2025-08-27 13:40:54.798 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:40:54.810 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:40:54.812 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:40:54.828 [info] > git status -z -uall [9ms]
+2025-08-27 13:40:54.830 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [3ms]
+2025-08-27 13:40:59.864 [info] > git config --get commit.template [2ms]
+2025-08-27 13:40:59.889 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-08-27 13:40:59.917 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:40:59.920 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 13:40:59.943 [info] > git status -z -uall [10ms]
+2025-08-27 13:40:59.947 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:41:14.147 [info] > git config --get commit.template [26ms]
+2025-08-27 13:41:14.148 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-08-27 13:41:14.159 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:41:14.163 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:41:14.193 [info] > git status -z -uall [20ms]
+2025-08-27 13:41:14.194 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [3ms]
+2025-08-27 13:41:19.741 [info] > git config --get commit.template [14ms]
+2025-08-27 13:41:19.746 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2025-08-27 13:41:19.759 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:41:19.762 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-08-27 13:41:19.816 [info] > git status -z -uall [28ms]
+2025-08-27 13:41:19.824 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [10ms]
+2025-08-27 13:42:15.145 [info] > git config --get commit.template [1ms]
+2025-08-27 13:42:15.163 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:42:15.172 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:42:15.174 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-08-27 13:42:15.203 [info] > git status -z -uall [22ms]
+2025-08-27 13:42:15.204 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 13:42:39.137 [info] > git config --get commit.template [10ms]
+2025-08-27 13:42:39.138 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-08-27 13:42:39.146 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:42:39.147 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-08-27 13:42:39.161 [info] > git status -z -uall [7ms]
+2025-08-27 13:42:39.163 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [3ms]
+2025-08-27 13:46:57.634 [info] > git config --get commit.template [27ms]
+2025-08-27 13:46:57.659 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [29ms]
+2025-08-27 13:46:57.672 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:46:57.680 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-08-27 13:46:57.720 [info] > git status -z -uall [29ms]
+2025-08-27 13:46:57.725 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [10ms]
+2025-08-27 13:47:18.734 [info] > git config --get commit.template [22ms]
+2025-08-27 13:47:18.778 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2025-08-27 13:47:18.795 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:47:18.803 [info] > git rev-parse refs/remotes/origin/main [9ms]
+2025-08-27 13:47:18.857 [info] > git status -z -uall [32ms]
+2025-08-27 13:47:18.868 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [11ms]
+2025-08-27 13:47:46.496 [info] > git config --get commit.template [6ms]
+2025-08-27 13:47:46.509 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 13:47:46.522 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:47:46.524 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:47:46.544 [info] > git status -z -uall [12ms]
+2025-08-27 13:47:46.546 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [4ms]
+2025-08-27 13:47:51.568 [info] > git config --get commit.template [10ms]
+2025-08-27 13:47:51.571 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 13:47:51.578 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 13:47:51.580 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 13:47:51.599 [info] > git status -z -uall [12ms]
+2025-08-27 13:47:51.604 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 13:55:34.159 [info] > git config --get commit.template [12ms]
+2025-08-27 13:55:34.161 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 13:55:34.170 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 13:55:34.177 [info] > git rev-parse refs/remotes/origin/main [7ms]
+2025-08-27 13:55:34.232 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [22ms]
+2025-08-27 13:55:34.244 [info] > git status -z -uall [55ms]
+2025-08-27 13:55:41.575 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [29ms]
+2025-08-27 13:55:41.580 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:55:41.581 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [44ms]
+2025-08-27 13:55:41.581 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:55:41.581 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [53ms]
+2025-08-27 13:55:41.581 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 13:55:41.629 [info] > git rev-parse --verify origin/main [4ms]
+2025-08-27 13:55:41.629 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.643 [info] > git rev-parse --verify origin/main [29ms]
+2025-08-27 13:55:41.643 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.653 [info] > git rev-parse --verify origin/main [53ms]
+2025-08-27 13:55:41.655 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.669 [info] > git rev-parse --verify origin/master [15ms]
+2025-08-27 13:55:41.672 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.685 [info] > git rev-parse --verify origin/master [43ms]
+2025-08-27 13:55:41.685 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.701 [info] > git rev-parse --verify origin/develop [19ms]
+2025-08-27 13:55:41.702 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.712 [info] > git rev-parse --verify origin/master [45ms]
+2025-08-27 13:55:41.712 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.727 [info] > git branch -r [14ms]
+2025-08-27 13:55:41.737 [info] > git rev-parse --verify origin/develop [41ms]
+2025-08-27 13:55:41.737 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.746 [info] > git config --get init.defaultBranch [10ms]
+2025-08-27 13:55:41.747 [info] > git rev-parse --verify origin/develop [22ms]
+2025-08-27 13:55:41.748 [info] fatal: Needed a single revision
+2025-08-27 13:55:41.756 [info] > git branch -r [12ms]
+2025-08-27 13:55:41.766 [info] > git branch -r [11ms]
+2025-08-27 13:55:41.778 [info] > git config --get init.defaultBranch [13ms]
+2025-08-27 13:55:41.779 [info] > git config --get init.defaultBranch [4ms]
+2025-08-27 14:07:28.558 [info] > git config --get commit.template [13ms]
+2025-08-27 14:07:28.560 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 14:07:28.568 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 14:07:28.572 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 14:07:28.607 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [6ms]
+2025-08-27 14:07:28.631 [info] > git status -z -uall [52ms]
+2025-08-27 14:07:37.106 [info] > git config --get commit.template [11ms]
+2025-08-27 14:07:37.107 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 14:07:37.115 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 14:07:37.118 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 14:07:37.162 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 14:07:37.180 [info] > git status -z -uall [53ms]
+2025-08-27 14:10:31.142 [info] > git config --get commit.template [11ms]
+2025-08-27 14:10:31.145 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 14:10:31.152 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 14:10:31.154 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 14:10:31.193 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [14ms]
+2025-08-27 14:10:31.198 [info] > git status -z -uall [36ms]
+2025-08-27 14:10:50.749 [info] > git config --get commit.template [12ms]
+2025-08-27 14:10:50.751 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 14:10:50.762 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 14:10:50.763 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 14:10:50.806 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [5ms]
+2025-08-27 14:10:50.829 [info] > git status -z -uall [54ms]
+2025-08-27 14:18:03.402 [info] > git config --get commit.template [12ms]
+2025-08-27 14:18:03.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-08-27 14:18:03.410 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_backend/.git/refs/remotes/origin/main'
+2025-08-27 14:18:03.413 [info] > git rev-parse refs/remotes/origin/main [3ms]
+2025-08-27 14:18:03.451 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [9ms]
+2025-08-27 14:18:03.464 [info] > git status -z -uall [41ms]
+2025-08-27 14:26:40.219 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [36ms]
+2025-08-27 14:26:40.219 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:26:40.220 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [45ms]
+2025-08-27 14:26:40.220 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:26:40.222 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [31ms]
+2025-08-27 14:26:40.222 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:26:40.249 [info] > git rev-parse --verify origin/main [19ms]
+2025-08-27 14:26:40.249 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.262 [info] > git rev-parse --verify origin/main [13ms]
+2025-08-27 14:26:40.262 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.270 [info] > git rev-parse --verify origin/main [31ms]
+2025-08-27 14:26:40.270 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.282 [info] > git rev-parse --verify origin/master [12ms]
+2025-08-27 14:26:40.283 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.290 [info] > git rev-parse --verify origin/master [32ms]
+2025-08-27 14:26:40.290 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.308 [info] > git rev-parse --verify origin/develop [17ms]
+2025-08-27 14:26:40.308 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.325 [info] > git rev-parse --verify origin/master [47ms]
+2025-08-27 14:26:40.327 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.340 [info] > git rev-parse --verify origin/develop [35ms]
+2025-08-27 14:26:40.341 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.351 [info] > git branch -r [26ms]
+2025-08-27 14:26:40.360 [info] > git rev-parse --verify origin/develop [23ms]
+2025-08-27 14:26:40.360 [info] fatal: Needed a single revision
+2025-08-27 14:26:40.372 [info] > git config --get init.defaultBranch [12ms]
+2025-08-27 14:26:40.374 [info] > git branch -r [24ms]
+2025-08-27 14:26:40.384 [info] > git config --get init.defaultBranch [1ms]
+2025-08-27 14:26:40.385 [info] > git branch -r [16ms]
+2025-08-27 14:26:40.416 [info] > git config --get init.defaultBranch [22ms]
+2025-08-27 14:28:28.988 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [9ms]
+2025-08-27 14:28:28.990 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:28:29.002 [info] > git rev-parse --verify origin/main [2ms]
+2025-08-27 14:28:29.002 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.014 [info] > git rev-parse --verify origin/master [2ms]
+2025-08-27 14:28:29.014 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.025 [info] > git rev-parse --verify origin/develop [2ms]
+2025-08-27 14:28:29.025 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.035 [info] > git branch -r [3ms]
+2025-08-27 14:28:29.046 [info] > git config --get init.defaultBranch [3ms]
+2025-08-27 14:28:29.501 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [9ms]
+2025-08-27 14:28:29.505 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:28:29.514 [info] > git rev-parse --verify origin/main [2ms]
+2025-08-27 14:28:29.514 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.523 [info] > git rev-parse --verify origin/master [1ms]
+2025-08-27 14:28:29.523 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.531 [info] > git rev-parse --verify origin/develop [1ms]
+2025-08-27 14:28:29.531 [info] fatal: Needed a single revision
+2025-08-27 14:28:29.538 [info] > git branch -r [1ms]
+2025-08-27 14:28:29.547 [info] > git config --get init.defaultBranch [1ms]
+2025-08-27 14:28:30.642 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [8ms]
+2025-08-27 14:28:30.642 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:28:30.652 [info] > git rev-parse --verify origin/main [1ms]
+2025-08-27 14:28:30.652 [info] fatal: Needed a single revision
+2025-08-27 14:28:30.660 [info] > git rev-parse --verify origin/master [1ms]
+2025-08-27 14:28:30.660 [info] fatal: Needed a single revision
+2025-08-27 14:28:30.669 [info] > git rev-parse --verify origin/develop [2ms]
+2025-08-27 14:28:30.669 [info] fatal: Needed a single revision
+2025-08-27 14:28:30.677 [info] > git branch -r [2ms]
+2025-08-27 14:28:30.686 [info] > git config --get init.defaultBranch [2ms]
+2025-08-27 14:29:17.132 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [12ms]
+2025-08-27 14:29:17.132 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-08-27 14:29:17.145 [info] > git rev-parse --verify origin/main [1ms]
+2025-08-27 14:29:17.145 [info] fatal: Needed a single revision
+2025-08-27 14:29:17.156 [info] > git rev-parse --verify origin/master [1ms]
+2025-08-27 14:29:17.156 [info] fatal: Needed a single revision
+2025-08-27 14:29:17.167 [info] > git rev-parse --verify origin/develop [4ms]
+2025-08-27 14:29:17.168 [info] fatal: Needed a single revision
+2025-08-27 14:29:17.178 [info] > git branch -r [3ms]
+2025-08-27 14:29:17.187 [info] > git config --get init.defaultBranch [2ms]
+2025-08-27 14:30:13.738 [info] > git check-ignore -v -z --stdin [3ms]
+2025-08-27 14:32:31.558 [info] > git ls-files --stage -- /root/.lesshst [10ms]
+2025-08-27 14:32:31.567 [info] > git cat-file -s 4d1c30b7a5849ed583fdcd6367ab3e2377e84cb0 [2ms]
+2025-08-27 14:32:31.623 [info] > git show --textconv :.lesshst [8ms]
+2025-08-27 14:34:02.771 [info] > git config --get commit.template [11ms]
+2025-08-27 14:34:02.774 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2025-08-27 14:34:02.784 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/root/telemetry_boe_frontend/.git/refs/remotes/origin/main'
+2025-08-27 14:34:02.785 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-08-27 14:34:02.810 [info] > git status -z -uall [16ms]
+2025-08-27 14:34:02.812 [info] > git for-each-ref --sort -committerdate --format %(refname) %(objectname) %(*objectname) [4ms]
+2025-08-27 14:35:21.765 [info] > git check-ignore -v -z --stdin [18ms]
